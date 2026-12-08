@@ -1,0 +1,799 @@
+{
+ "lang": "hi",
+ "name": "Hindi",
+ "level": 1,
+ "units": [
+  {
+   "id": "hi-01-greetings",
+   "title": "Everyday greetings",
+   "detail": "10 phrases · 7 min",
+   "goal": "Greet people, thank them, apologise and say goodbye.",
+   "tips": [
+    "Namaste works for hello and goodbye, any time of day. Press your palms together for extra politeness.",
+    "Āp is the polite 'you' for strangers, elders and anyone you don't know well. Use it by default."
+   ],
+   "items": [
+    {
+     "text": "नमस्ते।",
+     "pinyin": "namaste.",
+     "meaning": "Hello / Goodbye"
+    },
+    {
+     "text": "आप कैसे हैं?",
+     "pinyin": "āp kaise hain?",
+     "meaning": "How are you? (polite)",
+     "note": "To a woman: āp kaisī hain?"
+    },
+    {
+     "text": "मैं ठीक हूँ।",
+     "pinyin": "main ṭhīk hūn.",
+     "meaning": "I'm fine."
+    },
+    {
+     "text": "और आप?",
+     "pinyin": "aur āp?",
+     "meaning": "And you?"
+    },
+    {
+     "text": "धन्यवाद।",
+     "pinyin": "dhanyavād.",
+     "meaning": "Thank you"
+    },
+    {
+     "text": "शुक्रिया।",
+     "pinyin": "shukriyā.",
+     "meaning": "Thanks",
+     "note": "Everyday and a little warmer than dhanyavād."
+    },
+    {
+     "text": "कोई बात नहीं।",
+     "pinyin": "koī bāt nahīn.",
+     "meaning": "No problem / It's OK"
+    },
+    {
+     "text": "माफ़ कीजिए।",
+     "pinyin": "māf kījiye.",
+     "meaning": "Sorry / Excuse me"
+    },
+    {
+     "text": "हाँ / नहीं",
+     "pinyin": "hān / nahīn",
+     "meaning": "Yes / No",
+     "note": "A side-to-side head wobble often means yes or OK.",
+     "say": "हाँ. नहीं."
+    },
+    {
+     "text": "फिर मिलेंगे।",
+     "pinyin": "phir milenge.",
+     "meaning": "See you again."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-02-introduce",
+   "title": "Introduce yourself",
+   "detail": "9 phrases · 7 min",
+   "goal": "Say your name, where you're from and what you do.",
+   "tips": [
+    "Hindi puts the verb last: main Dillī men rahtā hūn is 'I Delhi in live am'.",
+    "Hai and hain mean 'is' and 'are'. Hūn is 'am'.",
+    "Verbs change for who is speaking: a man says main kartā hūn (I do), a woman says main kartī hūn. The recordings use the man's form."
+   ],
+   "items": [
+    {
+     "text": "मेरा नाम अलेक्स है।",
+     "pinyin": "merā nām Aleks hai.",
+     "meaning": "My name is Alex."
+    },
+    {
+     "text": "आपका नाम क्या है?",
+     "pinyin": "āpkā nām kyā hai?",
+     "meaning": "What's your name?"
+    },
+    {
+     "text": "आपसे मिलकर ख़ुशी हुई।",
+     "pinyin": "āpse milkar khushī huī.",
+     "meaning": "Nice to meet you."
+    },
+    {
+     "text": "मैं अमेरिका से हूँ।",
+     "pinyin": "main Amerikā se hūn.",
+     "meaning": "I'm from America."
+    },
+    {
+     "text": "आप कहाँ से हैं?",
+     "pinyin": "āp kahān se hain?",
+     "meaning": "Where are you from?"
+    },
+    {
+     "text": "मैं दिल्ली में रहता हूँ।",
+     "pinyin": "main Dillī men rahtā hūn.",
+     "meaning": "I live in Delhi.",
+     "note": "A woman says rahtī hūn."
+    },
+    {
+     "text": "मैं छात्र हूँ।",
+     "pinyin": "main chhātr hūn.",
+     "meaning": "I'm a student.",
+     "note": "A woman says chhātrā."
+    },
+    {
+     "text": "मैं मार्केटिंग में काम करता हूँ।",
+     "pinyin": "main mārkeṭing men kām kartā hūn.",
+     "meaning": "I work in marketing."
+    },
+    {
+     "text": "मैं थोड़ी हिंदी बोलता हूँ।",
+     "pinyin": "main thoṛī Hindī boltā hūn.",
+     "meaning": "I speak a little Hindi."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-03-help",
+   "title": "Ask for help",
+   "detail": "9 phrases · 7 min",
+   "goal": "Get help when you don't understand or need something.",
+   "tips": [
+    "Verbs ending in -iye (suniye, boliye, kījiye) are the polite way to ask someone to do something.",
+    "Many people in cities speak some English, but starting in Hindi is warmly received."
+   ],
+   "items": [
+    {
+     "text": "सुनिए।",
+     "pinyin": "suniye.",
+     "meaning": "Excuse me (to get attention)",
+     "note": "Literally 'please listen'."
+    },
+    {
+     "text": "मुझे समझ नहीं आया।",
+     "pinyin": "mujhe samajh nahīn āyā.",
+     "meaning": "I didn't understand."
+    },
+    {
+     "text": "फिर से बोलिए।",
+     "pinyin": "phir se boliye.",
+     "meaning": "Please say it again."
+    },
+    {
+     "text": "धीरे बोलिए।",
+     "pinyin": "dhīre boliye.",
+     "meaning": "Please speak slowly."
+    },
+    {
+     "text": "क्या आप अंग्रेज़ी बोलते हैं?",
+     "pinyin": "kyā āp angrezī bolte hain?",
+     "meaning": "Do you speak English?"
+    },
+    {
+     "text": "इसे हिंदी में क्या कहते हैं?",
+     "pinyin": "ise Hindī men kyā kahte hain?",
+     "meaning": "What is this called in Hindi?"
+    },
+    {
+     "text": "बाथरूम कहाँ है?",
+     "pinyin": "bāthrūm kahān hai?",
+     "meaning": "Where is the bathroom?"
+    },
+    {
+     "text": "क्या आप मेरी मदद कर सकते हैं?",
+     "pinyin": "kyā āp merī madad kar sakte hain?",
+     "meaning": "Can you help me?"
+    },
+    {
+     "text": "मुझे डॉक्टर चाहिए।",
+     "pinyin": "mujhe ḍākṭar chāhiye.",
+     "meaning": "I need a doctor."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-04-numbers",
+   "title": "Numbers and prices",
+   "detail": "9 phrases · 7 min",
+   "goal": "Count, understand prices and pay.",
+   "tips": [
+    "Numbers 1 to 100 each have their own word, so learn the common ones first: 10, 20, 50, 100.",
+    "Prices are in rupees (rupaye). Bargaining is normal in markets and with rickshaws, not in malls."
+   ],
+   "items": [
+    {
+     "text": "एक, दो, तीन",
+     "pinyin": "ek, do, tīn",
+     "meaning": "one, two, three",
+     "note": "Then: chār, pānch, chhah, sāt, āṭh, nau, das."
+    },
+    {
+     "text": "दस, बीस, पचास",
+     "pinyin": "das, bīs, pachās",
+     "meaning": "ten, twenty, fifty"
+    },
+    {
+     "text": "सौ",
+     "pinyin": "sau",
+     "meaning": "one hundred"
+    },
+    {
+     "text": "हज़ार",
+     "pinyin": "hazār",
+     "meaning": "one thousand"
+    },
+    {
+     "text": "कुल कितना हुआ?",
+     "pinyin": "kul kitnā huā?",
+     "meaning": "How much is it altogether?"
+    },
+    {
+     "text": "सौ रुपये।",
+     "pinyin": "sau rupaye.",
+     "meaning": "A hundred rupees."
+    },
+    {
+     "text": "बहुत महँगा है।",
+     "pinyin": "bahut mahangā hai.",
+     "meaning": "It's very expensive."
+    },
+    {
+     "text": "थोड़ा कम कीजिए।",
+     "pinyin": "thoṛā kam kījiye.",
+     "meaning": "Bring the price down a little.",
+     "note": "The polite way to bargain."
+    },
+    {
+     "text": "क्या मैं कार्ड से पे कर सकता हूँ?",
+     "pinyin": "kyā main kārḍ se pe kar saktā hūn?",
+     "meaning": "Can I pay by card?",
+     "note": "Many shops prefer UPI, a phone payment. Ask: UPI chalegā? (Does UPI work?)"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-05-time",
+   "title": "Time and days",
+   "detail": "9 phrases · 7 min",
+   "goal": "Ask the time, name the days and make plans.",
+   "tips": [
+    "Kal means both yesterday and tomorrow. The verb tells you which.",
+    "Baje means 'o'clock': tīn baje is three o'clock."
+   ],
+   "items": [
+    {
+     "text": "कितने बजे हैं?",
+     "pinyin": "kitne baje hain?",
+     "meaning": "What time is it?"
+    },
+    {
+     "text": "तीन बजे हैं।",
+     "pinyin": "tīn baje hain.",
+     "meaning": "It's three o'clock."
+    },
+    {
+     "text": "साढ़े आठ बजे",
+     "pinyin": "sāṛhe āṭh baje",
+     "meaning": "at half past eight"
+    },
+    {
+     "text": "आज, कल, परसों",
+     "pinyin": "āj, kal, parson",
+     "meaning": "today, tomorrow or yesterday, the day after"
+    },
+    {
+     "text": "सोमवार, मंगलवार, बुधवार",
+     "pinyin": "somvār, mangalvār, budhvār",
+     "meaning": "Monday, Tuesday, Wednesday",
+     "note": "Then: guruvār, shukravār, shanivār, ravivār."
+    },
+    {
+     "text": "सुबह, शाम",
+     "pinyin": "subah, shām",
+     "meaning": "morning, evening"
+    },
+    {
+     "text": "यह कब खुलता है?",
+     "pinyin": "yah kab khultā hai?",
+     "meaning": "When does it open?"
+    },
+    {
+     "text": "अभी",
+     "pinyin": "abhī",
+     "meaning": "right now"
+    },
+    {
+     "text": "कल मिलते हैं।",
+     "pinyin": "kal milte hain.",
+     "meaning": "See you tomorrow."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-06-sounds",
+   "title": "Sounds of Hindi",
+   "detail": "8 sound pairs · 8 min",
+   "goal": "Hear and say the sounds that change a word's meaning. Listen to each pair, then repeat it.",
+   "tips": [
+    "Hold your hand in front of your mouth: ph, bh, th and kh push out a puff of air. p, b, t and k don't.",
+    "For ṭ and ḍ, curl your tongue back and touch the roof of your mouth. For t and d, touch your top teeth."
+   ],
+   "items": [
+    {
+     "text": "पल · फल",
+     "pinyin": "pal · phal",
+     "meaning": "moment vs fruit",
+     "note": "ph is p with a puff of air, never f.",
+     "say": "पल. फल."
+    },
+    {
+     "text": "बात · भात",
+     "pinyin": "bāt · bhāt",
+     "meaning": "talk vs cooked rice",
+     "say": "बात. भात."
+    },
+    {
+     "text": "गाना · खाना",
+     "pinyin": "gānā · khānā",
+     "meaning": "song vs food",
+     "say": "गाना. खाना."
+    },
+    {
+     "text": "तीन · टीन",
+     "pinyin": "tīn · ṭīn",
+     "meaning": "three vs tin",
+     "note": "t touches the teeth; ṭ is made with the tongue curled back.",
+     "say": "तीन. टीन."
+    },
+    {
+     "text": "दाल · डाल",
+     "pinyin": "dāl · ḍāl",
+     "meaning": "lentils vs branch",
+     "say": "दाल. डाल."
+    },
+    {
+     "text": "मिल · मील",
+     "pinyin": "mil · mīl",
+     "meaning": "meet vs mile",
+     "note": "Hold the long ī longer.",
+     "say": "मिल. मील."
+    },
+    {
+     "text": "कम · काम",
+     "pinyin": "kam · kām",
+     "meaning": "less vs work",
+     "note": "Short a is like the u in 'but'; ā is like 'father'.",
+     "say": "कम. काम."
+    },
+    {
+     "text": "सास · साँस",
+     "pinyin": "sās · sāns",
+     "meaning": "mother-in-law vs breath",
+     "note": "The second one is nasal: air through the nose.",
+     "say": "सास. साँस."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-07-food",
+   "title": "At the café and restaurant",
+   "detail": "8 phrases · 7 min",
+   "goal": "Order food and drinks, ask about spice and ask for the bill.",
+   "tips": [
+    "Dījiye means 'please give'. Ek chāy dījiye is 'one tea, please'.",
+    "Visitors usually drink bottled water. Check the seal is unbroken."
+   ],
+   "items": [
+    {
+     "text": "मेन्यू दिखाइए।",
+     "pinyin": "menyū dikhāiye.",
+     "meaning": "Show me the menu, please."
+    },
+    {
+     "text": "एक चाय दीजिए।",
+     "pinyin": "ek chāy dījiye.",
+     "meaning": "One tea, please."
+    },
+    {
+     "text": "एक बोतल पानी दीजिए।",
+     "pinyin": "ek botal pānī dījiye.",
+     "meaning": "A bottle of water, please."
+    },
+    {
+     "text": "मैं शाकाहारी हूँ।",
+     "pinyin": "main shākāhārī hūn.",
+     "meaning": "I'm vegetarian.",
+     "note": "Very easy in India: look for a green dot on packaged food and menus."
+    },
+    {
+     "text": "कम तीखा, प्लीज़।",
+     "pinyin": "kam tīkhā, plīz.",
+     "meaning": "Less spicy, please."
+    },
+    {
+     "text": "यह क्या है?",
+     "pinyin": "yah kyā hai?",
+     "meaning": "What is this?"
+    },
+    {
+     "text": "बहुत स्वादिष्ट है!",
+     "pinyin": "bahut svādishṭ hai!",
+     "meaning": "It's delicious!"
+    },
+    {
+     "text": "बिल लाइए।",
+     "pinyin": "bil lāiye.",
+     "meaning": "Bring the bill, please."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-08-directions",
+   "title": "Getting around",
+   "detail": "9 phrases · 7 min",
+   "goal": "Ask the way and take a rickshaw, taxi or metro.",
+   "tips": [
+    "Agree the price, or ask for the meter, before an auto-rickshaw sets off.",
+    "Dāen (right) and bāen (left) are easy to mix up. Point as you say them."
+   ],
+   "items": [
+    {
+     "text": "स्टेशन कहाँ है?",
+     "pinyin": "sṭeshan kahān hai?",
+     "meaning": "Where is the station?"
+    },
+    {
+     "text": "कितनी दूर है?",
+     "pinyin": "kitnī dūr hai?",
+     "meaning": "How far is it?"
+    },
+    {
+     "text": "दाएँ मुड़िए।",
+     "pinyin": "dāen muṛiye.",
+     "meaning": "Turn right."
+    },
+    {
+     "text": "बाएँ मुड़िए।",
+     "pinyin": "bāen muṛiye.",
+     "meaning": "Turn left."
+    },
+    {
+     "text": "सीधे चलिए।",
+     "pinyin": "sīdhe chaliye.",
+     "meaning": "Go straight on."
+    },
+    {
+     "text": "यहाँ रुकिए।",
+     "pinyin": "yahān rukiye.",
+     "meaning": "Stop here."
+    },
+    {
+     "text": "मीटर से चलिए।",
+     "pinyin": "mīṭar se chaliye.",
+     "meaning": "Please use the meter."
+    },
+    {
+     "text": "कनॉट प्लेस चलेंगे?",
+     "pinyin": "Kanāṭ Ples chalenge?",
+     "meaning": "Will you go to Connaught Place?",
+     "note": "The usual way to ask a rickshaw driver: place name + chalenge?"
+    },
+    {
+     "text": "एयरपोर्ट तक कितना लगेगा?",
+     "pinyin": "eyarporṭ tak kitnā lagegā?",
+     "meaning": "How much to the airport?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-09-travel",
+   "title": "Travel and hotels",
+   "detail": "9 phrases · 7 min",
+   "goal": "Check in, ask about your room and sort out problems.",
+   "tips": [
+    "Many hotel words come from English: buking, chek-in, esī (AC), vāīfāī.",
+    "Ke nām se means 'in the name of'."
+   ],
+   "items": [
+    {
+     "text": "मेरी बुकिंग है।",
+     "pinyin": "merī buking hai.",
+     "meaning": "I have a booking."
+    },
+    {
+     "text": "मार्टिन के नाम से।",
+     "pinyin": "Mārṭin ke nām se.",
+     "meaning": "Under the name Martin."
+    },
+    {
+     "text": "तीन रातों के लिए।",
+     "pinyin": "tīn rāton ke liye.",
+     "meaning": "For three nights."
+    },
+    {
+     "text": "क्या नाश्ता शामिल है?",
+     "pinyin": "kyā nāshtā shāmil hai?",
+     "meaning": "Is breakfast included?"
+    },
+    {
+     "text": "वाईफ़ाई का पासवर्ड क्या है?",
+     "pinyin": "vāīfāī kā pāsvarḍ kyā hai?",
+     "meaning": "What's the wifi password?"
+    },
+    {
+     "text": "एसी काम नहीं कर रहा।",
+     "pinyin": "esī kām nahīn kar rahā.",
+     "meaning": "The AC isn't working."
+    },
+    {
+     "text": "गरम पानी नहीं आ रहा।",
+     "pinyin": "garam pānī nahīn ā rahā.",
+     "meaning": "There's no hot water."
+    },
+    {
+     "text": "क्या मैं अपना सामान यहाँ रख सकता हूँ?",
+     "pinyin": "kyā main apnā sāmān yahān rakh saktā hūn?",
+     "meaning": "Can I leave my bags here?"
+    },
+    {
+     "text": "चेक-आउट कितने बजे है?",
+     "pinyin": "chek-āuṭ kitne baje hai?",
+     "meaning": "What time is checkout?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-10-shopping",
+   "title": "Shopping",
+   "detail": "9 phrases · 7 min",
+   "goal": "Look around, ask about colours and sizes, and agree a price.",
+   "tips": [
+    "In markets the first price is an opening offer. Smile, and offer a little more than half.",
+    "Verbs change for who is speaking: a man says main kartā hūn (I do), a woman says main kartī hūn. The recordings use the man's form."
+   ],
+   "items": [
+    {
+     "text": "बस देख रहा हूँ।",
+     "pinyin": "bas dekh rahā hūn.",
+     "meaning": "I'm just looking.",
+     "note": "A woman says dekh rahī hūn."
+    },
+    {
+     "text": "यह कितने का है?",
+     "pinyin": "yah kitne kā hai?",
+     "meaning": "How much is this?"
+    },
+    {
+     "text": "क्या यह काले रंग में है?",
+     "pinyin": "kyā yah kāle rang men hai?",
+     "meaning": "Do you have this in black?"
+    },
+    {
+     "text": "क्या मैं इसे पहनकर देख सकता हूँ?",
+     "pinyin": "kyā main ise pahankar dekh saktā hūn?",
+     "meaning": "Can I try it on?"
+    },
+    {
+     "text": "यह बहुत बड़ा है।",
+     "pinyin": "yah bahut baṛā hai.",
+     "meaning": "It's too big."
+    },
+    {
+     "text": "यह छोटा है।",
+     "pinyin": "yah chhoṭā hai.",
+     "meaning": "It's too small."
+    },
+    {
+     "text": "आख़िरी दाम?",
+     "pinyin": "ākhirī dām?",
+     "meaning": "What's your final price?"
+    },
+    {
+     "text": "मैं यह लूँगा।",
+     "pinyin": "main yah lūngā.",
+     "meaning": "I'll take this.",
+     "note": "A woman says lūngī."
+    },
+    {
+     "text": "थैली मिलेगी?",
+     "pinyin": "thailī milegī?",
+     "meaning": "Can I have a bag?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-11-signs",
+   "title": "Reading signs",
+   "detail": "10 signs · 8 min",
+   "goal": "Recognise the Hindi words you'll see on doors, toilets and stations.",
+   "tips": [
+    "Devanagari reads left to right. The line along the top joins the letters of one word.",
+    "Big signs in cities usually show English too, so use them to check yourself."
+   ],
+   "items": [
+    {
+     "text": "खुला",
+     "pinyin": "khulā",
+     "meaning": "Open"
+    },
+    {
+     "text": "बंद",
+     "pinyin": "band",
+     "meaning": "Closed"
+    },
+    {
+     "text": "प्रवेश",
+     "pinyin": "pravesh",
+     "meaning": "Entrance"
+    },
+    {
+     "text": "निकास",
+     "pinyin": "nikās",
+     "meaning": "Exit"
+    },
+    {
+     "text": "पुरुष",
+     "pinyin": "purush",
+     "meaning": "Men"
+    },
+    {
+     "text": "महिला",
+     "pinyin": "mahilā",
+     "meaning": "Women"
+    },
+    {
+     "text": "धकेलें",
+     "pinyin": "dhakelen",
+     "meaning": "Push"
+    },
+    {
+     "text": "खींचें",
+     "pinyin": "khīnchen",
+     "meaning": "Pull"
+    },
+    {
+     "text": "पीने का पानी",
+     "pinyin": "pīne kā pānī",
+     "meaning": "Drinking water"
+    },
+    {
+     "text": "सावधान",
+     "pinyin": "sāvdhān",
+     "meaning": "Caution"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-12-day",
+   "title": "Your day",
+   "detail": "8 phrases · 7 min",
+   "goal": "Talk about what you do every day.",
+   "tips": [
+    "Every-day actions use -tā hūn (man) or -tī hūn (woman): main uṭhtā hūn, main uṭhtī hūn.",
+    "Ko marks the time of day: shām ko (in the evening), rāt ko (at night)."
+   ],
+   "items": [
+    {
+     "text": "मैं सात बजे उठता हूँ।",
+     "pinyin": "main sāt baje uṭhtā hūn.",
+     "meaning": "I get up at seven."
+    },
+    {
+     "text": "मैं मेट्रो से ऑफ़िस जाता हूँ।",
+     "pinyin": "main meṭro se āfis jātā hūn.",
+     "meaning": "I go to the office by metro."
+    },
+    {
+     "text": "मैं नौ से पाँच तक काम करता हूँ।",
+     "pinyin": "main nau se pānch tak kām kartā hūn.",
+     "meaning": "I work from nine to five."
+    },
+    {
+     "text": "मैं एक बजे खाना खाता हूँ।",
+     "pinyin": "main ek baje khānā khātā hūn.",
+     "meaning": "I have lunch at one."
+    },
+    {
+     "text": "शाम को मैं घर आता हूँ।",
+     "pinyin": "shām ko main ghar ātā hūn.",
+     "meaning": "In the evening I come home."
+    },
+    {
+     "text": "मुझे खाना बनाना पसंद है।",
+     "pinyin": "mujhe khānā banānā pasand hai.",
+     "meaning": "I like cooking."
+    },
+    {
+     "text": "मैं रात को फ़िल्म देखता हूँ।",
+     "pinyin": "main rāt ko film dekhtā hūn.",
+     "meaning": "At night I watch a film."
+    },
+    {
+     "text": "मैं देर से सोता हूँ।",
+     "pinyin": "main der se sotā hūn.",
+     "meaning": "I go to sleep late."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-13-people",
+   "title": "Family and people",
+   "detail": "8 phrases · 7 min",
+   "goal": "Talk about your family and the people around you.",
+   "tips": [
+    "Merā (my) changes too: merā dost (my friend, a man), merī bahan (my sister), mere bhāī (my brothers).",
+    "For people you respect, Hindi uses the plural: vah ḍākṭar hain (she is a doctor), not hai."
+   ],
+   "items": [
+    {
+     "text": "यह मेरा दोस्त राज है।",
+     "pinyin": "yah merā dost Rāj hai.",
+     "meaning": "This is my friend Raj."
+    },
+    {
+     "text": "यह मेरी बहन है।",
+     "pinyin": "yah merī bahan hai.",
+     "meaning": "This is my sister."
+    },
+    {
+     "text": "मेरे दो भाई हैं।",
+     "pinyin": "mere do bhāī hain.",
+     "meaning": "I have two brothers."
+    },
+    {
+     "text": "मेरे माता-पिता मुंबई में रहते हैं।",
+     "pinyin": "mere mātā-pitā Mumbaī men rahte hain.",
+     "meaning": "My parents live in Mumbai."
+    },
+    {
+     "text": "क्या आपके बच्चे हैं?",
+     "pinyin": "kyā āpke bachche hain?",
+     "meaning": "Do you have children?"
+    },
+    {
+     "text": "वह बहुत अच्छे हैं।",
+     "pinyin": "vah bahut achchhe hain.",
+     "meaning": "He's very nice."
+    },
+    {
+     "text": "वह डॉक्टर हैं।",
+     "pinyin": "vah ḍākṭar hain.",
+     "meaning": "She's a doctor."
+    },
+    {
+     "text": "मैं तीस साल का हूँ।",
+     "pinyin": "main tīs sāl kā hūn.",
+     "meaning": "I'm thirty years old.",
+     "note": "A woman says tīs sāl kī hūn."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "hi-l1-test",
+   "title": "Level 1 test",
+   "level": 1,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 1. Pass with 80% to finish the level.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  }
+ ],
+ "levels": {
+  "1": {
+   "title": "Survival phrases"
+  }
+ }
+}

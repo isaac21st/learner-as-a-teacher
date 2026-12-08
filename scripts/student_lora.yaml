@@ -1,0 +1,26 @@
+# mlx_lm.lora settings for a student (Llama 3.2 1B Instruct, 4-bit). Run from ~/project_teacher_data:
+#   python -m mlx_lm lora -c <this file> --data data/train_basics_zh --adapter-path adapters/basics_zh_r1 --iters N
+model: models/Llama-3.2-1B-Instruct-4bit
+train: true
+fine_tune_type: lora
+mask_prompt: true          # learn the teacher's answers, not the questions
+num_layers: 16             # all 16 layers of the 1B model
+batch_size: 8
+iters: 400
+learning_rate: 3.0e-5   # 2e-4 with scale 20 blew up (val loss 3.7 -> 14 by step 30)
+lr_schedule:
+  name: cosine_decay
+  warmup: 20
+  arguments: [3.0e-5, 400, 1.0e-6]
+max_seq_length: 768
+grad_checkpoint: false
+steps_per_report: 20
+steps_per_eval: 50
+val_batches: 10
+save_every: 100
+seed: 1
+lora_parameters:
+  rank: 8
+  scale: 10.0
+  dropout: 0.05
+  keys: ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj", "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"]

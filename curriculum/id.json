@@ -1,0 +1,626 @@
+{
+ "lang": "id",
+ "name": "Indonesian",
+ "level": 1,
+ "units": [
+  {
+   "id": "id-01-greetings",
+   "title": "Everyday greetings",
+   "detail": "10 phrases · 7 min",
+   "goal": "Greet people, thank them, apologise and say goodbye.",
+   "tips": [
+    "Selamat + time of day is the polite greeting: pagi (morning), siang (midday), sore (afternoon), malam (evening).",
+    "Add Pak (sir) or Bu (ma'am) for adults: Terima kasih, Pak. It sounds warm and respectful."
+   ],
+   "items": [
+    {
+     "text": "Halo!",
+     "meaning": "Hello!"
+    },
+    {
+     "text": "Selamat pagi.",
+     "meaning": "Good morning.",
+     "note": "Until about 11 am."
+    },
+    {
+     "text": "Selamat siang.",
+     "meaning": "Good day.",
+     "note": "Around midday, about 11 am to 3 pm."
+    },
+    {
+     "text": "Selamat malam.",
+     "meaning": "Good evening."
+    },
+    {
+     "text": "Apa kabar?",
+     "meaning": "How are you?"
+    },
+    {
+     "text": "Baik, terima kasih.",
+     "meaning": "Fine, thanks."
+    },
+    {
+     "text": "Terima kasih.",
+     "meaning": "Thank you."
+    },
+    {
+     "text": "Sama-sama.",
+     "meaning": "You're welcome."
+    },
+    {
+     "text": "Maaf.",
+     "meaning": "Sorry."
+    },
+    {
+     "text": "Sampai jumpa!",
+     "meaning": "See you!"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-02-introduce",
+   "title": "Introduce yourself",
+   "detail": "9 phrases · 7 min",
+   "goal": "Say your name, where you're from and what you do.",
+   "tips": [
+    "Indonesian verbs never change: saya tinggal, dia tinggal, kami tinggal. No tenses, no endings.",
+    "Anda is the polite 'you' for strangers. Saya is 'I'."
+   ],
+   "items": [
+    {
+     "text": "Nama saya Alex.",
+     "meaning": "My name is Alex."
+    },
+    {
+     "text": "Siapa nama Anda?",
+     "meaning": "What's your name?"
+    },
+    {
+     "text": "Senang bertemu dengan Anda.",
+     "meaning": "Nice to meet you."
+    },
+    {
+     "text": "Saya dari Amerika.",
+     "meaning": "I'm from America."
+    },
+    {
+     "text": "Anda dari mana?",
+     "meaning": "Where are you from?"
+    },
+    {
+     "text": "Saya tinggal di Jakarta.",
+     "meaning": "I live in Jakarta."
+    },
+    {
+     "text": "Saya mahasiswa.",
+     "meaning": "I'm a university student."
+    },
+    {
+     "text": "Saya bekerja di bidang pemasaran.",
+     "meaning": "I work in marketing."
+    },
+    {
+     "text": "Saya bisa sedikit bahasa Indonesia.",
+     "meaning": "I speak a little Indonesian."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-03-help",
+   "title": "Ask for help",
+   "detail": "9 phrases · 7 min",
+   "goal": "Get help when you don't understand or need something.",
+   "tips": [
+    "Permisi is 'excuse me' to get past someone or get attention. Maaf is 'sorry'.",
+    "Tolong means 'please' when you ask someone to do something, and 'help!' on its own."
+   ],
+   "items": [
+    {
+     "text": "Permisi.",
+     "meaning": "Excuse me.",
+     "note": "To get past someone or get attention."
+    },
+    {
+     "text": "Maaf, saya tidak mengerti.",
+     "meaning": "Sorry, I don't understand."
+    },
+    {
+     "text": "Bisa diulang?",
+     "meaning": "Could you say that again?"
+    },
+    {
+     "text": "Tolong bicara pelan-pelan.",
+     "meaning": "Please speak slowly."
+    },
+    {
+     "text": "Anda bisa bahasa Inggris?",
+     "meaning": "Do you speak English?"
+    },
+    {
+     "text": "Apa ini dalam bahasa Indonesia?",
+     "meaning": "What's this in Indonesian?"
+    },
+    {
+     "text": "Toiletnya di mana?",
+     "meaning": "Where's the toilet?",
+     "note": "You'll also see WC (way-say) and kamar kecil."
+    },
+    {
+     "text": "Bisa bantu saya?",
+     "meaning": "Can you help me?"
+    },
+    {
+     "text": "Tolong!",
+     "meaning": "Help!"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-04-numbers",
+   "title": "Numbers and prices",
+   "detail": "9 phrases · 7 min",
+   "goal": "Count, understand prices and pay.",
+   "tips": [
+    "Numbers are built from parts: belas is -teen, puluh is tens, ratus is hundreds, ribu is thousands.",
+    "Prices are in rupiah and run into thousands. People often drop the ribu: lima puluh means 50,000."
+   ],
+   "items": [
+    {
+     "text": "satu, dua, tiga",
+     "meaning": "one, two, three",
+     "note": "Then: empat, lima, enam, tujuh, delapan, sembilan, sepuluh."
+    },
+    {
+     "text": "sebelas, dua belas",
+     "meaning": "eleven, twelve"
+    },
+    {
+     "text": "dua puluh, lima puluh",
+     "meaning": "twenty, fifty"
+    },
+    {
+     "text": "seratus",
+     "meaning": "one hundred"
+    },
+    {
+     "text": "seribu",
+     "meaning": "one thousand"
+    },
+    {
+     "text": "Berapa harganya?",
+     "meaning": "How much is it?"
+    },
+    {
+     "text": "Lima puluh ribu rupiah.",
+     "meaning": "Fifty thousand rupiah."
+    },
+    {
+     "text": "Mahal sekali!",
+     "meaning": "Very expensive!"
+    },
+    {
+     "text": "Bisa bayar pakai kartu?",
+     "meaning": "Can I pay by card?",
+     "note": "Many places take QRIS, a QR code you scan with a phone wallet."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-05-time",
+   "title": "Time and days",
+   "detail": "9 phrases · 7 min",
+   "goal": "Ask the time, name the days and make plans.",
+   "tips": [
+    "Jam means both 'hour' and 'o'clock': jam tiga is three o'clock.",
+    "Setengah means 'half to': setengah sembilan is 8:30, half way to nine."
+   ],
+   "items": [
+    {
+     "text": "Jam berapa sekarang?",
+     "meaning": "What time is it now?"
+    },
+    {
+     "text": "Jam tiga.",
+     "meaning": "Three o'clock."
+    },
+    {
+     "text": "Jam setengah sembilan.",
+     "meaning": "Half past eight.",
+     "note": "Literally 'half nine': half way to nine."
+    },
+    {
+     "text": "hari ini, besok, kemarin",
+     "meaning": "today, tomorrow, yesterday"
+    },
+    {
+     "text": "Senin, Selasa, Rabu",
+     "meaning": "Monday, Tuesday, Wednesday",
+     "note": "Then: Kamis, Jumat, Sabtu, Minggu."
+    },
+    {
+     "text": "pagi, siang, sore, malam",
+     "meaning": "morning, midday, afternoon, evening"
+    },
+    {
+     "text": "Buka jam berapa?",
+     "meaning": "What time does it open?"
+    },
+    {
+     "text": "nanti",
+     "meaning": "later"
+    },
+    {
+     "text": "Sampai besok!",
+     "meaning": "See you tomorrow!"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-06-sounds",
+   "title": "Sounds of Indonesian",
+   "detail": "8 sounds · 8 min",
+   "goal": "Indonesian is spelled the way it sounds. Learn these few rules and you can read anything aloud.",
+   "tips": [
+    "Every letter is said, and each vowel has one main sound: a as in 'father', i as in 'ski', u as in 'food'.",
+    "Stress is light and even. Don't push hard on one syllable."
+   ],
+   "items": [
+    {
+     "text": "cari · kari",
+     "meaning": "look for vs curry",
+     "note": "c is always 'ch', as in 'church'.",
+     "say": "cari. kari."
+    },
+    {
+     "text": "ngopi",
+     "meaning": "to have coffee",
+     "note": "ng is the sound in 'singer', even at the start of a word."
+    },
+    {
+     "text": "nyanyi",
+     "meaning": "to sing",
+     "note": "ny is the sound in 'canyon'."
+    },
+    {
+     "text": "roti",
+     "meaning": "bread",
+     "note": "Tap or roll the r with the tip of your tongue."
+    },
+    {
+     "text": "enak · sate",
+     "meaning": "tasty vs satay",
+     "note": "e has two sounds: soft 'uh' in enak, clear 'ay' in sate.",
+     "say": "enak. sate."
+    },
+    {
+     "text": "tidak",
+     "meaning": "no, not",
+     "note": "A final k is a quick stop in the throat. You barely hear it."
+    },
+    {
+     "text": "susu",
+     "meaning": "milk",
+     "note": "u is always 'oo'."
+    },
+    {
+     "text": "jalan",
+     "meaning": "street; to walk",
+     "note": "j is like English j in 'jam'."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-07-food",
+   "title": "At the café and warung",
+   "detail": "9 phrases · 7 min",
+   "goal": "Order food and drinks, ask about spice and pay.",
+   "tips": [
+    "A warung is a small local eatery. Ya at the end of a request makes it friendly: Satu, ya.",
+    "Tea and coffee come sweet unless you say tidak pakai gula (no sugar)."
+   ],
+   "items": [
+    {
+     "text": "Boleh lihat menunya?",
+     "meaning": "Can I see the menu?"
+    },
+    {
+     "text": "Saya mau pesan.",
+     "meaning": "I'd like to order."
+    },
+    {
+     "text": "Satu nasi goreng, ya.",
+     "meaning": "One fried rice, please."
+    },
+    {
+     "text": "Es teh manis satu.",
+     "meaning": "One sweet iced tea."
+    },
+    {
+     "text": "Minta air putih.",
+     "meaning": "Plain water, please."
+    },
+    {
+     "text": "Tidak pedas, ya.",
+     "meaning": "Not spicy, please.",
+     "note": "Sedikit pedas is 'a little spicy'."
+    },
+    {
+     "text": "Saya tidak makan daging.",
+     "meaning": "I don't eat meat."
+    },
+    {
+     "text": "Enak sekali!",
+     "meaning": "Delicious!"
+    },
+    {
+     "text": "Berapa semuanya?",
+     "meaning": "How much for everything?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-08-directions",
+   "title": "Getting around",
+   "detail": "9 phrases · 7 min",
+   "goal": "Ask the way and take a taxi, ojek or train.",
+   "tips": [
+    "Ride-hailing apps are the easiest way around. An ojek is a motorbike taxi.",
+    "Kanan is right, kiri is left. Lurus is straight on."
+   ],
+   "items": [
+    {
+     "text": "Stasiunnya di mana?",
+     "meaning": "Where's the station?"
+    },
+    {
+     "text": "Jauh tidak?",
+     "meaning": "Is it far?"
+    },
+    {
+     "text": "Belok kanan.",
+     "meaning": "Turn right."
+    },
+    {
+     "text": "Belok kiri.",
+     "meaning": "Turn left."
+    },
+    {
+     "text": "Lurus saja.",
+     "meaning": "Just go straight on."
+    },
+    {
+     "text": "Berhenti di sini.",
+     "meaning": "Stop here."
+    },
+    {
+     "text": "Ke Jalan Malioboro, ya.",
+     "meaning": "To Malioboro Street, please.",
+     "note": "Place + ya is how you tell a driver."
+    },
+    {
+     "text": "Berapa ke bandara?",
+     "meaning": "How much to the airport?"
+    },
+    {
+     "text": "Ini kereta ke Bandung?",
+     "meaning": "Is this the train to Bandung?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-09-travel",
+   "title": "Travel and hotels",
+   "detail": "9 phrases · 7 min",
+   "goal": "Check in, ask about your room and sort out problems.",
+   "tips": [
+    "-nya means 'the': AC-nya is 'the AC', menunya is 'the menu'.",
+    "Atas nama means 'under the name'."
+   ],
+   "items": [
+    {
+     "text": "Saya sudah pesan kamar.",
+     "meaning": "I've booked a room."
+    },
+    {
+     "text": "Atas nama Martin.",
+     "meaning": "Under the name Martin."
+    },
+    {
+     "text": "Untuk tiga malam.",
+     "meaning": "For three nights."
+    },
+    {
+     "text": "Sudah termasuk sarapan?",
+     "meaning": "Is breakfast included?"
+    },
+    {
+     "text": "Apa password wifi-nya?",
+     "meaning": "What's the wifi password?"
+    },
+    {
+     "text": "AC-nya tidak dingin.",
+     "meaning": "The AC isn't cold."
+    },
+    {
+     "text": "Tidak ada air panas.",
+     "meaning": "There's no hot water."
+    },
+    {
+     "text": "Boleh titip tas di sini?",
+     "meaning": "Can I leave my bag here?"
+    },
+    {
+     "text": "Check-out jam berapa?",
+     "meaning": "What time is checkout?"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-10-shopping",
+   "title": "Shopping",
+   "detail": "9 phrases · 7 min",
+   "goal": "Look around, ask about colours and sizes, and agree a price.",
+   "tips": [
+    "Bargaining is normal in markets, not in malls or minimarkets.",
+    "Terlalu means 'too': terlalu mahal (too expensive), terlalu besar (too big)."
+   ],
+   "items": [
+    {
+     "text": "Lihat-lihat saja.",
+     "meaning": "Just looking."
+    },
+    {
+     "text": "Ada warna hitam?",
+     "meaning": "Do you have it in black?"
+    },
+    {
+     "text": "Boleh coba?",
+     "meaning": "Can I try it on?"
+    },
+    {
+     "text": "Terlalu besar.",
+     "meaning": "It's too big."
+    },
+    {
+     "text": "Terlalu kecil.",
+     "meaning": "It's too small."
+    },
+    {
+     "text": "Ada ukuran yang lebih besar?",
+     "meaning": "Do you have a bigger size?"
+    },
+    {
+     "text": "Boleh kurang?",
+     "meaning": "Can you lower the price?"
+    },
+    {
+     "text": "Saya ambil ini.",
+     "meaning": "I'll take this."
+    },
+    {
+     "text": "Minta tas plastik.",
+     "meaning": "A bag, please."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-11-day",
+   "title": "Your day",
+   "detail": "8 phrases · 7 min",
+   "goal": "Talk about what you do every day.",
+   "tips": [
+    "Times are said with jam: jam enam (six o'clock). Add pagi or sore to show morning or afternoon.",
+    "Setiap hari means 'every day'."
+   ],
+   "items": [
+    {
+     "text": "Saya bangun jam enam.",
+     "meaning": "I get up at six."
+    },
+    {
+     "text": "Saya naik motor ke kantor.",
+     "meaning": "I ride a motorbike to the office."
+    },
+    {
+     "text": "Saya bekerja dari jam sembilan sampai jam lima.",
+     "meaning": "I work from nine to five."
+    },
+    {
+     "text": "Saya makan siang jam dua belas.",
+     "meaning": "I have lunch at twelve."
+    },
+    {
+     "text": "Saya pulang jam enam sore.",
+     "meaning": "I go home at six in the evening."
+    },
+    {
+     "text": "Saya suka masak.",
+     "meaning": "I like cooking."
+    },
+    {
+     "text": "Setiap hari saya minum kopi.",
+     "meaning": "I drink coffee every day."
+    },
+    {
+     "text": "Saya tidur jam sebelas.",
+     "meaning": "I go to bed at eleven."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-12-people",
+   "title": "Family and people",
+   "detail": "8 phrases · 7 min",
+   "goal": "Talk about your family and the people around you.",
+   "tips": [
+    "Family words show age, not gender: kakak is an older brother or sister, adik a younger one.",
+    "Dia means both 'he' and 'she'. Possession comes after the noun: teman saya is 'my friend'."
+   ],
+   "items": [
+    {
+     "text": "Ini teman saya, Budi.",
+     "meaning": "This is my friend Budi."
+    },
+    {
+     "text": "Ini kakak perempuan saya.",
+     "meaning": "This is my older sister."
+    },
+    {
+     "text": "Saya punya dua adik laki-laki.",
+     "meaning": "I have two younger brothers."
+    },
+    {
+     "text": "Orang tua saya tinggal di Surabaya.",
+     "meaning": "My parents live in Surabaya."
+    },
+    {
+     "text": "Anda sudah punya anak?",
+     "meaning": "Do you have children?",
+     "note": "If not, the polite answer is belum (not yet)."
+    },
+    {
+     "text": "Dia baik sekali.",
+     "meaning": "He's very kind."
+    },
+    {
+     "text": "Dia dokter.",
+     "meaning": "She's a doctor."
+    },
+    {
+     "text": "Umur saya tiga puluh tahun.",
+     "meaning": "I'm thirty years old."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "id-l1-test",
+   "title": "Level 1 test",
+   "level": 1,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 1. Pass with 80% to finish the level.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  }
+ ],
+ "levels": {
+  "1": {
+   "title": "Survival phrases"
+  }
+ }
+}

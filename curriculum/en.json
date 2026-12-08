@@ -1,0 +1,6127 @@
+{
+ "lang": "en",
+ "name": "English",
+ "level": "Beginner (CEFR A1) for adults: the phrases you need first at work, in shops and when travelling, then the sounds and grammar behind them",
+ "units": [
+  {
+   "id": "en-02-greetings",
+   "title": "Everyday greetings",
+   "detail": "10 phrases · 6 min",
+   "goal": "Say hello and goodbye in a friendly, natural way.",
+   "tips": [
+    "'Good night' is only for leaving or going to bed, never for saying hello.",
+    "'How are you?' is usually a greeting. A short answer is enough."
+   ],
+   "items": [
+    {
+     "text": "Hi! / Hello!",
+     "say": "Hi! Hello!",
+     "meaning": "Hi is casual. Hello is a little more formal."
+    },
+    {
+     "text": "Good morning.",
+     "meaning": "A greeting before about 12 noon."
+    },
+    {
+     "text": "Good afternoon.",
+     "meaning": "A greeting from noon to about 6 pm."
+    },
+    {
+     "text": "Good evening.",
+     "meaning": "A greeting in the evening, when you arrive."
+    },
+    {
+     "text": "How are you?",
+     "meaning": "A friendly greeting question."
+    },
+    {
+     "text": "I'm good, thanks. And you?",
+     "meaning": "A common reply. Asking back is polite."
+    },
+    {
+     "text": "How's it going?",
+     "meaning": "Casual: 'How are you?' with friends."
+    },
+    {
+     "text": "Nice to meet you.",
+     "meaning": "Say this when you meet someone for the first time.",
+     "note": "The reply is: Nice to meet you too."
+    },
+    {
+     "text": "See you later!",
+     "meaning": "A friendly goodbye."
+    },
+    {
+     "text": "Have a nice day!",
+     "meaning": "A polite goodbye, often in shops.",
+     "note": "The reply is: Thanks, you too!"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-03-introduce",
+   "title": "Introduce yourself",
+   "detail": "10 phrases · 8 min",
+   "goal": "Tell people your name, where you are from and what you do, and ask them the same.",
+   "tips": [
+    "The verb 'to be': I am (I'm), you are (you're), he is (he's), she is (she's).",
+    "Use 'a' before a consonant sound (a student) and 'an' before a vowel sound (an engineer)."
+   ],
+   "items": [
+    {
+     "text": "What's your name?",
+     "meaning": "Asking someone's name."
+    },
+    {
+     "text": "My name is Ana. / I'm Ana.",
+     "say": "My name is Ana. I'm Ana.",
+     "meaning": "Two ways to give your name. I'm is more casual."
+    },
+    {
+     "text": "Where are you from?",
+     "meaning": "Asking someone's home country or city."
+    },
+    {
+     "text": "I'm from Brazil.",
+     "meaning": "Saying where you come from."
+    },
+    {
+     "text": "I live in Chicago.",
+     "meaning": "Saying where you live now."
+    },
+    {
+     "text": "What do you do?",
+     "meaning": "Asking about someone's job.",
+     "note": "It does not mean 'What are you doing right now?'"
+    },
+    {
+     "text": "I'm a student.",
+     "meaning": "a + consonant sound"
+    },
+    {
+     "text": "I'm an engineer.",
+     "meaning": "an + vowel sound"
+    },
+    {
+     "text": "I speak a little English.",
+     "meaning": "Saying how well you speak."
+    },
+    {
+     "text": "This is my friend, Leo.",
+     "meaning": "Introducing another person."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-04-help",
+   "title": "Ask for help",
+   "detail": "9 phrases · 6 min",
+   "goal": "Keep a conversation going when you don't understand. These are the most useful phrases for a beginner.",
+   "tips": [
+    "'Could you ... please?' is a polite way to ask for anything.",
+    "Saying you don't understand is normal. People are happy to slow down."
+   ],
+   "items": [
+    {
+     "text": "Sorry, I don't understand.",
+     "meaning": "Saying you did not understand."
+    },
+    {
+     "text": "Could you say that again, please?",
+     "meaning": "Asking someone to repeat."
+    },
+    {
+     "text": "Could you speak more slowly, please?",
+     "meaning": "Asking someone to slow down."
+    },
+    {
+     "text": "How do you say this in English?",
+     "meaning": "Asking for a word.",
+     "note": "Point at the thing while you ask."
+    },
+    {
+     "text": "What does 'busy' mean?",
+     "meaning": "Asking what a word means."
+    },
+    {
+     "text": "How do you spell that?",
+     "meaning": "Asking for the letters of a word or name."
+    },
+    {
+     "text": "Excuse me.",
+     "meaning": "To get attention politely, or to pass someone."
+    },
+    {
+     "text": "Can you help me, please?",
+     "meaning": "Asking for help."
+    },
+    {
+     "text": "Thank you! / You're welcome.",
+     "say": "Thank you! You're welcome.",
+     "meaning": "Thanking, and the reply to thanks."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-11-work",
+   "title": "At work",
+   "detail": "10 phrases · 8 min",
+   "goal": "Talk with coworkers: introduce yourself, ask for a moment, set up a meeting.",
+   "tips": [
+    "In most English-speaking offices, coworkers use first names, even with managers.",
+    "\"Does ... work for you?\" is a polite way to suggest a time."
+   ],
+   "items": [
+    {
+     "text": "Hi, I'm Ana. I just joined the design team.",
+     "meaning": "Introducing yourself to a new coworker."
+    },
+    {
+     "text": "What team are you on?",
+     "meaning": "Asking which group someone works in."
+    },
+    {
+     "text": "Do you have a minute?",
+     "meaning": "Asking if someone has time to talk now."
+    },
+    {
+     "text": "Could you help me with this?",
+     "meaning": "Asking a coworker for help."
+    },
+    {
+     "text": "Can we meet tomorrow at ten?",
+     "meaning": "Suggesting a meeting time."
+    },
+    {
+     "text": "Does Tuesday work for you?",
+     "meaning": "Checking if a day is good for someone."
+    },
+    {
+     "text": "I'll send you an email.",
+     "meaning": "I'll = I will. Promising to write."
+    },
+    {
+     "text": "Sorry, I'm running late.",
+     "meaning": "You will arrive later than planned."
+    },
+    {
+     "text": "Let's catch up later.",
+     "meaning": "Let's talk again later."
+    },
+    {
+     "text": "Have a good weekend!",
+     "meaning": "A friendly goodbye on Friday.",
+     "note": "The reply is: You too!"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-07-cafe",
+   "title": "At the café",
+   "detail": "8 phrases · 7 min",
+   "goal": "Order food and drinks and pay.",
+   "tips": [
+    "'Can I have ...?' and 'I'd like ...' are polite ways to order.",
+    "Add 'please' at the end to sound friendly."
+   ],
+   "items": [
+    {
+     "text": "Can I have a coffee, please?",
+     "meaning": "Ordering politely."
+    },
+    {
+     "text": "I'd like a sandwich, please.",
+     "meaning": "I'd like = I would like (polite)."
+    },
+    {
+     "text": "For here or to go?",
+     "meaning": "The server asks if you will eat there or take it away."
+    },
+    {
+     "text": "To go, please.",
+     "meaning": "Taking it with you."
+    },
+    {
+     "text": "Anything else?",
+     "meaning": "The server asks if you want more."
+    },
+    {
+     "text": "No, that's all, thanks.",
+     "meaning": "Saying you are finished ordering."
+    },
+    {
+     "text": "How much is that?",
+     "meaning": "Asking the total."
+    },
+    {
+     "text": "Can I pay by card?",
+     "meaning": "Asking to pay with a card."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-08-directions",
+   "title": "Getting around",
+   "detail": "8 phrases · 7 min",
+   "goal": "Ask the way and understand simple directions.",
+   "tips": [
+    "There is + one thing (There is a bank). There are + more than one (There are two banks)."
+   ],
+   "items": [
+    {
+     "text": "Excuse me, where is the station?",
+     "meaning": "Asking where a place is."
+    },
+    {
+     "text": "How do I get to the hospital?",
+     "meaning": "Asking for the way."
+    },
+    {
+     "text": "Go straight.",
+     "meaning": "Keep walking forward."
+    },
+    {
+     "text": "Turn left. / Turn right.",
+     "say": "Turn left. Turn right.",
+     "meaning": "Change direction."
+    },
+    {
+     "text": "It's next to the bank.",
+     "meaning": "Beside the bank."
+    },
+    {
+     "text": "It's across from the park.",
+     "meaning": "On the other side of the street from the park."
+    },
+    {
+     "text": "Is it far?",
+     "meaning": "Asking the distance."
+    },
+    {
+     "text": "Is there a bathroom here?",
+     "meaning": "Asking if something exists here.",
+     "note": "In the UK, people often say 'toilet'."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-12-travel",
+   "title": "Travel and hotels",
+   "detail": "9 phrases · 8 min",
+   "goal": "Check in, buy a ticket and get where you are going.",
+   "tips": [
+    "A booking \"under\" a name means it is in that person's name.",
+    "In the US people often say \"track\" for a train platform."
+   ],
+   "items": [
+    {
+     "text": "I have a reservation under Kim.",
+     "meaning": "Checking in at a hotel."
+    },
+    {
+     "text": "What time is checkout?",
+     "meaning": "Asking when you must leave the room."
+    },
+    {
+     "text": "Is breakfast included?",
+     "meaning": "Asking if breakfast is part of the price."
+    },
+    {
+     "text": "Could I have the Wi-Fi password?",
+     "say": "Could I have the WiFi password?",
+     "meaning": "Asking for the internet password."
+    },
+    {
+     "text": "A round-trip ticket to Boston, please.",
+     "meaning": "A ticket there and back.",
+     "note": "In the UK: a return ticket."
+    },
+    {
+     "text": "Which platform is the train to Boston?",
+     "meaning": "Asking where your train leaves from."
+    },
+    {
+     "text": "Can you take me to this address?",
+     "meaning": "Telling a taxi driver where to go.",
+     "note": "Show the address on your phone."
+    },
+    {
+     "text": "How long does it take?",
+     "meaning": "Asking how much time the trip needs."
+    },
+    {
+     "text": "I'd like to check out, please.",
+     "meaning": "Leaving the hotel and paying."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-05-numbers",
+   "title": "Numbers and prices",
+   "detail": "8 phrases · 7 min",
+   "goal": "Understand and say numbers for prices, ages and phone numbers.",
+   "tips": [
+    "In phone numbers, 0 is often said 'oh'.",
+    "Say your age with 'I'm 25', not 'I have 25'.",
+    "Asking an adult's age can feel personal in many English-speaking places. Use it with care."
+   ],
+   "items": [
+    {
+     "text": "one, two, three, four, five",
+     "meaning": "1 to 5"
+    },
+    {
+     "text": "six, seven, eight, nine, ten",
+     "meaning": "6 to 10"
+    },
+    {
+     "text": "fifteen · fifty",
+     "say": "fifteen. fifty.",
+     "meaning": "15 vs 50",
+     "note": "fif-TEEN vs FIF-ty: listen for the stress."
+    },
+    {
+     "text": "How much is it?",
+     "meaning": "Asking the price."
+    },
+    {
+     "text": "It's five dollars.",
+     "meaning": "Giving a price."
+    },
+    {
+     "text": "How old are you?",
+     "meaning": "Asking age (only when it is polite to ask)."
+    },
+    {
+     "text": "I'm twenty-five.",
+     "meaning": "Saying your age."
+    },
+    {
+     "text": "My number is 555-0123.",
+     "say": "My number is five five five, oh one two three.",
+     "meaning": "Saying a phone number one digit at a time."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-06-time",
+   "title": "Time and days",
+   "detail": "8 phrases · 6 min",
+   "goal": "Ask and tell the time, and talk about days.",
+   "tips": [
+    "on + day (on Monday), at + clock time (at 3 o'clock), in + part of the day (in the morning)."
+   ],
+   "items": [
+    {
+     "text": "What time is it?",
+     "meaning": "Asking the time."
+    },
+    {
+     "text": "It's three o'clock.",
+     "meaning": "3:00"
+    },
+    {
+     "text": "It's half past three.",
+     "meaning": "3:30",
+     "note": "You can also say: It's three thirty."
+    },
+    {
+     "text": "Monday, Tuesday, Wednesday",
+     "meaning": "Days 1 to 3",
+     "note": "Wednesday is said 'WENZ-day'."
+    },
+    {
+     "text": "Thursday, Friday, Saturday, Sunday",
+     "meaning": "Days 4 to 7"
+    },
+    {
+     "text": "today · tomorrow · yesterday",
+     "say": "today. tomorrow. yesterday.",
+     "meaning": "This day, the next day, the day before"
+    },
+    {
+     "text": "See you on Monday.",
+     "meaning": "on + day"
+    },
+    {
+     "text": "I work in the morning.",
+     "meaning": "in + part of the day"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-01-sounds",
+   "title": "Sounds of English",
+   "detail": "10 sound pairs · 8 min",
+   "goal": "Hear and say the sounds that change a word's meaning. Listen to each pair, then repeat it.",
+   "tips": [
+    "English spelling does not always show the sound. Trust your ears first.",
+    "Long sounds (sheep, leave, fool) are held longer and the mouth is tighter."
+   ],
+   "items": [
+    {
+     "text": "ship · sheep",
+     "say": "ship. sheep.",
+     "meaning": "Short i (ship) vs long ee (sheep)",
+     "note": "For sheep, smile a little and hold the sound."
+    },
+    {
+     "text": "live · leave",
+     "say": "live. leave.",
+     "meaning": "Short i vs long ee",
+     "note": "I live here. / Please don't leave."
+    },
+    {
+     "text": "full · fool",
+     "say": "full. fool.",
+     "meaning": "Short u vs long oo",
+     "note": "For fool, round your lips more."
+    },
+    {
+     "text": "cat · cut",
+     "say": "cat. cut.",
+     "meaning": "Open a vs short u",
+     "note": "For cat, open your mouth wide."
+    },
+    {
+     "text": "think · sink",
+     "say": "think. sink.",
+     "meaning": "th vs s",
+     "note": "For th, put your tongue lightly between your teeth and blow air."
+    },
+    {
+     "text": "three · tree",
+     "say": "three. tree.",
+     "meaning": "th vs t",
+     "note": "Three starts with air through the teeth, tree starts with a short stop."
+    },
+    {
+     "text": "very · berry",
+     "say": "very. berry.",
+     "meaning": "v vs b",
+     "note": "For v, your top teeth touch your bottom lip. For b, both lips close."
+    },
+    {
+     "text": "light · right",
+     "say": "light. right.",
+     "meaning": "l vs r",
+     "note": "For l, the tongue touches behind the top teeth. For r, it does not touch anything."
+    },
+    {
+     "text": "thirteen · thirty",
+     "say": "thirteen. thirty.",
+     "meaning": "Stress shows the number",
+     "note": "thir-TEEN (13) vs THIR-ty (30). Listen for the strong part."
+    },
+    {
+     "text": "A · E · I",
+     "say": "A. E. I.",
+     "meaning": "Letter names learners often mix up",
+     "note": "Useful when you spell your name: A sounds like 'ay', E like 'ee', I like 'eye'."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-09-routine",
+   "title": "Your day",
+   "detail": "8 phrases · 8 min",
+   "goal": "Talk about what you do every day with the present simple.",
+   "tips": [
+    "Add -s for he, she and it: I work, she works.",
+    "Questions use do/does: Do you work? Does she work?",
+    "Negatives use don't/doesn't: I don't work on Sundays."
+   ],
+   "items": [
+    {
+     "text": "I get up at seven.",
+     "meaning": "Saying when you wake up and get out of bed."
+    },
+    {
+     "text": "I go to work by bus.",
+     "meaning": "Saying how you travel."
+    },
+    {
+     "text": "I have lunch at noon.",
+     "meaning": "have = eat, for meals"
+    },
+    {
+     "text": "She works in a hospital.",
+     "meaning": "he / she / it + verb-s"
+    },
+    {
+     "text": "I don't work on Sundays.",
+     "meaning": "Negative with don't"
+    },
+    {
+     "text": "Do you like coffee?",
+     "meaning": "A yes/no question with do"
+    },
+    {
+     "text": "Yes, I do. / No, I don't.",
+     "say": "Yes, I do. No, I don't.",
+     "meaning": "Short answers"
+    },
+    {
+     "text": "What do you do on weekends?",
+     "meaning": "Asking about free time."
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-10-people",
+   "title": "Family and people",
+   "detail": "8 phrases · 7 min",
+   "goal": "Talk about your family and describe people.",
+   "tips": [
+    "his = belonging to a man, her = belonging to a woman: his sister, her brother."
+   ],
+   "items": [
+    {
+     "text": "This is my mother.",
+     "meaning": "Introducing a family member."
+    },
+    {
+     "text": "I have two brothers.",
+     "meaning": "have + number + plural (-s)"
+    },
+    {
+     "text": "I don't have any sisters.",
+     "meaning": "Saying you have none."
+    },
+    {
+     "text": "Do you have any kids?",
+     "meaning": "Asking about children.",
+     "note": "'Kids' is casual for 'children'."
+    },
+    {
+     "text": "My father is tall.",
+     "meaning": "Describing how someone looks."
+    },
+    {
+     "text": "She's very friendly.",
+     "meaning": "Describing someone's personality."
+    },
+    {
+     "text": "His name is David.",
+     "meaning": "his for a man"
+    },
+    {
+     "text": "Her name is Mei.",
+     "meaning": "her for a woman"
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "en-l1-test",
+   "title": "Level 1 test",
+   "level": 1,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 1. Pass with 80% to open Level 2.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  },
+  {
+   "id": "en-l2-past",
+   "title": "What happened: the past",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Talk about yesterday, last week and last year.",
+   "tips": [
+    "Most verbs add -ed. The most common verbs are irregular, so learn them by heart: go/went, have/had, see/saw, buy/bought, get/got.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "verb + -ed",
+     "explain": "Most verbs: work → worked, call → called, finish → finished."
+    },
+    {
+     "form": "Irregular verbs",
+     "explain": "go → went · have → had · see → saw · buy → bought · eat → ate · get → got"
+    },
+    {
+     "form": "was / were",
+     "explain": "The past of am, is and are: I was tired. They were late."
+    }
+   ],
+   "items": [
+    {
+     "text": "I worked late yesterday.",
+     "meaning": "Say you stayed at work after normal hours.",
+     "build": "I worked late yesterday",
+     "also": [
+      "yesterday I worked late"
+     ]
+    },
+    {
+     "text": "I called you this morning.",
+     "meaning": "Tell someone you phoned them earlier today.",
+     "build": "I called you this morning",
+     "also": [
+      "this morning I called you"
+     ]
+    },
+    {
+     "text": "We went to a new restaurant last night.",
+     "meaning": "Talk about a place you visited.",
+     "build": "we went to a new restaurant last night",
+     "also": [
+      "last night we went to a new restaurant"
+     ]
+    },
+    {
+     "text": "She bought a new phone.",
+     "meaning": "Say what someone got at a shop.",
+     "build": "she bought a new phone"
+    },
+    {
+     "text": "I saw that movie last week.",
+     "meaning": "Say you already watched something.",
+     "build": "I saw that movie last week",
+     "also": [
+      "last week I saw that movie"
+     ]
+    },
+    {
+     "text": "I had a busy day.",
+     "meaning": "Explain why you're tired.",
+     "build": "I had a busy day"
+    },
+    {
+     "text": "The train was late.",
+     "meaning": "Explain why you arrived late.",
+     "build": "the train was late"
+    },
+    {
+     "text": "Did you have a good weekend?",
+     "meaning": "A common Monday question at work.",
+     "build": "did you have a good weekend"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-future",
+   "title": "Plans and the future",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Talk about plans, promises and arrangements.",
+   "tips": [
+    "'I'll' = I will, 'won't' = will not, 'we're' = we are. Native speakers almost always use the short forms.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "going to + verb",
+     "explain": "A plan you already made: I'm going to visit my parents."
+    },
+    {
+     "form": "will + verb",
+     "explain": "A decision right now, a promise or an offer: I'll call you back."
+    },
+    {
+     "form": "am / is / are + -ing",
+     "explain": "A fixed arrangement with a time: We're meeting at six."
+    }
+   ],
+   "items": [
+    {
+     "text": "I'm going to visit my parents this weekend.",
+     "meaning": "Talk about a plan you already made.",
+     "build": "I'm going to visit my parents this weekend",
+     "also": [
+      "this weekend I'm going to visit my parents"
+     ]
+    },
+    {
+     "text": "I'll call you back.",
+     "meaning": "Promise to return a phone call.",
+     "build": "I'll call you back"
+    },
+    {
+     "text": "I'll have the chicken, please.",
+     "meaning": "Order a dish in a restaurant."
+    },
+    {
+     "text": "We're meeting at six.",
+     "meaning": "Confirm a set time with someone.",
+     "build": "we're meeting at six"
+    },
+    {
+     "text": "It's going to rain.",
+     "meaning": "Predict from what you can see, like dark clouds.",
+     "build": "it's going to rain"
+    },
+    {
+     "text": "Will you be at the meeting?",
+     "meaning": "Ask if someone will attend.",
+     "build": "will you be at the meeting"
+    },
+    {
+     "text": "I won't be late.",
+     "meaning": "Promise to arrive on time.",
+     "build": "I won't be late"
+    },
+    {
+     "text": "What are you doing tomorrow?",
+     "meaning": "Ask about someone's plans.",
+     "build": "what are you doing tomorrow"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-questions",
+   "title": "Asking questions",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Ask yes/no questions and questions with what, where, why and how.",
+   "tips": [
+    "After did, the verb goes back to its basic form: Did you see it? (not saw).",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "Do / Does + person + verb?",
+     "explain": "Questions about habits and facts: Do you work here? Does she speak French?"
+    },
+    {
+     "form": "Did + person + verb?",
+     "explain": "Questions about the past: Did you see it?"
+    },
+    {
+     "form": "Question word + do / did + person + verb?",
+     "explain": "What, where, when, why, how: Where do you live? How long did it take?"
+    }
+   ],
+   "items": [
+    {
+     "text": "Do you work here?",
+     "meaning": "Ask if someone is staff.",
+     "build": "do you work here"
+    },
+    {
+     "text": "Does this bus go downtown?",
+     "meaning": "Check where a bus goes.",
+     "build": "does this bus go downtown"
+    },
+    {
+     "text": "Where do you live?",
+     "meaning": "Ask about someone's home area.",
+     "build": "where do you live"
+    },
+    {
+     "text": "What do you do?",
+     "meaning": "Ask about someone's job.",
+     "note": "It means 'What's your job?', not 'What are you doing now?'",
+     "build": "what do you do"
+    },
+    {
+     "text": "How long did it take?",
+     "meaning": "Ask how much time something needed.",
+     "build": "how long did it take"
+    },
+    {
+     "text": "Why did you choose this company?",
+     "meaning": "A common job interview question.",
+     "build": "why did you choose this company"
+    },
+    {
+     "text": "How often do you travel for work?",
+     "meaning": "Ask how many times something happens.",
+     "build": "how often do you travel for work"
+    },
+    {
+     "text": "Is it far from here?",
+     "meaning": "Check the distance to a place.",
+     "build": "is it far from here"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-negatives",
+   "title": "Saying no",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Say what isn't true, didn't happen or isn't possible.",
+   "tips": [
+    "After didn't, the verb goes back to its basic form: I didn't go (not went).",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "don't / doesn't + verb",
+     "explain": "Now and habits: I don't eat meat. She doesn't work on Fridays."
+    },
+    {
+     "form": "didn't + verb",
+     "explain": "The past: I didn't get your email."
+    },
+    {
+     "form": "isn't / aren't / wasn't / weren't",
+     "explain": "With be, just add not: The store isn't open. They weren't at home."
+    }
+   ],
+   "items": [
+    {
+     "text": "I don't eat meat.",
+     "meaning": "Tell someone about your diet.",
+     "build": "I don't eat meat"
+    },
+    {
+     "text": "She doesn't work on Fridays.",
+     "meaning": "Explain someone's schedule.",
+     "build": "she doesn't work on Fridays",
+     "also": [
+      "on Fridays she doesn't work"
+     ]
+    },
+    {
+     "text": "I didn't get your email.",
+     "meaning": "Say a message never arrived.",
+     "build": "I didn't get your email"
+    },
+    {
+     "text": "We didn't have time.",
+     "meaning": "Explain why something wasn't done.",
+     "build": "we didn't have time"
+    },
+    {
+     "text": "The store isn't open yet.",
+     "meaning": "Say a shop hasn't opened.",
+     "build": "the store isn't open yet"
+    },
+    {
+     "text": "They weren't at home.",
+     "meaning": "Say people were out.",
+     "build": "they weren't at home"
+    },
+    {
+     "text": "I'm not sure.",
+     "meaning": "Say you don't know for certain."
+    },
+    {
+     "text": "Don't worry about it.",
+     "meaning": "Tell someone it's not a problem."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-articles",
+   "title": "a, an, the and some",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Choose a, an, the or some, the small words English uses everywhere.",
+   "tips": [
+    "Use an before a vowel sound, not just a vowel letter: an hour, a university.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "a / an",
+     "explain": "One of many, mentioned for the first time: a meeting, an hour."
+    },
+    {
+     "form": "the",
+     "explain": "A specific one you both know about: the meeting at ten, the nearest station."
+    },
+    {
+     "form": "some / any",
+     "explain": "An amount of something: some water. Questions and 'not' sentences often use any: Do you have any questions?"
+    }
+   ],
+   "items": [
+    {
+     "text": "I have a meeting at ten.",
+     "meaning": "Mention one meeting for the first time.",
+     "build": "I have a meeting at ten",
+     "also": [
+      "at ten I have a meeting"
+     ]
+    },
+    {
+     "text": "The meeting is in room four.",
+     "meaning": "Talk about a meeting you both already know about.",
+     "build": "the meeting is in room four"
+    },
+    {
+     "text": "It takes an hour.",
+     "meaning": "Say how long something lasts.",
+     "note": "'an' because hour starts with a vowel sound.",
+     "build": "it takes an hour"
+    },
+    {
+     "text": "Can I have some water?",
+     "meaning": "Ask for an amount of something you don't count.",
+     "build": "can I have some water"
+    },
+    {
+     "text": "Do you have any questions?",
+     "meaning": "Check if people want to ask something.",
+     "build": "do you have any questions"
+    },
+    {
+     "text": "Where is the nearest station?",
+     "meaning": "Ask for one specific place.",
+     "build": "where is the nearest station"
+    },
+    {
+     "text": "She's an engineer.",
+     "meaning": "Say someone's job.",
+     "note": "English puts a or an before a job.",
+     "build": "she's an engineer"
+    },
+    {
+     "text": "I'd like a coffee and a sandwich.",
+     "meaning": "Order two things at a café."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-polite",
+   "title": "Can, could, should, would like",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Ask politely, offer, and give advice.",
+   "tips": [
+    "Could sounds a little more polite than can. Please at the end makes any request softer.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "Can / Could you + verb?",
+     "explain": "Asking for help: Could you help me, please?"
+    },
+    {
+     "form": "I'd like + thing / to + verb",
+     "explain": "A polite 'I want': I'd like a table for two. I'd like to book a room."
+    },
+    {
+     "form": "should + verb",
+     "explain": "Advice: You should take the train."
+    }
+   ],
+   "items": [
+    {
+     "text": "Could you help me, please?",
+     "meaning": "Ask a stranger for help politely.",
+     "build": "could you help me please",
+     "also": [
+      "please could you help me"
+     ]
+    },
+    {
+     "text": "Can you send me the file?",
+     "meaning": "Ask a coworker for something.",
+     "build": "can you send me the file"
+    },
+    {
+     "text": "Could you say that again?",
+     "meaning": "Ask someone to repeat.",
+     "build": "could you say that again"
+    },
+    {
+     "text": "I'd like a table for two.",
+     "meaning": "Ask for a table at a restaurant.",
+     "build": "I'd like a table for two"
+    },
+    {
+     "text": "I'd like to book a room.",
+     "meaning": "Start a hotel booking.",
+     "build": "I'd like to book a room"
+    },
+    {
+     "text": "Would you like some coffee?",
+     "meaning": "Offer something politely.",
+     "build": "would you like some coffee"
+    },
+    {
+     "text": "You should take the train.",
+     "meaning": "Give someone advice.",
+     "build": "you should take the train"
+    },
+    {
+     "text": "Can I pay by card?",
+     "meaning": "Ask how you can pay.",
+     "build": "can I pay by card"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-now",
+   "title": "What's happening now",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Tell apart what is happening now and what usually happens.",
+   "tips": [
+    "Verbs like know, like, want and need rarely take -ing: I know (not I'm knowing).",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "am / is / are + verb-ing",
+     "explain": "Happening now or around now: I'm working from home today."
+    },
+    {
+     "form": "Simple present",
+     "explain": "Habits and facts: I work from home on Fridays. I usually take the bus."
+    },
+    {
+     "form": "Words that rarely take -ing",
+     "explain": "know, like, want, need: I know what you mean."
+    }
+   ],
+   "items": [
+    {
+     "text": "I'm working from home today.",
+     "meaning": "Say where you're working right now.",
+     "build": "I'm working from home today",
+     "also": [
+      "today I'm working from home"
+     ]
+    },
+    {
+     "text": "I work from home on Fridays.",
+     "meaning": "Describe a regular habit.",
+     "build": "I work from home on Fridays",
+     "also": [
+      "on Fridays I work from home"
+     ]
+    },
+    {
+     "text": "She's talking to a customer.",
+     "meaning": "Explain why someone can't come right now.",
+     "build": "she's talking to a customer"
+    },
+    {
+     "text": "What are you working on?",
+     "meaning": "Ask a coworker about their current task.",
+     "build": "what are you working on"
+    },
+    {
+     "text": "It's raining again.",
+     "meaning": "Describe the weather right now.",
+     "build": "it's raining again"
+    },
+    {
+     "text": "I'm looking for the exit.",
+     "meaning": "Tell staff what you're trying to find.",
+     "build": "I'm looking for the exit"
+    },
+    {
+     "text": "I usually take the bus.",
+     "meaning": "Describe how you normally travel.",
+     "build": "I usually take the bus",
+     "also": [
+      "usually I take the bus"
+     ]
+    },
+    {
+     "text": "I know what you mean.",
+     "meaning": "Show you understand someone.",
+     "build": "I know what you mean"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-compare",
+   "title": "Comparing",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Say what is faster, cheaper, the best or as good.",
+   "tips": [
+    "Short words add -er and -est (cheap, cheaper, the cheapest). Longer words use more and the most.",
+    "good → better → the best is irregular.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order. Practise there; the quiz has the same kind of question."
+   ],
+   "patterns": [
+    {
+     "form": "adjective + -er + than",
+     "explain": "Short words: faster than, cheaper than, colder than."
+    },
+    {
+     "form": "more + adjective + than",
+     "explain": "Longer words: more expensive than, more comfortable than."
+    },
+    {
+     "form": "the + -est / the most",
+     "explain": "The top of a group: the cheapest, the most popular."
+    },
+    {
+     "form": "as … as",
+     "explain": "Equal: as good as. Not as … as means less: not as big as."
+    }
+   ],
+   "items": [
+    {
+     "text": "The train is faster than the bus.",
+     "meaning": "Compare two ways to travel.",
+     "build": "the train is faster than the bus"
+    },
+    {
+     "text": "This one is cheaper.",
+     "meaning": "Point out the lower price.",
+     "build": "this one is cheaper"
+    },
+    {
+     "text": "It's more expensive than I thought.",
+     "meaning": "React to a high price.",
+     "build": "it's more expensive than I thought"
+    },
+    {
+     "text": "This is the best coffee in town.",
+     "meaning": "Recommend a place strongly.",
+     "build": "this is the best coffee in town",
+     "also": [
+      "this coffee is the best in town"
+     ]
+    },
+    {
+     "text": "Which one is the most popular?",
+     "meaning": "Ask staff what people buy most.",
+     "build": "which one is the most popular"
+    },
+    {
+     "text": "Today is colder than yesterday.",
+     "meaning": "Compare the weather.",
+     "build": "today is colder than yesterday"
+    },
+    {
+     "text": "It's not as big as the old office.",
+     "meaning": "Say something is smaller than before.",
+     "build": "it's not as big as the old office"
+    },
+    {
+     "text": "Better late than never.",
+     "meaning": "A saying: it's good you did it, even if late."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-perfect",
+   "title": "Have you ever…? Experiences",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Talk about experiences and things that have or haven't happened yet.",
+   "tips": [
+    "Use have + past participle when the exact time doesn't matter: I've been to China. Give a time and it becomes simple past: I went in 2019.",
+    "Under the sentences, Build the sentence lets you tap the words into the right order."
+   ],
+   "patterns": [
+    {
+     "form": "have / has + past participle",
+     "explain": "I've been, she has left, we've lived."
+    },
+    {
+     "form": "ever / never",
+     "explain": "Have you ever …? I've never …"
+    },
+    {
+     "form": "already / yet / just",
+     "explain": "Already = sooner than expected; yet = so far (questions, not); just = a moment ago."
+    }
+   ],
+   "items": [
+    {
+     "text": "Have you ever been to China?",
+     "meaning": "Ask about someone's experience.",
+     "build": "have you ever been to China"
+    },
+    {
+     "text": "I've never tried sushi.",
+     "meaning": "Say you have no experience of something.",
+     "build": "I've never tried sushi"
+    },
+    {
+     "text": "She has already left.",
+     "meaning": "Say something happened earlier than expected.",
+     "build": "she has already left",
+     "also": [
+      "she has left already"
+     ]
+    },
+    {
+     "text": "Have you finished the report yet?",
+     "meaning": "Ask if something is done.",
+     "build": "have you finished the report yet"
+    },
+    {
+     "text": "I haven't seen it yet.",
+     "meaning": "Say something hasn't happened so far.",
+     "build": "I haven't seen it yet"
+    },
+    {
+     "text": "We've lived here for two years.",
+     "meaning": "Something that started in the past and continues.",
+     "build": "we've lived here for two years",
+     "also": [
+      "for two years we've lived here"
+     ]
+    },
+    {
+     "text": "I've just arrived.",
+     "meaning": "Say you arrived a moment ago."
+    },
+    {
+     "text": "How long have you worked here?",
+     "meaning": "Ask about time in a job.",
+     "build": "how long have you worked here"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-prepositions",
+   "title": "in, on, at",
+   "level": 2,
+   "detail": "8 sentences · 10 min",
+   "goal": "Use in, on and at for times and places.",
+   "tips": [
+    "at = an exact point (at 3 o'clock, at the station). on = days and surfaces (on Monday, on the table). in = months, years, cities and inside (in May, in Toronto).",
+    "Under the sentences, Build the sentence lets you tap the words into the right order."
+   ],
+   "patterns": [
+    {
+     "form": "at",
+     "explain": "Exact times and points: at 3 o'clock, at night, at the station."
+    },
+    {
+     "form": "on",
+     "explain": "Days, dates and surfaces: on Monday, on June 5th, on the table."
+    },
+    {
+     "form": "in",
+     "explain": "Months, years, cities, inside: in May, in 2019, in Toronto, in the box."
+    }
+   ],
+   "items": [
+    {
+     "text": "The meeting is at three o'clock.",
+     "meaning": "An exact time takes at.",
+     "build": "the meeting is at three o'clock"
+    },
+    {
+     "text": "I was born in May.",
+     "meaning": "Months take in.",
+     "build": "I was born in May"
+    },
+    {
+     "text": "See you on Monday.",
+     "meaning": "Days take on.",
+     "build": "see you on Monday"
+    },
+    {
+     "text": "She lives in Toronto.",
+     "meaning": "Cities take in.",
+     "build": "she lives in Toronto"
+    },
+    {
+     "text": "I'm at the station.",
+     "meaning": "A point or place you are at.",
+     "build": "I'm at the station"
+    },
+    {
+     "text": "The keys are on the table.",
+     "meaning": "Surfaces take on.",
+     "build": "the keys are on the table"
+    },
+    {
+     "text": "We met in 2019.",
+     "meaning": "Years take in.",
+     "build": "we met in 2019"
+    },
+    {
+     "text": "My birthday is on June 5th.",
+     "meaning": "Dates take on.",
+     "build": "my birthday is on June 5th"
+    }
+   ]
+  },
+  {
+   "id": "en-l2-restaurant",
+   "title": "Conversation: at a restaurant",
+   "level": 2,
+   "detail": "8-line conversation · 10 min",
+   "goal": "Follow a restaurant conversation, from ordering to the check.",
+   "tips": [
+    "Play the whole conversation first without reading. Then read along, then try 0.5×.",
+    "Press Hide meanings to test yourself."
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Server",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Guest",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi there. Are you ready to order?",
+      "meaning": "The server asks if you've chosen."
+     },
+     {
+      "who": "B",
+      "text": "Yes. I'll have the grilled salmon, please.",
+      "meaning": "He orders the salmon."
+     },
+     {
+      "who": "A",
+      "text": "Would you like a salad or fries with that?",
+      "meaning": "She offers a side dish."
+     },
+     {
+      "who": "B",
+      "text": "A salad, please.",
+      "meaning": "He picks the salad."
+     },
+     {
+      "who": "A",
+      "text": "And anything to drink?",
+      "meaning": "She asks about drinks."
+     },
+     {
+      "who": "B",
+      "text": "Just water, thanks.",
+      "meaning": "Only water."
+     },
+     {
+      "who": "A",
+      "text": "How is everything?",
+      "meaning": "Later, she checks the meal is OK."
+     },
+     {
+      "who": "B",
+      "text": "Delicious, thank you. Could we get the check, please?",
+      "meaning": "He says it's good and asks for the bill."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What does the guest order?",
+      "answer": "Grilled salmon",
+      "wrong": [
+       "Grilled chicken",
+       "A burger",
+       "Pasta"
+      ]
+     },
+     {
+      "q": "What comes with the meal?",
+      "answer": "A salad",
+      "wrong": [
+       "Fries",
+       "Soup",
+       "Rice"
+      ]
+     },
+     {
+      "q": "What does the guest drink?",
+      "answer": "Water",
+      "wrong": [
+       "Coffee",
+       "Juice",
+       "Wine"
+      ]
+     },
+     {
+      "q": "What is 'the check'?",
+      "answer": "The bill",
+      "wrong": [
+       "The menu",
+       "A tip",
+       "The order"
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "text": "Are you ready to order?",
+     "meaning": "The server asks if you've chosen."
+    },
+    {
+     "text": "I'll have the salmon, please.",
+     "meaning": "Order a dish."
+    },
+    {
+     "text": "Would you like a salad or fries with that?",
+     "meaning": "The server offers a side dish."
+    },
+    {
+     "text": "Just water, thanks.",
+     "meaning": "Ask for water only."
+    },
+    {
+     "text": "How is everything?",
+     "meaning": "The server checks your meal is OK."
+    },
+    {
+     "text": "Could we get the check, please?",
+     "meaning": "Ask for the bill.",
+     "note": "'The check' in the US; 'the bill' in the UK."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-appointment",
+   "title": "Conversation: booking an appointment",
+   "level": 2,
+   "detail": "9-line conversation · 10 min",
+   "goal": "Follow a phone call to book an appointment.",
+   "tips": [
+    "Play the whole conversation first without reading. Then read along, then try 0.5×.",
+    "'That works for me' is a natural way to say yes to a time."
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Receptionist",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "David",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Good morning, Green Street Dental. How can I help you?",
+      "meaning": "She answers the phone."
+     },
+     {
+      "who": "B",
+      "text": "Hi, I'd like to make an appointment for a cleaning.",
+      "meaning": "He wants to book a teeth cleaning."
+     },
+     {
+      "who": "A",
+      "text": "Sure. Are you already a patient here?",
+      "meaning": "She asks if he has been before."
+     },
+     {
+      "who": "B",
+      "text": "No, this is my first visit.",
+      "meaning": "He is new."
+     },
+     {
+      "who": "A",
+      "text": "OK. We have Tuesday at ten a.m. or Thursday at three p.m.",
+      "meaning": "She offers two times."
+     },
+     {
+      "who": "B",
+      "text": "Thursday at three works for me.",
+      "meaning": "He picks Thursday at 3."
+     },
+     {
+      "who": "A",
+      "text": "Great. Can I have your name, please?",
+      "meaning": "She asks for his name."
+     },
+     {
+      "who": "B",
+      "text": "It's David Chen.",
+      "meaning": "He gives his name."
+     },
+     {
+      "who": "A",
+      "text": "Thank you, David. See you on Thursday.",
+      "meaning": "She confirms and says goodbye."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Why is David calling?",
+      "answer": "To book a teeth cleaning",
+      "wrong": [
+       "To cancel an appointment",
+       "To ask about prices",
+       "To change his address"
+      ]
+     },
+     {
+      "q": "Has he been to this office before?",
+      "answer": "No, it's his first visit",
+      "wrong": [
+       "Yes, many times",
+       "Yes, last year",
+       "He doesn't say"
+      ]
+     },
+     {
+      "q": "When is the appointment?",
+      "answer": "Thursday at 3 p.m.",
+      "wrong": [
+       "Tuesday at 10 a.m.",
+       "Thursday at 10 a.m.",
+       "Tuesday at 3 p.m."
+      ]
+     },
+     {
+      "q": "What does the receptionist ask for?",
+      "answer": "His name",
+      "wrong": [
+       "His phone number",
+       "His address",
+       "His insurance card"
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "text": "How can I help you?",
+     "meaning": "What staff say when they answer."
+    },
+    {
+     "text": "I'd like to make an appointment.",
+     "meaning": "Ask to book a time.",
+     "build": "I'd like to make an appointment"
+    },
+    {
+     "text": "This is my first visit.",
+     "meaning": "Tell them you're a new customer."
+    },
+    {
+     "text": "That works for me.",
+     "meaning": "Accept a time or plan."
+    },
+    {
+     "text": "Can I have your name, please?",
+     "meaning": "Staff asking for your name."
+    },
+    {
+     "text": "See you on Thursday.",
+     "meaning": "Confirm the day when ending a call."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-smalltalk",
+   "title": "Conversation: small talk at work",
+   "level": 2,
+   "detail": "7-line conversation · 10 min",
+   "goal": "Follow a Monday chat between coworkers.",
+   "tips": [
+    "Small talk is short and friendly. Answer, then ask back: 'How about you?'",
+    "Play the whole conversation first without reading."
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Maya",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Tom",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hey Tom, how was your weekend?",
+      "meaning": "She starts small talk."
+     },
+     {
+      "who": "B",
+      "text": "Pretty good, thanks. I went hiking with my brother. How about you?",
+      "meaning": "He went hiking and asks back."
+     },
+     {
+      "who": "A",
+      "text": "Nice! I stayed home and watched a movie. I needed a quiet weekend.",
+      "meaning": "She stayed in to rest."
+     },
+     {
+      "who": "B",
+      "text": "That sounds relaxing. Are you going to the team lunch on Friday?",
+      "meaning": "He asks about Friday's lunch."
+     },
+     {
+      "who": "A",
+      "text": "Yes, I am. Do you know where it is?",
+      "meaning": "She's going and asks where."
+     },
+     {
+      "who": "B",
+      "text": "I think it's at the Italian place near the office.",
+      "meaning": "An Italian restaurant near work."
+     },
+     {
+      "who": "A",
+      "text": "Great, see you there.",
+      "meaning": "She ends the chat."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What did Tom do at the weekend?",
+      "answer": "He went hiking with his brother",
+      "wrong": [
+       "He watched a movie",
+       "He stayed at home",
+       "He worked"
+      ]
+     },
+     {
+      "q": "How did Maya spend her weekend?",
+      "answer": "She stayed home and watched a movie",
+      "wrong": [
+       "She went hiking",
+       "She visited her family",
+       "She worked"
+      ]
+     },
+     {
+      "q": "When is the team lunch?",
+      "answer": "Friday",
+      "wrong": [
+       "Monday",
+       "Today",
+       "Saturday"
+      ]
+     },
+     {
+      "q": "Where is the lunch?",
+      "answer": "At an Italian restaurant near the office",
+      "wrong": [
+       "In the office",
+       "At a Chinese restaurant",
+       "At Tom's house"
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "text": "How was your weekend?",
+     "meaning": "Start small talk on a Monday."
+    },
+    {
+     "text": "Pretty good, thanks.",
+     "meaning": "A friendly, relaxed answer."
+    },
+    {
+     "text": "How about you?",
+     "meaning": "Turn the question back to the other person."
+    },
+    {
+     "text": "That sounds relaxing.",
+     "meaning": "React kindly to someone's news."
+    },
+    {
+     "text": "Do you know where it is?",
+     "meaning": "Ask for a location politely.",
+     "build": "do you know where it is"
+    },
+    {
+     "text": "See you there.",
+     "meaning": "End a chat when you'll meet again soon."
+    }
+   ]
+  },
+  {
+   "id": "en-l2-test",
+   "title": "Level 2 test",
+   "level": 2,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 2. Pass with 80% to open Level 3.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  },
+  {
+   "id": "en-l3-doctor",
+   "title": "At the doctor",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Describe symptoms, say how long, and understand the doctor's advice.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Use for with a length of time (for three days) and since with a starting point (since Monday).",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I have a / an + problem",
+     "explain": "I have a headache. I have a sore throat. I have a fever."
+    },
+    {
+     "form": "It hurts when I …",
+     "explain": "Say when it hurts: It hurts when I swallow."
+    },
+    {
+     "form": "for / since",
+     "explain": "How long: for three days, since Monday."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Doctor",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Sam",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'm Dr. Patel. What seems to be the problem?",
+      "meaning": "The doctor introduces herself and asks what's wrong."
+     },
+     {
+      "who": "B",
+      "text": "I've had a sore throat since Monday, and now I have a fever.",
+      "meaning": "He describes his symptoms and when they started."
+     },
+     {
+      "who": "A",
+      "text": "I see. Does it hurt when you swallow?",
+      "meaning": "She asks a follow-up question."
+     },
+     {
+      "who": "B",
+      "text": "Yes, a lot. And I'm really tired.",
+      "meaning": "Swallowing hurts and he's tired."
+     },
+     {
+      "who": "A",
+      "text": "Let me take a look. OK, it looks like a throat infection.",
+      "meaning": "She examines him and gives her view."
+     },
+     {
+      "who": "B",
+      "text": "Do I need antibiotics?",
+      "meaning": "He asks about medicine."
+     },
+     {
+      "who": "A",
+      "text": "Yes. Take one pill twice a day for seven days. Are you allergic to anything?",
+      "meaning": "Instructions, then a safety question."
+     },
+     {
+      "who": "B",
+      "text": "No, I'm not.",
+      "meaning": "No allergies."
+     },
+     {
+      "who": "A",
+      "text": "Good. Drink lots of fluids and stay home for two days.",
+      "meaning": "Her advice."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Since when has Sam had a sore throat?",
+      "answer": "Since Monday",
+      "wrong": [
+       "Since yesterday",
+       "For two weeks",
+       "Since this morning"
+      ]
+     },
+     {
+      "q": "What does the doctor think it is?",
+      "answer": "A throat infection",
+      "wrong": [
+       "The flu",
+       "An allergy",
+       "Food poisoning"
+      ]
+     },
+     {
+      "q": "How should he take the pills?",
+      "answer": "One pill twice a day for seven days",
+      "wrong": [
+       "Two pills once a day",
+       "One pill a day for three days",
+       "Three pills a day for a week"
+      ]
+     },
+     {
+      "q": "How long should he stay home?",
+      "answer": "Two days",
+      "wrong": [
+       "One week",
+       "One day",
+       "He doesn't need to stay home"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the doctor",
+    "voice": "woman",
+    "you": "You've had a bad cough and a fever for three days.",
+    "system": "You are playing a friendly family doctor. Facts:\n- The patient has the flu.\n- Ask what the problem is, how long it has lasted, and about allergies.\n- Then say: rest, drink water, and take one pill three times a day for five days.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hello, come in and have a seat. What seems to be the problem?",
+     "meaning": "The doctor asks what's wrong."
+    },
+    "goals": [
+     {
+      "text": "Describe your symptoms",
+      "hints": [
+       "cough",
+       "fever",
+       "headache",
+       "sore"
+      ]
+     },
+     {
+      "text": "Say how long",
+      "hints": [
+       "for",
+       "since",
+       "days"
+      ]
+     },
+     {
+      "text": "Answer about allergies",
+      "hints": [
+       "allergic",
+       "allergies",
+       "allergy"
+      ]
+     },
+     {
+      "text": "Ask about medicine",
+      "hints": [
+       "medicine",
+       "pill",
+       "prescription",
+       "take"
+      ]
+     }
+    ],
+    "phrases": [
+     "I have a bad cough and a fever.",
+     "I've had it for three days.",
+     "I'm not allergic to anything.",
+     "How often should I take it?"
+    ]
+   },
+   "items": [
+    {
+     "text": "What seems to be the problem?",
+     "meaning": "What a doctor usually asks first."
+    },
+    {
+     "text": "I've had a headache for three days.",
+     "meaning": "Say how long a problem has lasted.",
+     "build": "I've had a headache for three days"
+    },
+    {
+     "text": "I have a sore throat and a fever.",
+     "meaning": "Describe cold or flu symptoms.",
+     "build": "I have a sore throat and a fever",
+     "also": [
+      "I have a fever and a sore throat"
+     ]
+    },
+    {
+     "text": "It hurts when I swallow.",
+     "meaning": "Say when the pain comes.",
+     "build": "it hurts when I swallow",
+     "also": [
+      "when I swallow it hurts"
+     ]
+    },
+    {
+     "text": "I'm allergic to penicillin.",
+     "meaning": "Warn the doctor about an allergy.",
+     "build": "I'm allergic to penicillin"
+    },
+    {
+     "text": "Take one pill twice a day.",
+     "meaning": "Instructions for taking medicine.",
+     "build": "take one pill twice a day"
+    },
+    {
+     "text": "Do I need a prescription?",
+     "meaning": "Ask if you need a doctor's note to buy the medicine.",
+     "build": "do I need a prescription"
+    },
+    {
+     "text": "I'd like to make a follow-up appointment.",
+     "meaning": "Book a second visit to check how you are."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-rent",
+   "title": "Renting an apartment",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Ask about rent, utilities, the deposit and moving in.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Utilities are water, electricity, gas and heat. A security deposit is money you get back when you move out.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "Is … included?",
+     "explain": "Ask what the rent covers: Is heat included?"
+    },
+    {
+     "form": "How much is the …?",
+     "explain": "Ask about each cost: the rent, the deposit, parking."
+    },
+    {
+     "form": "a ten-minute walk to …",
+     "explain": "Say how close: a ten-minute walk to the subway."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Priya",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Landlord",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'm calling about the one-bedroom apartment on Oak Street.",
+      "meaning": "She explains why she's calling."
+     },
+     {
+      "who": "B",
+      "text": "Sure. It's still available. Would you like to see it?",
+      "meaning": "It's still free to rent."
+     },
+     {
+      "who": "A",
+      "text": "Yes. First, how much is the rent per month?",
+      "meaning": "She asks the price."
+     },
+     {
+      "who": "B",
+      "text": "It's fourteen hundred dollars a month.",
+      "meaning": "$1,400 a month."
+     },
+     {
+      "who": "A",
+      "text": "Are utilities included?",
+      "meaning": "She asks about bills."
+     },
+     {
+      "who": "B",
+      "text": "Water and heat are included, but you pay for electricity and internet.",
+      "meaning": "Some bills are included."
+     },
+     {
+      "who": "A",
+      "text": "How much is the security deposit?",
+      "meaning": "She asks about the deposit."
+     },
+     {
+      "who": "B",
+      "text": "One month's rent. And it's a ten-minute walk to the subway.",
+      "meaning": "The deposit, plus a bonus fact."
+     },
+     {
+      "who": "A",
+      "text": "Great. Can I see it on Saturday morning?",
+      "meaning": "She asks to visit."
+     },
+     {
+      "who": "B",
+      "text": "Sure, how about ten o'clock?",
+      "meaning": "He suggests a time."
+     }
+    ],
+    "questions": [
+     {
+      "q": "How much is the rent?",
+      "answer": "$1,400 a month",
+      "wrong": [
+       "$1,200 a month",
+       "$4,100 a month",
+       "$1,040 a month"
+      ]
+     },
+     {
+      "q": "What must Priya pay for herself?",
+      "answer": "Electricity and internet",
+      "wrong": [
+       "Water and heat",
+       "Nothing",
+       "Only water"
+      ]
+     },
+     {
+      "q": "How much is the deposit?",
+      "answer": "One month's rent",
+      "wrong": [
+       "Two months' rent",
+       "$500",
+       "There is no deposit"
+      ]
+     },
+     {
+      "q": "When will she see the apartment?",
+      "answer": "Saturday at 10 a.m.",
+      "wrong": [
+       "Sunday at 10 a.m.",
+       "Saturday at 2 p.m.",
+       "Today"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the landlord",
+    "voice": "man",
+    "you": "You're looking for a one-bedroom apartment and you're calling about an ad.",
+    "system": "You are playing a landlord answering a call about an apartment for rent. Facts:\n- The apartment is a one-bedroom on Pine Street.\n- Rent is $1,600 a month.\n- Heat and water are included; electricity is not.\n- The deposit is one month's rent.\n- No pets.\n- It's available on the first of next month.\n- The bus stop is two minutes away.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hello, Pine Street Apartments, Mark speaking. How can I help you?",
+     "meaning": "The landlord answers the phone."
+    },
+    "goals": [
+     {
+      "text": "Ask the rent",
+      "hints": [
+       "rent",
+       "how much"
+      ]
+     },
+     {
+      "text": "Ask about utilities",
+      "hints": [
+       "utilities",
+       "included",
+       "heat",
+       "electricity"
+      ]
+     },
+     {
+      "text": "Ask about pets",
+      "hints": [
+       "pet",
+       "dog",
+       "cat"
+      ]
+     },
+     {
+      "text": "Ask when it's available",
+      "hints": [
+       "available",
+       "move in",
+       "when"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'm calling about the apartment for rent.",
+     "How much is the rent per month?",
+     "Are utilities included?",
+     "When is it available?"
+    ]
+   },
+   "items": [
+    {
+     "text": "I'm calling about the apartment for rent.",
+     "meaning": "Start a call about a listing.",
+     "build": "I'm calling about the apartment for rent"
+    },
+    {
+     "text": "How much is the rent per month?",
+     "meaning": "Ask the monthly price.",
+     "build": "how much is the rent per month"
+    },
+    {
+     "text": "Are utilities included?",
+     "meaning": "Ask if water, power and heat are in the rent.",
+     "build": "are utilities included"
+    },
+    {
+     "text": "How much is the security deposit?",
+     "meaning": "Ask about the money you pay before moving in.",
+     "build": "how much is the security deposit"
+    },
+    {
+     "text": "Is it close to public transportation?",
+     "meaning": "Ask about buses and trains nearby."
+    },
+    {
+     "text": "Are pets allowed?",
+     "meaning": "Ask if you can have a cat or dog.",
+     "build": "are pets allowed"
+    },
+    {
+     "text": "When is it available?",
+     "meaning": "Ask when you can move in.",
+     "build": "when is it available"
+    },
+    {
+     "text": "I'd like to sign a one-year lease.",
+     "meaning": "Agree to rent for a year."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-return",
+   "title": "Returning something",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Return or exchange something and ask for a refund.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Return = give it back for your money. Exchange = swap it for another one. A refund is the money you get back.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I'd like to return / exchange …",
+     "explain": "Say what you want to do."
+    },
+    {
+     "form": "It doesn't fit / work.",
+     "explain": "The two most common reasons."
+    },
+    {
+     "form": "Do you have this in …?",
+     "explain": "Ask for another size or colour: Do you have this in a medium?"
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Leo",
+      "voice": "man"
+     },
+     "B": {
+      "name": "Store clerk",
+      "voice": "woman"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'd like to return these headphones.",
+      "meaning": "He says what he wants."
+     },
+     {
+      "who": "B",
+      "text": "Sure. What's wrong with them?",
+      "meaning": "She asks the reason."
+     },
+     {
+      "who": "A",
+      "text": "The left side stopped working after two days.",
+      "meaning": "One side broke."
+     },
+     {
+      "who": "B",
+      "text": "I'm sorry about that. Do you have the receipt?",
+      "meaning": "She asks for proof of purchase."
+     },
+     {
+      "who": "A",
+      "text": "Yes, here it is. I bought them last Friday.",
+      "meaning": "He has the receipt."
+     },
+     {
+      "who": "B",
+      "text": "Thanks. Would you like a refund or a new pair?",
+      "meaning": "She offers two options."
+     },
+     {
+      "who": "A",
+      "text": "Can I exchange them for a different brand?",
+      "meaning": "He wants a different brand."
+     },
+     {
+      "who": "B",
+      "text": "Of course. If the new pair costs more, you just pay the difference.",
+      "meaning": "She explains the cost."
+     },
+     {
+      "who": "A",
+      "text": "Great, I'll take a look.",
+      "meaning": "He'll choose a new pair."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What is Leo returning?",
+      "answer": "Headphones",
+      "wrong": [
+       "A jacket",
+       "A phone",
+       "A speaker"
+      ]
+     },
+     {
+      "q": "What's the problem?",
+      "answer": "The left side stopped working",
+      "wrong": [
+       "They're too big",
+       "They're the wrong colour",
+       "They were too expensive"
+      ]
+     },
+     {
+      "q": "When did he buy them?",
+      "answer": "Last Friday",
+      "wrong": [
+       "Yesterday",
+       "Two weeks ago",
+       "Last month"
+      ]
+     },
+     {
+      "q": "What does he want?",
+      "answer": "To exchange them for another brand",
+      "wrong": [
+       "A full refund",
+       "Store credit",
+       "The same pair again"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the store clerk",
+    "voice": "woman",
+    "you": "You bought a sweater last week. It's too small and you want a bigger one or your money back.",
+    "system": "You are playing a store clerk at a clothing shop. Facts:\n- Returns are allowed within 30 days with a receipt.\n- Refunds go back to the card.\n- Larger sizes come in gray and navy only.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hi there, how can I help you today?",
+     "meaning": "The clerk greets you."
+    },
+    "goals": [
+     {
+      "text": "Say what's wrong",
+      "hints": [
+       "small",
+       "fit",
+       "big"
+      ]
+     },
+     {
+      "text": "Ask for another size",
+      "hints": [
+       "larger",
+       "bigger",
+       "size",
+       "medium",
+       "large"
+      ]
+     },
+     {
+      "text": "Mention the receipt",
+      "hints": [
+       "receipt"
+      ]
+     },
+     {
+      "text": "Ask about a refund",
+      "hints": [
+       "refund",
+       "money back"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'd like to return this sweater.",
+     "It doesn't fit.",
+     "Do you have this in a larger size?",
+     "Here's my receipt."
+    ]
+   },
+   "items": [
+    {
+     "text": "I'd like to return this jacket.",
+     "meaning": "Ask for your money back.",
+     "build": "I'd like to return this jacket"
+    },
+    {
+     "text": "It doesn't fit.",
+     "meaning": "Say the size is wrong."
+    },
+    {
+     "text": "It stopped working after two days.",
+     "meaning": "Say a product broke.",
+     "build": "it stopped working after two days"
+    },
+    {
+     "text": "Do you have this in a larger size?",
+     "meaning": "Ask for a bigger size.",
+     "build": "do you have this in a larger size"
+    },
+    {
+     "text": "Can I exchange it for a different color?",
+     "meaning": "Swap for another colour.",
+     "build": "can I exchange it for a different color"
+    },
+    {
+     "text": "Do you have the receipt?",
+     "meaning": "Staff asking for proof you bought it there."
+    },
+    {
+     "text": "Can I get a refund?",
+     "meaning": "Ask for your money back.",
+     "build": "can I get a refund"
+    },
+    {
+     "text": "We can give you store credit.",
+     "meaning": "Money you can spend only in that shop."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-interview",
+   "title": "A job interview",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Talk about your experience and strengths, and ask about next steps.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "I've been working … for … is the most natural way to talk about a job you still have.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I've been + -ing + for …",
+     "explain": "Experience that continues now: I've been working in sales for five years."
+    },
+    {
+     "form": "I'm responsible for + -ing",
+     "explain": "Your role: I'm responsible for managing a team."
+    },
+    {
+     "form": "One of my strengths is …",
+     "explain": "A modest way to talk about what you're good at."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Interviewer",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Ken",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Thanks for coming in, Ken. Tell me about yourself.",
+      "meaning": "The interview starts."
+     },
+     {
+      "who": "B",
+      "text": "I've been working as a sales manager at a travel company for four years.",
+      "meaning": "His current job."
+     },
+     {
+      "who": "A",
+      "text": "What are you responsible for?",
+      "meaning": "She asks about his role."
+     },
+     {
+      "who": "B",
+      "text": "I manage a team of six and look after our biggest clients.",
+      "meaning": "His responsibilities."
+     },
+     {
+      "who": "A",
+      "text": "Why do you want to work here?",
+      "meaning": "Why this company?"
+     },
+     {
+      "who": "B",
+      "text": "I love your products, and I'm looking for a new challenge.",
+      "meaning": "His reasons."
+     },
+     {
+      "who": "A",
+      "text": "What's one of your strengths?",
+      "meaning": "She asks about strengths."
+     },
+     {
+      "who": "B",
+      "text": "I'm good at listening to customers and solving their problems.",
+      "meaning": "His strength."
+     },
+     {
+      "who": "A",
+      "text": "Great. Do you have any questions for me?",
+      "meaning": "His turn to ask."
+     },
+     {
+      "who": "B",
+      "text": "Yes. What are the next steps?",
+      "meaning": "He asks what happens next."
+     },
+     {
+      "who": "A",
+      "text": "We'll contact you by the end of next week.",
+      "meaning": "The answer."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What is Ken's job now?",
+      "answer": "Sales manager at a travel company",
+      "wrong": [
+       "Teacher",
+       "Engineer at a travel company",
+       "Sales manager at a bank"
+      ]
+     },
+     {
+      "q": "How long has he done it?",
+      "answer": "Four years",
+      "wrong": [
+       "Six years",
+       "Two years",
+       "Fourteen years"
+      ]
+     },
+     {
+      "q": "How big is his team?",
+      "answer": "Six people",
+      "wrong": [
+       "Four people",
+       "Ten people",
+       "He has no team"
+      ]
+     },
+     {
+      "q": "What happens next?",
+      "answer": "They'll contact him by the end of next week",
+      "wrong": [
+       "He starts tomorrow",
+       "A second interview today",
+       "He has to call them"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the interviewer",
+    "voice": "woman",
+    "you": "You're interviewing for a project coordinator job.",
+    "system": "You are playing a hiring manager interviewing a candidate. Facts:\n- You're hiring a project coordinator.\n- Ask the candidate to introduce themselves, why they want the job, and one strength.\n- At the end, say you'll email them within a week.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hi, thanks for coming in today. Could you start by telling me a little about yourself?",
+     "meaning": "The interviewer's first question."
+    },
+    "goals": [
+     {
+      "text": "Describe your experience",
+      "hints": [
+       "years",
+       "working",
+       "worked"
+      ]
+     },
+     {
+      "text": "Say what you're responsible for",
+      "hints": [
+       "responsible",
+       "manage",
+       "in charge"
+      ]
+     },
+     {
+      "text": "Name a strength",
+      "hints": [
+       "strength",
+       "good at"
+      ]
+     },
+     {
+      "text": "Ask about next steps",
+      "hints": [
+       "next steps",
+       "hear back",
+       "when will"
+      ]
+     }
+    ],
+    "phrases": [
+     "I've been working as a designer for three years.",
+     "I'm responsible for planning projects.",
+     "One of my strengths is organization.",
+     "What are the next steps?"
+    ]
+   },
+   "items": [
+    {
+     "text": "Tell me about yourself.",
+     "meaning": "The classic first interview question."
+    },
+    {
+     "text": "I've been working in marketing for five years.",
+     "meaning": "Describe experience you still have.",
+     "build": "I've been working in marketing for five years",
+     "also": [
+      "for five years I've been working in marketing"
+     ]
+    },
+    {
+     "text": "I'm responsible for managing a team of four.",
+     "meaning": "Describe your role.",
+     "build": "I'm responsible for managing a team of four"
+    },
+    {
+     "text": "One of my strengths is solving problems.",
+     "meaning": "Talk about yourself without boasting.",
+     "build": "one of my strengths is solving problems"
+    },
+    {
+     "text": "Why do you want to work here?",
+     "meaning": "Why this company?"
+    },
+    {
+     "text": "I'm looking for a new challenge.",
+     "meaning": "A positive reason for changing jobs.",
+     "build": "I'm looking for a new challenge"
+    },
+    {
+     "text": "What are the next steps?",
+     "meaning": "Ask what happens after the interview.",
+     "build": "what are the next steps"
+    },
+    {
+     "text": "Thank you for your time.",
+     "meaning": "End an interview politely."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-directions",
+   "title": "Directions",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Ask the way, follow directions, and check you understood.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Repeat the key part back (Two blocks, then right?) to check you heard it right.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "Go straight / Turn left / Turn right",
+     "explain": "The basic moves."
+    },
+    {
+     "form": "It's on your left / right",
+     "explain": "Where it is when you get there."
+    },
+    {
+     "form": "next to / across from / between",
+     "explain": "Landmarks: It's across from the bank."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Visitor",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Local",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Excuse me, how do I get to the art museum?",
+      "meaning": "She asks the way."
+     },
+     {
+      "who": "B",
+      "text": "Sure. Go straight down this street for two blocks.",
+      "meaning": "First step."
+     },
+     {
+      "who": "A",
+      "text": "Two blocks, OK.",
+      "meaning": "She repeats it to check."
+     },
+     {
+      "who": "B",
+      "text": "Then turn right at the traffic light. The museum is on your left, across from a big park.",
+      "meaning": "Next steps and a landmark."
+     },
+     {
+      "who": "A",
+      "text": "Is it within walking distance?",
+      "meaning": "Can she walk?"
+     },
+     {
+      "who": "B",
+      "text": "Yes, it's about ten minutes on foot.",
+      "meaning": "How long."
+     },
+     {
+      "who": "A",
+      "text": "Great. Is there a café nearby?",
+      "meaning": "Another question."
+     },
+     {
+      "who": "B",
+      "text": "There's one right next to the museum. You can't miss it.",
+      "meaning": "Easy to find."
+     },
+     {
+      "who": "A",
+      "text": "Thank you so much!",
+      "meaning": "She thanks him."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where does the visitor want to go?",
+      "answer": "The art museum",
+      "wrong": [
+       "The park",
+       "The train station",
+       "A café"
+      ]
+     },
+     {
+      "q": "Where should she turn?",
+      "answer": "Right at the traffic light",
+      "wrong": [
+       "Left at the traffic light",
+       "Right after one block",
+       "Left at the park"
+      ]
+     },
+     {
+      "q": "What is the museum across from?",
+      "answer": "A big park",
+      "wrong": [
+       "A café",
+       "A bank",
+       "The station"
+      ]
+     },
+     {
+      "q": "How long is the walk?",
+      "answer": "About ten minutes",
+      "wrong": [
+       "Two minutes",
+       "Half an hour",
+       "An hour"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a local person",
+    "voice": "man",
+    "you": "You're a visitor and need to find the nearest pharmacy.",
+    "system": "You are playing a friendly local person on the street. Facts:\n- The nearest pharmacy: walk straight for three blocks, turn left at the bank; it's on the right, next to a bakery.\n- It takes about eight minutes on foot.\n- It closes at 9 p.m.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hi, you look a little lost. Can I help you find something?",
+     "meaning": "A local offers help."
+    },
+    "goals": [
+     {
+      "text": "Say you're lost or need help",
+      "hints": [
+       "lost",
+       "looking for",
+       "help"
+      ]
+     },
+     {
+      "text": "Ask the way",
+      "hints": [
+       "how do i get",
+       "where is",
+       "the way"
+      ]
+     },
+     {
+      "text": "Check a turn",
+      "hints": [
+       "left",
+       "right",
+       "turn"
+      ]
+     },
+     {
+      "text": "Ask how far it is",
+      "hints": [
+       "far",
+       "walk",
+       "how long",
+       "minutes"
+      ]
+     }
+    ],
+    "phrases": [
+     "I think I'm lost.",
+     "How do I get to the pharmacy?",
+     "Turn left at the bank?",
+     "Is it within walking distance?"
+    ]
+   },
+   "items": [
+    {
+     "text": "How do I get to the train station?",
+     "meaning": "Ask the way.",
+     "build": "how do I get to the train station"
+    },
+    {
+     "text": "Go straight for two blocks.",
+     "meaning": "Keep walking ahead past two streets.",
+     "build": "go straight for two blocks"
+    },
+    {
+     "text": "Turn left at the traffic light.",
+     "meaning": "Where to turn.",
+     "build": "turn left at the traffic light"
+    },
+    {
+     "text": "It's on your right.",
+     "meaning": "Which side it will be on."
+    },
+    {
+     "text": "It's across from the post office.",
+     "meaning": "Use a landmark.",
+     "build": "it's across from the post office"
+    },
+    {
+     "text": "Is it within walking distance?",
+     "meaning": "Ask if you can walk there.",
+     "build": "is it within walking distance"
+    },
+    {
+     "text": "You can't miss it.",
+     "meaning": "It's easy to find."
+    },
+    {
+     "text": "I think I'm lost.",
+     "meaning": "Ask for help when you don't know where you are."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-hotel",
+   "title": "A problem at the hotel",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Explain a problem calmly and get it fixed.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Would it be possible to …? is the most polite way to ask for something.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "There's a problem with …",
+     "explain": "Start calmly: There's a problem with my room."
+    },
+    {
+     "form": "… isn't working",
+     "explain": "The heater isn't working. The Wi-Fi isn't working."
+    },
+    {
+     "form": "Would it be possible to …?",
+     "explain": "Very polite: Would it be possible to change rooms?"
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Guest",
+      "voice": "man"
+     },
+     "B": {
+      "name": "Front desk",
+      "voice": "woman"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'm in room 412. There's a problem with my room.",
+      "meaning": "He gives his room number.",
+      "say": "Hi, I'm in room four twelve. There's a problem with my room."
+     },
+     {
+      "who": "B",
+      "text": "I'm sorry to hear that. What's wrong?",
+      "meaning": "She asks what's wrong."
+     },
+     {
+      "who": "A",
+      "text": "The heater isn't working, and it's really cold.",
+      "meaning": "The problem."
+     },
+     {
+      "who": "B",
+      "text": "I apologize. I can send someone up right away.",
+      "meaning": "She offers a fix."
+     },
+     {
+      "who": "A",
+      "text": "Would it be possible to change rooms instead? I have an early meeting.",
+      "meaning": "He asks for another room."
+     },
+     {
+      "who": "B",
+      "text": "Of course. We have a room on the sixth floor. It's a little bigger, too.",
+      "meaning": "A new room."
+     },
+     {
+      "who": "A",
+      "text": "Perfect, thank you. What time is checkout?",
+      "meaning": "He asks about checkout."
+     },
+     {
+      "who": "B",
+      "text": "It's eleven a.m., but I can give you a late checkout at one p.m.",
+      "meaning": "Checkout times."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What room is the guest in?",
+      "answer": "412",
+      "wrong": [
+       "214",
+       "421",
+       "612"
+      ]
+     },
+     {
+      "q": "What's the problem?",
+      "answer": "The heater isn't working",
+      "wrong": [
+       "There's no hot water",
+       "It's too noisy",
+       "The Wi-Fi is down"
+      ]
+     },
+     {
+      "q": "Where is the new room?",
+      "answer": "On the sixth floor",
+      "wrong": [
+       "On the fourth floor",
+       "On the second floor",
+       "In another hotel"
+      ]
+     },
+     {
+      "q": "What time is his late checkout?",
+      "answer": "1 p.m.",
+      "wrong": [
+       "11 a.m.",
+       "12 p.m.",
+       "3 p.m."
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the front desk clerk",
+    "voice": "woman",
+    "you": "You're a hotel guest. The Wi-Fi in your room doesn't work and you need it for work.",
+    "system": "You are playing a hotel front desk clerk. Facts:\n- The guest is in room 305.\n- The Wi-Fi on the third floor is down today.\n- You can move them to the seventh floor, where the Wi-Fi works, or give them a free coffee voucher.\n- Breakfast is 6:30 to 10 a.m.\n- Checkout is at noon.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Good evening, front desk. How can I help you?",
+     "meaning": "The front desk answers."
+    },
+    "goals": [
+     {
+      "text": "Give your room number",
+      "hints": [
+       "room"
+      ]
+     },
+     {
+      "text": "Explain the problem",
+      "hints": [
+       "wi-fi",
+       "wifi",
+       "internet",
+       "isn't working",
+       "doesn't work"
+      ]
+     },
+     {
+      "text": "Ask to change rooms",
+      "hints": [
+       "change rooms",
+       "another room",
+       "move"
+      ]
+     },
+     {
+      "text": "Ask about checkout or breakfast",
+      "hints": [
+       "checkout",
+       "check out",
+       "breakfast"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'm in room 305.",
+     "The Wi-Fi isn't working.",
+     "Would it be possible to change rooms?",
+     "What time is checkout?"
+    ]
+   },
+   "items": [
+    {
+     "text": "I have a reservation under the name Kim.",
+     "meaning": "Check in.",
+     "build": "I have a reservation under the name Kim"
+    },
+    {
+     "text": "There's a problem with my room.",
+     "meaning": "Start a complaint calmly.",
+     "build": "there's a problem with my room"
+    },
+    {
+     "text": "The air conditioning isn't working.",
+     "meaning": "Say something is broken.",
+     "build": "the air conditioning isn't working"
+    },
+    {
+     "text": "There's no hot water.",
+     "meaning": "Another common problem."
+    },
+    {
+     "text": "It's very noisy at night.",
+     "meaning": "Complain about noise.",
+     "build": "it's very noisy at night",
+     "also": [
+      "at night it's very noisy"
+     ]
+    },
+    {
+     "text": "Would it be possible to change rooms?",
+     "meaning": "A very polite request.",
+     "build": "would it be possible to change rooms"
+    },
+    {
+     "text": "What time is checkout?",
+     "meaning": "Ask when you must leave.",
+     "build": "what time is checkout"
+    },
+    {
+     "text": "Could I get a late checkout?",
+     "meaning": "Ask to leave later than usual.",
+     "build": "could I get a late checkout"
+    }
+   ]
+  },
+  {
+   "id": "en-l3-tickets",
+   "title": "Buying tickets",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Buy the right ticket and understand times, changes and platforms.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "A direct train goes all the way without changing.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "a one-way / round-trip ticket to …",
+     "explain": "Say what ticket you want."
+    },
+    {
+     "form": "What time does it leave / arrive?",
+     "explain": "Ask the schedule."
+    },
+    {
+     "form": "Which platform / gate?",
+     "explain": "Ask where to go."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Traveler",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Agent",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'd like a ticket to Philadelphia for tomorrow morning.",
+      "meaning": "She says where and when."
+     },
+     {
+      "who": "B",
+      "text": "One-way or round-trip?",
+      "meaning": "Which kind?"
+     },
+     {
+      "who": "A",
+      "text": "Round-trip, please. I'm coming back on Sunday.",
+      "meaning": "There and back."
+     },
+     {
+      "who": "B",
+      "text": "There's a train at seven fifteen and one at nine forty.",
+      "meaning": "Two times."
+     },
+     {
+      "who": "A",
+      "text": "Is the nine forty a direct train?",
+      "meaning": "She asks about changes."
+     },
+     {
+      "who": "B",
+      "text": "Yes, it is. The seven fifteen stops in Newark, and you change trains there.",
+      "meaning": "The difference."
+     },
+     {
+      "who": "A",
+      "text": "Then the nine forty, please. When does it arrive?",
+      "meaning": "Her choice."
+     },
+     {
+      "who": "B",
+      "text": "At eleven oh five. That's eighty-nine dollars round-trip. It leaves from platform six.",
+      "meaning": "Arrival, price and platform."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where is she going?",
+      "answer": "Philadelphia",
+      "wrong": [
+       "Boston",
+       "Newark",
+       "New York"
+      ]
+     },
+     {
+      "q": "Which train does she choose?",
+      "answer": "The 9:40",
+      "wrong": [
+       "The 7:15",
+       "The 11:05",
+       "A Sunday train"
+      ]
+     },
+     {
+      "q": "Why does she choose it?",
+      "answer": "It's direct",
+      "wrong": [
+       "It's cheaper",
+       "It's earlier",
+       "The other one is sold out"
+      ]
+     },
+     {
+      "q": "Which platform does it leave from?",
+      "answer": "Platform 6",
+      "wrong": [
+       "Platform 9",
+       "Platform 7",
+       "Platform 5"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the ticket agent",
+    "voice": "man",
+    "you": "You want a train ticket to Washington for Friday.",
+    "system": "You are playing a ticket agent at a train station. Facts:\n- Trains to Washington on Friday leave at 8:00 a.m. (direct, $65 one-way) and 1:30 p.m. (change in Baltimore, $48 one-way).\n- Round-trip is double.\n- The trip takes about three hours.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hi, where are you headed today?",
+     "meaning": "The agent asks where you're going."
+    },
+    "goals": [
+     {
+      "text": "Say where you're going",
+      "hints": [
+       "washington"
+      ]
+     },
+     {
+      "text": "Say which day",
+      "hints": [
+       "friday"
+      ]
+     },
+     {
+      "text": "Ask the times",
+      "hints": [
+       "what time",
+       "when",
+       "leave"
+      ]
+     },
+     {
+      "text": "Ask the price",
+      "hints": [
+       "how much",
+       "price",
+       "cost"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'd like a ticket to Washington.",
+     "For Friday, please.",
+     "What time does it leave?",
+     "How much is a round-trip ticket?"
+    ]
+   },
+   "items": [
+    {
+     "text": "I'd like a round-trip ticket to Boston.",
+     "meaning": "Ask for a ticket there and back.",
+     "build": "I'd like a round-trip ticket to Boston"
+    },
+    {
+     "text": "One-way or round-trip?",
+     "meaning": "The ticket seller asks which kind."
+    },
+    {
+     "text": "What time does the next train leave?",
+     "meaning": "Ask the schedule.",
+     "build": "what time does the next train leave"
+    },
+    {
+     "text": "When does it arrive?",
+     "meaning": "Ask the arrival time.",
+     "build": "when does it arrive"
+    },
+    {
+     "text": "Is there a direct train?",
+     "meaning": "Ask if you can go without changing.",
+     "build": "is there a direct train"
+    },
+    {
+     "text": "Do I need to change trains?",
+     "meaning": "Ask about changes.",
+     "build": "do I need to change trains"
+    },
+    {
+     "text": "Which platform does it leave from?",
+     "meaning": "Ask where to go.",
+     "build": "which platform does it leave from"
+    },
+    {
+     "text": "Can I get a window seat?",
+     "meaning": "Ask for a seat by the window.",
+     "build": "can I get a window seat"
+    }
+   ]
+  },
+  {
+   "id": "en-l3-invite",
+   "title": "Invitations: yes and no",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Invite someone, accept warmly, or say no kindly.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "A kind no has three parts: thanks, a short reason, and another idea.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "Would you like to …?",
+     "explain": "Invite politely: Would you like to join us?"
+    },
+    {
+     "form": "I'd love to, but …",
+     "explain": "Say no kindly: I'd love to, but I have plans."
+    },
+    {
+     "form": "How about …?",
+     "explain": "Suggest something else: How about Sunday?"
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Anna",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Ben",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hey Ben, a few of us are going bowling on Saturday. Would you like to come?",
+      "meaning": "She invites him."
+     },
+     {
+      "who": "B",
+      "text": "Thanks for inviting me! I'd love to, but I'm helping my sister move on Saturday.",
+      "meaning": "A kind no with a reason."
+     },
+     {
+      "who": "A",
+      "text": "Oh, no problem. How about Sunday afternoon? We're having a barbecue at my place.",
+      "meaning": "Another idea."
+     },
+     {
+      "who": "B",
+      "text": "Sunday works! What time?",
+      "meaning": "He accepts."
+     },
+     {
+      "who": "A",
+      "text": "Around three.",
+      "meaning": "The time."
+     },
+     {
+      "who": "B",
+      "text": "Great. Should I bring anything?",
+      "meaning": "He offers to help."
+     },
+     {
+      "who": "A",
+      "text": "Maybe some drinks?",
+      "meaning": "Her answer."
+     },
+     {
+      "who": "B",
+      "text": "Sure, I'll bring drinks. See you Sunday!",
+      "meaning": "Plans made."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What's the plan for Saturday?",
+      "answer": "Bowling",
+      "wrong": [
+       "A barbecue",
+       "A movie",
+       "Hiking"
+      ]
+     },
+     {
+      "q": "Why can't Ben go on Saturday?",
+      "answer": "He's helping his sister move",
+      "wrong": [
+       "He has to work",
+       "He's sick",
+       "He's out of town"
+      ]
+     },
+     {
+      "q": "When is the barbecue?",
+      "answer": "Sunday around 3",
+      "wrong": [
+       "Saturday at 3",
+       "Sunday morning",
+       "Sunday at 7"
+      ]
+     },
+     {
+      "q": "What will Ben bring?",
+      "answer": "Drinks",
+      "wrong": [
+       "Dessert",
+       "A salad",
+       "Nothing"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "your coworker",
+    "voice": "man",
+    "you": "A coworker invites you out. Say no to the first plan kindly, then agree to another time.",
+    "system": "You are playing a friendly coworker. Facts:\n- Invite them to a concert this Friday night.\n- If they can't come, suggest lunch on Tuesday at the Thai place across the street at 12:30.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hey! I have an extra ticket for a concert this Friday night. Would you like to come?",
+     "meaning": "Your coworker invites you."
+    },
+    "goals": [
+     {
+      "text": "Say no kindly",
+      "hints": [
+       "love to, but",
+       "sorry",
+       "can't",
+       "have plans"
+      ]
+     },
+     {
+      "text": "Thank them",
+      "hints": [
+       "thank",
+       "thanks"
+      ]
+     },
+     {
+      "text": "Agree to another time",
+      "hints": [
+       "sounds good",
+       "works",
+       "sure",
+       "yes"
+      ]
+     },
+     {
+      "text": "Ask the time or place",
+      "hints": [
+       "what time",
+       "where"
+      ]
+     }
+    ],
+    "phrases": [
+     "Thanks for inviting me!",
+     "I'd love to, but I already have plans.",
+     "That sounds great.",
+     "What time works for you?"
+    ]
+   },
+   "items": [
+    {
+     "text": "Would you like to join us for dinner on Friday?",
+     "meaning": "Invite someone politely.",
+     "build": "would you like to join us for dinner on Friday"
+    },
+    {
+     "text": "I'd love to!",
+     "meaning": "Say yes warmly."
+    },
+    {
+     "text": "I'd love to, but I already have plans.",
+     "meaning": "Say no kindly.",
+     "build": "I'd love to but I already have plans"
+    },
+    {
+     "text": "How about next weekend?",
+     "meaning": "Suggest another time.",
+     "build": "how about next weekend"
+    },
+    {
+     "text": "Thanks for inviting me.",
+     "meaning": "Thank the person.",
+     "build": "thanks for inviting me"
+    },
+    {
+     "text": "What time works for you?",
+     "meaning": "Ask the other person to choose a time.",
+     "build": "what time works for you"
+    },
+    {
+     "text": "Should I bring anything?",
+     "meaning": "Ask if you should bring food or drinks.",
+     "build": "should I bring anything"
+    },
+    {
+     "text": "Maybe another time.",
+     "meaning": "Leave the door open."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-bank",
+   "title": "At the bank",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Open an account, ask about fees and fix card problems.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "A checking account is for everyday spending. A debit card takes money straight from it.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I'd like to open / close …",
+     "explain": "Banking requests."
+    },
+    {
+     "form": "What do I need to …?",
+     "explain": "Ask what to bring or do."
+    },
+    {
+     "form": "Is there a fee for …?",
+     "explain": "Ask about charges."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Maria",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Banker",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'd like to open a checking account.",
+      "meaning": "She says what she wants."
+     },
+     {
+      "who": "B",
+      "text": "Of course. Do you have a photo ID and proof of address?",
+      "meaning": "He asks for documents."
+     },
+     {
+      "who": "A",
+      "text": "Yes, here's my passport and a recent electric bill.",
+      "meaning": "She has them."
+     },
+     {
+      "who": "B",
+      "text": "Perfect. This account has no monthly fee if you keep at least five hundred dollars in it.",
+      "meaning": "The fee rule."
+     },
+     {
+      "who": "A",
+      "text": "And if I have less?",
+      "meaning": "She checks."
+     },
+     {
+      "who": "B",
+      "text": "Then the fee is ten dollars a month.",
+      "meaning": "The fee."
+     },
+     {
+      "who": "A",
+      "text": "OK. Can I also order a debit card today?",
+      "meaning": "She asks for a card."
+     },
+     {
+      "who": "B",
+      "text": "Yes, it will arrive by mail in five to seven days.",
+      "meaning": "When it comes."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What kind of account does Maria open?",
+      "answer": "A checking account",
+      "wrong": [
+       "A savings account",
+       "A credit card",
+       "A loan"
+      ]
+     },
+     {
+      "q": "What does she use as proof of address?",
+      "answer": "An electric bill",
+      "wrong": [
+       "A phone bill",
+       "Her lease",
+       "A letter from work"
+      ]
+     },
+     {
+      "q": "What's the fee if she has less than $500?",
+      "answer": "$10 a month",
+      "wrong": [
+       "$5 a month",
+       "$500",
+       "There's no fee"
+      ]
+     },
+     {
+      "q": "When will her card arrive?",
+      "answer": "In five to seven days",
+      "wrong": [
+       "Today",
+       "Tomorrow",
+       "In two weeks"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the bank teller",
+    "voice": "man",
+    "you": "You want to open a bank account and ask about fees.",
+    "system": "You are playing a bank teller. Facts:\n- Opening an account needs a photo ID and proof of address.\n- The basic account costs $5 a month, but it's free for students.\n- Debit cards arrive in one week.\n- The bank is open 9 a.m. to 5 p.m., Monday to Friday.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Good morning! What can I help you with today?",
+     "meaning": "The teller greets you."
+    },
+    "goals": [
+     {
+      "text": "Ask to open an account",
+      "hints": [
+       "open",
+       "account"
+      ]
+     },
+     {
+      "text": "Ask what you need",
+      "hints": [
+       "need",
+       "documents",
+       "bring"
+      ]
+     },
+     {
+      "text": "Ask about fees",
+      "hints": [
+       "fee",
+       "cost",
+       "charge"
+      ]
+     },
+     {
+      "text": "Ask about a debit card",
+      "hints": [
+       "card"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'd like to open an account.",
+     "What documents do I need?",
+     "Is there a monthly fee?",
+     "When will my card arrive?"
+    ]
+   },
+   "items": [
+    {
+     "text": "I'd like to open a checking account.",
+     "meaning": "Ask to open an everyday account.",
+     "build": "I'd like to open a checking account"
+    },
+    {
+     "text": "What documents do I need?",
+     "meaning": "Ask what to bring.",
+     "build": "what documents do I need"
+    },
+    {
+     "text": "Here's my passport and proof of address.",
+     "meaning": "Show your ID and a bill or letter with your address."
+    },
+    {
+     "text": "Is there a monthly fee?",
+     "meaning": "Ask about charges.",
+     "build": "is there a monthly fee"
+    },
+    {
+     "text": "I'd like to deposit this check.",
+     "meaning": "Put a check into your account.",
+     "build": "I'd like to deposit this check"
+    },
+    {
+     "text": "I'd like to exchange some euros.",
+     "meaning": "Change money into another currency."
+    },
+    {
+     "text": "My card was declined.",
+     "meaning": "Your card didn't work in a shop.",
+     "build": "my card was declined"
+    },
+    {
+     "text": "I think I lost my debit card.",
+     "meaning": "Report a lost card.",
+     "build": "I think I lost my debit card"
+    }
+   ]
+  },
+  {
+   "id": "en-l3-story",
+   "title": "Telling what happened",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Talk about experiences and tell a story in order.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Have you ever …? asks about any time in your life. Use the simple past (I went) once you give a time or details.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "First … then … after that … finally …",
+     "explain": "Put events in order."
+    },
+    {
+     "form": "Have you ever …?",
+     "explain": "Ask about experiences: Have you ever been to Japan?"
+    },
+    {
+     "form": "While I was + -ing, …",
+     "explain": "Background and action: While I was waiting, it started to rain."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Lisa",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Dan",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Dan! How was your trip to Portugal?",
+      "meaning": "She asks about his trip."
+     },
+     {
+      "who": "B",
+      "text": "Amazing. Have you ever been there?",
+      "meaning": "He asks back."
+     },
+     {
+      "who": "A",
+      "text": "No, never. What did you do?",
+      "meaning": "She hasn't been."
+     },
+     {
+      "who": "B",
+      "text": "First we spent three days in Lisbon. Then we took the train to Porto.",
+      "meaning": "The order of the trip."
+     },
+     {
+      "who": "A",
+      "text": "What was the best part?",
+      "meaning": "The highlight?"
+     },
+     {
+      "who": "B",
+      "text": "The food, definitely. But on the last day, while we were walking by the river, it started to pour.",
+      "meaning": "The best part, and a twist."
+     },
+     {
+      "who": "A",
+      "text": "Oh no! What did you do?",
+      "meaning": "She wants to know more."
+     },
+     {
+      "who": "B",
+      "text": "We ran into a little café and waited for two hours. It was actually really fun.",
+      "meaning": "How it ended."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where did Dan go?",
+      "answer": "Portugal",
+      "wrong": [
+       "Spain",
+       "Italy",
+       "Japan"
+      ]
+     },
+     {
+      "q": "Where did they go first?",
+      "answer": "Lisbon",
+      "wrong": [
+       "Porto",
+       "The beach",
+       "Madrid"
+      ]
+     },
+     {
+      "q": "What was the best part?",
+      "answer": "The food",
+      "wrong": [
+       "The weather",
+       "The museums",
+       "The train"
+      ]
+     },
+     {
+      "q": "What happened on the last day?",
+      "answer": "It rained and they waited in a café",
+      "wrong": [
+       "They missed their train",
+       "They lost a bag",
+       "Dan got sick"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a friend",
+    "voice": "woman",
+    "you": "Your friend asks about a trip or a weekend you had. Tell the story in order.",
+    "system": "You are playing a curious friend. Facts:\n- Ask where they went, what they did first, what happened next, and what the best part was.\n- React with interest.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hey, welcome back! I heard you went away last weekend. Where did you go?",
+     "meaning": "Your friend asks about your trip."
+    },
+    "goals": [
+     {
+      "text": "Say where you went",
+      "hints": [
+       "went to",
+       "visited"
+      ]
+     },
+     {
+      "text": "Use first",
+      "hints": [
+       "first"
+      ]
+     },
+     {
+      "text": "Use then or after that",
+      "hints": [
+       "then",
+       "after that"
+      ]
+     },
+     {
+      "text": "Say what the best part was",
+      "hints": [
+       "best",
+       "favorite",
+       "loved"
+      ]
+     }
+    ],
+    "phrases": [
+     "I went to Chicago.",
+     "First we went to a museum.",
+     "After that, we had dinner by the lake.",
+     "The best part was the food."
+    ]
+   },
+   "items": [
+    {
+     "text": "Have you ever been to Japan?",
+     "meaning": "Ask about someone's experience.",
+     "build": "have you ever been to Japan"
+    },
+    {
+     "text": "I've been there twice.",
+     "meaning": "Say how many times.",
+     "build": "I've been there twice"
+    },
+    {
+     "text": "I've never tried it.",
+     "meaning": "Say you have no experience of something."
+    },
+    {
+     "text": "First we went to the beach, then we had lunch.",
+     "meaning": "Put two events in order."
+    },
+    {
+     "text": "After that, we walked around the old town.",
+     "meaning": "Add the next event.",
+     "build": "after that we walked around the old town"
+    },
+    {
+     "text": "While I was waiting, it started to rain.",
+     "meaning": "Background action, then something happens.",
+     "build": "while I was waiting it started to rain",
+     "also": [
+      "it started to rain while I was waiting"
+     ]
+    },
+    {
+     "text": "It was exhausting, but a lot of fun.",
+     "meaning": "Sum up how it felt."
+    },
+    {
+     "text": "What was the best part?",
+     "meaning": "Ask for the highlight.",
+     "build": "what was the best part"
+    }
+   ]
+  },
+  {
+   "id": "en-l3-pharmacy",
+   "title": "At the pharmacy",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Describe a minor illness, get the right medicine and understand the instructions.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Drowsy means sleepy. Non-drowsy medicine won't make you sleepy.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "Do you have anything for …?",
+     "explain": "Ask for medicine: Do you have anything for a headache?"
+    },
+    {
+     "form": "Take … every … hours / with food",
+     "explain": "Instructions."
+    },
+    {
+     "form": "Will it make me …?",
+     "explain": "Ask about side effects: drowsy, sick."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Customer",
+      "voice": "man"
+     },
+     "B": {
+      "name": "Pharmacist",
+      "voice": "woman"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, do you have anything for a cold?",
+      "meaning": "He asks for cold medicine."
+     },
+     {
+      "who": "B",
+      "text": "Sure. What are your symptoms?",
+      "meaning": "She asks what's wrong."
+     },
+     {
+      "who": "A",
+      "text": "I have a runny nose and a sore throat.",
+      "meaning": "His symptoms."
+     },
+     {
+      "who": "B",
+      "text": "Any fever?",
+      "meaning": "She checks."
+     },
+     {
+      "who": "A",
+      "text": "No, no fever.",
+      "meaning": "No fever."
+     },
+     {
+      "who": "B",
+      "text": "Then try this. Take two tablets every six hours, with food.",
+      "meaning": "Instructions."
+     },
+     {
+      "who": "A",
+      "text": "Will it make me drowsy? I have to drive later.",
+      "meaning": "His worry."
+     },
+     {
+      "who": "B",
+      "text": "It might. Here's a non-drowsy version. It's a little more expensive.",
+      "meaning": "Another option."
+     },
+     {
+      "who": "A",
+      "text": "That's fine. I'll take that one.",
+      "meaning": "His choice."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What are his symptoms?",
+      "answer": "A runny nose and a sore throat",
+      "wrong": [
+       "A fever and a cough",
+       "A headache",
+       "A stomachache"
+      ]
+     },
+     {
+      "q": "How should he take the first medicine?",
+      "answer": "Two tablets every six hours, with food",
+      "wrong": [
+       "One tablet every six hours",
+       "Two tablets once a day",
+       "One tablet every hour"
+      ]
+     },
+     {
+      "q": "Why is he worried about drowsiness?",
+      "answer": "He has to drive later",
+      "wrong": [
+       "He has a meeting",
+       "He can't sleep at night",
+       "He works at night"
+      ]
+     },
+     {
+      "q": "Which medicine does he choose?",
+      "answer": "The non-drowsy version",
+      "wrong": [
+       "The first one",
+       "Nothing",
+       "One that needs a prescription"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the pharmacist",
+    "voice": "woman",
+    "you": "You have a headache and a sore throat and need something you can take at work.",
+    "system": "You are playing a helpful pharmacist. Facts:\n- Recommend the regular medicine: two tablets every six hours, with food.\n- It can cause drowsiness.\n- A non-drowsy version costs $3 more.\n- No prescription is needed.\n- Don't take it with alcohol.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hi, what can I help you with today?",
+     "meaning": "The pharmacist greets you."
+    },
+    "goals": [
+     {
+      "text": "Describe your symptoms",
+      "hints": [
+       "headache",
+       "sore throat",
+       "cold",
+       "runny"
+      ]
+     },
+     {
+      "text": "Ask how to take it",
+      "hints": [
+       "how often",
+       "how many",
+       "take it"
+      ]
+     },
+     {
+      "text": "Ask about drowsiness",
+      "hints": [
+       "drowsy",
+       "sleepy"
+      ]
+     },
+     {
+      "text": "Ask the price",
+      "hints": [
+       "how much",
+       "price",
+       "cost"
+      ]
+     }
+    ],
+    "phrases": [
+     "Do you have anything for a headache?",
+     "How often should I take it?",
+     "Will it make me drowsy?",
+     "How much is it?"
+    ]
+   },
+   "items": [
+    {
+     "text": "Do you have anything for a cold?",
+     "meaning": "Ask for medicine for a problem.",
+     "build": "do you have anything for a cold"
+    },
+    {
+     "text": "I have a runny nose.",
+     "meaning": "Describe a cold symptom."
+    },
+    {
+     "text": "Take two tablets every six hours.",
+     "meaning": "How often to take medicine.",
+     "build": "take two tablets every six hours"
+    },
+    {
+     "text": "Take it with food.",
+     "meaning": "Eat something when you take it.",
+     "build": "take it with food"
+    },
+    {
+     "text": "Will it make me drowsy?",
+     "meaning": "Ask if it makes you sleepy.",
+     "build": "will it make me drowsy"
+    },
+    {
+     "text": "Is there a non-drowsy version?",
+     "meaning": "Ask for one that won't make you sleepy."
+    },
+    {
+     "text": "Do I need a prescription for this?",
+     "meaning": "Ask if a doctor must approve it."
+    },
+    {
+     "text": "Avoid alcohol while taking this.",
+     "meaning": "A common warning on medicine."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-delivery",
+   "title": "A delivery problem",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Call customer service about a late or damaged order and get it fixed.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "Was supposed to = was planned or expected, but didn't happen.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "hasn't + past participle + yet",
+     "explain": "Not yet: It hasn't arrived yet."
+    },
+    {
+     "form": "was supposed to …",
+     "explain": "Expected but didn't happen: It was supposed to arrive on Monday."
+    },
+    {
+     "form": "Could you send …?",
+     "explain": "Ask for a fix: Could you send a replacement?"
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Caller",
+      "voice": "man"
+     },
+     "B": {
+      "name": "Agent",
+      "voice": "woman"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi, I'm calling about an order. My package hasn't arrived yet.",
+      "meaning": "He explains the problem."
+     },
+     {
+      "who": "B",
+      "text": "I'm sorry about that. Can I have your order number?",
+      "meaning": "She asks for the number."
+     },
+     {
+      "who": "A",
+      "text": "Sure, it's 44719.",
+      "meaning": "The order number.",
+      "say": "Sure, it's four four seven one nine."
+     },
+     {
+      "who": "B",
+      "text": "Thank you. Let me look into that for you. It says it was delivered yesterday at three p.m.",
+      "meaning": "What the system shows."
+     },
+     {
+      "who": "A",
+      "text": "That's strange. I was home all day and nobody came.",
+      "meaning": "He disagrees."
+     },
+     {
+      "who": "B",
+      "text": "It may have gone to the wrong address. I can send a replacement today, or give you a refund.",
+      "meaning": "Two options."
+     },
+     {
+      "who": "A",
+      "text": "A replacement, please. Could you ask them to leave it at the front door?",
+      "meaning": "His choice."
+     },
+     {
+      "who": "B",
+      "text": "Of course. It will arrive by Thursday.",
+      "meaning": "When it will come."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What's the problem?",
+      "answer": "His package hasn't arrived",
+      "wrong": [
+       "It arrived damaged",
+       "It's the wrong item",
+       "It was too expensive"
+      ]
+     },
+     {
+      "q": "What does the system say?",
+      "answer": "It was delivered yesterday at 3 p.m.",
+      "wrong": [
+       "It's lost",
+       "It's still on its way",
+       "It was returned"
+      ]
+     },
+     {
+      "q": "What does he choose?",
+      "answer": "A replacement",
+      "wrong": [
+       "A refund",
+       "Store credit",
+       "To cancel the order"
+      ]
+     },
+     {
+      "q": "When will the new one arrive?",
+      "answer": "By Thursday",
+      "wrong": [
+       "Today",
+       "On Monday",
+       "Next week"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "the customer service agent",
+    "voice": "woman",
+    "you": "Your online order arrived damaged. Call customer service.",
+    "system": "You are playing a polite customer service agent. Facts:\n- Ask for the order number.\n- Apologize.\n- Offer a free replacement that arrives in 3 days, or a full refund in 5 business days.\n- The customer doesn't need to send the broken item back.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Thank you for calling. How can I help you today?",
+     "meaning": "Customer service answers."
+    },
+    "goals": [
+     {
+      "text": "Explain the problem",
+      "hints": [
+       "damaged",
+       "broken",
+       "hasn't arrived"
+      ]
+     },
+     {
+      "text": "Give your order number",
+      "hints": [
+       "order number",
+       "order"
+      ]
+     },
+     {
+      "text": "Ask for a replacement or refund",
+      "hints": [
+       "replacement",
+       "refund"
+      ]
+     },
+     {
+      "text": "Ask when",
+      "hints": [
+       "when",
+       "how long"
+      ]
+     }
+    ],
+    "phrases": [
+     "The item arrived damaged.",
+     "Here's my order number.",
+     "Could you send a replacement?",
+     "When will it arrive?"
+    ]
+   },
+   "items": [
+    {
+     "text": "My package hasn't arrived yet.",
+     "meaning": "Say a delivery is late.",
+     "build": "my package hasn't arrived yet"
+    },
+    {
+     "text": "It was supposed to arrive on Monday.",
+     "meaning": "Say when it was expected.",
+     "build": "it was supposed to arrive on Monday"
+    },
+    {
+     "text": "Here's my order number.",
+     "meaning": "Give the number for your order."
+    },
+    {
+     "text": "The item arrived damaged.",
+     "meaning": "Say it was broken when it came.",
+     "build": "the item arrived damaged"
+    },
+    {
+     "text": "Could you send a replacement?",
+     "meaning": "Ask for a new one.",
+     "build": "could you send a replacement"
+    },
+    {
+     "text": "I'd like a refund instead.",
+     "meaning": "Ask for your money back instead."
+    },
+    {
+     "text": "Please leave it at the front door.",
+     "meaning": "Delivery instructions.",
+     "build": "please leave it at the front door"
+    },
+    {
+     "text": "Let me look into that for you.",
+     "meaning": "What customer service says while checking."
+    }
+   ]
+  },
+  {
+   "id": "en-l3-meeting",
+   "title": "In a work meeting",
+   "level": 3,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Give an update, explain a delay and agree who does what.",
+   "tips": [
+    "Play the conversation first without reading, then read along, then try 0.5×.",
+    "I'll take care of it is how you volunteer for a task.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "Could you give us an update on …?",
+     "explain": "Ask for progress."
+    },
+    {
+     "form": "behind / ahead of schedule",
+     "explain": "Late / early."
+    },
+    {
+     "form": "I'll take care of …",
+     "explain": "Volunteer."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Manager",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Ryan",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "OK, everyone's here. Let's get started. Ryan, could you give us a quick update?",
+      "meaning": "The meeting begins."
+     },
+     {
+      "who": "B",
+      "text": "Sure. The new website design is finished, but testing is about a week behind schedule.",
+      "meaning": "His update."
+     },
+     {
+      "who": "A",
+      "text": "What happened?",
+      "meaning": "She asks why."
+     },
+     {
+      "who": "B",
+      "text": "Two people on the team were out sick.",
+      "meaning": "The reason."
+     },
+     {
+      "who": "A",
+      "text": "I see. Who's going to take care of testing?",
+      "meaning": "She asks who will do it."
+     },
+     {
+      "who": "B",
+      "text": "I'll take care of it. We can finish by next Friday.",
+      "meaning": "He volunteers."
+     },
+     {
+      "who": "A",
+      "text": "Great. Does anyone have any questions? No? Then let's wrap up here.",
+      "meaning": "The meeting ends."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What is finished?",
+      "answer": "The website design",
+      "wrong": [
+       "The testing",
+       "The launch",
+       "Nothing yet"
+      ]
+     },
+     {
+      "q": "How far behind is testing?",
+      "answer": "About a week",
+      "wrong": [
+       "Two weeks",
+       "A month",
+       "One day"
+      ]
+     },
+     {
+      "q": "Why is it behind?",
+      "answer": "Two people were out sick",
+      "wrong": [
+       "The computers broke",
+       "The client changed plans",
+       "The manager was away"
+      ]
+     },
+     {
+      "q": "Who will handle testing, and by when?",
+      "answer": "Ryan, by next Friday",
+      "wrong": [
+       "The manager, by Monday",
+       "A new hire, next month",
+       "Two coworkers, tomorrow"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "your manager",
+    "voice": "woman",
+    "you": "In a meeting, your manager asks for an update on your project. It's a little behind schedule.",
+    "system": "You are playing a manager running a team meeting. Facts:\n- Ask for an update, why it's behind, and when it will be finished.\n- If they ask for help, you can move one person from another team to help them for a week.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Okay, let's get started. Could you give us a quick update on your project?",
+     "meaning": "Your manager asks for an update."
+    },
+    "goals": [
+     {
+      "text": "Give an update",
+      "hints": [
+       "finished",
+       "done",
+       "update",
+       "working on"
+      ]
+     },
+     {
+      "text": "Explain a delay",
+      "hints": [
+       "behind",
+       "because",
+       "delay"
+      ]
+     },
+     {
+      "text": "Give a deadline",
+      "hints": [
+       "by",
+       "friday",
+       "next week"
+      ]
+     },
+     {
+      "text": "Ask for help",
+      "hints": [
+       "help",
+       "support",
+       "another person"
+      ]
+     }
+    ],
+    "phrases": [
+     "The design is finished.",
+     "We're about a week behind schedule because two people were sick.",
+     "We can finish it by Friday.",
+     "Could someone help us for a week?"
+    ]
+   },
+   "items": [
+    {
+     "text": "Let's get started.",
+     "meaning": "Begin a meeting.",
+     "build": "let's get started"
+    },
+    {
+     "text": "Could you give us a quick update?",
+     "meaning": "Ask someone to report on progress.",
+     "build": "could you give us a quick update"
+    },
+    {
+     "text": "We're about a week behind schedule.",
+     "meaning": "Say a project is late.",
+     "build": "we're about a week behind schedule"
+    },
+    {
+     "text": "Who's going to take care of this?",
+     "meaning": "Ask who will do a task.",
+     "build": "who's going to take care of this"
+    },
+    {
+     "text": "I'll take care of it.",
+     "meaning": "Volunteer for a task."
+    },
+    {
+     "text": "Can we finish it by Friday?",
+     "meaning": "Ask about a deadline.",
+     "build": "can we finish it by Friday"
+    },
+    {
+     "text": "Does anyone have any questions?",
+     "meaning": "Invite questions."
+    },
+    {
+     "text": "Let's wrap up here.",
+     "meaning": "End the meeting.",
+     "build": "let's wrap up here"
+    }
+   ]
+  },
+  {
+   "id": "en-l3-test",
+   "title": "Level 3 test",
+   "level": 3,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 3. Pass with 80% to open Level 4.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  },
+  {
+   "id": "en-l4-opinion",
+   "title": "Giving opinions",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Give your view, back it up, and invite other views.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "If you ask me sounds casual; In my opinion is neutral; It seems to me sounds careful.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "In my opinion / If you ask me / It seems to me",
+     "explain": "Three ways in, from neutral to casual to careful."
+    },
+    {
+     "form": "I'd say …",
+     "explain": "Softens an opinion."
+    },
+    {
+     "form": "What's your take on …?",
+     "explain": "Invite the other person's view."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Rachel",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Omar",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "So, the company wants to move to a four-day work week. What's your take on this?",
+      "meaning": "She asks his opinion."
+     },
+     {
+      "who": "B",
+      "text": "If you ask me, it's a great idea. People would be less tired and more focused.",
+      "meaning": "He's for it, with a reason."
+     },
+     {
+      "who": "A",
+      "text": "I see your point, but customers expect us to answer five days a week.",
+      "meaning": "She raises a concern."
+     },
+     {
+      "who": "B",
+      "text": "That's true. Maybe we could take turns, so someone is always here.",
+      "meaning": "He suggests a fix."
+     },
+     {
+      "who": "A",
+      "text": "It seems to me that would be hard to organize.",
+      "meaning": "She doubts it."
+     },
+     {
+      "who": "B",
+      "text": "It depends on the team. Ours is small, so it might work.",
+      "meaning": "He qualifies it."
+     },
+     {
+      "who": "A",
+      "text": "To be honest, I'm not convinced yet. Let's try it for one month and see.",
+      "meaning": "Her decision."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What is the company's plan?",
+      "answer": "A four-day work week",
+      "wrong": [
+       "Working from home",
+       "Longer hours",
+       "A new office"
+      ]
+     },
+     {
+      "q": "What is Omar's main argument?",
+      "answer": "People would be less tired and more focused",
+      "wrong": [
+       "It saves money",
+       "Customers prefer it",
+       "There would be fewer meetings"
+      ]
+     },
+     {
+      "q": "What is Rachel's concern?",
+      "answer": "Customers expect answers five days a week",
+      "wrong": [
+       "Omar's team is too big",
+       "It costs too much",
+       "The boss won't agree"
+      ]
+     },
+     {
+      "q": "What do they decide?",
+      "answer": "Try it for one month",
+      "wrong": [
+       "Reject the idea",
+       "Start next year",
+       "Ask the customers first"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a coworker",
+    "voice": "woman",
+    "you": "Your coworker asks your opinion about banning phones in meetings. Give your view, a reason, and react to theirs.",
+    "system": "You are playing a coworker discussing a new office rule. Facts:\n- You think phones should be banned in meetings because people don't listen.\n- But you admit people sometimes need them for urgent calls.\n- Ask their opinion and push back politely.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Hey, the manager wants to ban phones in all meetings. What's your take on this?",
+     "meaning": "Your coworker asks your opinion."
+    },
+    "goals": [
+     {
+      "text": "Give your opinion",
+      "hints": [
+       "in my opinion",
+       "i think",
+       "if you ask me",
+       "i'd say"
+      ]
+     },
+     {
+      "text": "Give a reason",
+      "hints": [
+       "because",
+       "since"
+      ]
+     },
+     {
+      "text": "Acknowledge their point",
+      "hints": [
+       "i see your point",
+       "that's true",
+       "fair point"
+      ]
+     },
+     {
+      "text": "Ask their view",
+      "hints": [
+       "what do you think",
+       "your take",
+       "what about you"
+      ]
+     }
+    ],
+    "phrases": [
+     "In my opinion, it's a good rule.",
+     "I see your point, but sometimes people need their phones.",
+     "It depends on the meeting.",
+     "What do you think?"
+    ]
+   },
+   "items": [
+    {
+     "text": "In my opinion, it's a great idea.",
+     "meaning": "Give a clear opinion.",
+     "build": "in my opinion it's a great idea"
+    },
+    {
+     "text": "If you ask me, it's too expensive.",
+     "meaning": "A casual way to give your view.",
+     "build": "if you ask me it's too expensive"
+    },
+    {
+     "text": "It seems to me that we need more time.",
+     "meaning": "A careful, softer opinion.",
+     "build": "it seems to me that we need more time"
+    },
+    {
+     "text": "I'd say it's worth trying.",
+     "meaning": "A soft way to give a view.",
+     "build": "I'd say it's worth trying"
+    },
+    {
+     "text": "What's your take on this?",
+     "meaning": "Ask someone's opinion (casual)."
+    },
+    {
+     "text": "I see your point.",
+     "meaning": "Show you understand, even if you disagree."
+    },
+    {
+     "text": "It depends on the situation.",
+     "meaning": "Say the answer isn't the same every time.",
+     "build": "it depends on the situation"
+    },
+    {
+     "text": "To be honest, I'm not convinced.",
+     "meaning": "Say you still have doubts."
+    }
+   ]
+  },
+  {
+   "id": "en-l4-agree",
+   "title": "Agreeing and disagreeing",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Agree strongly, agree partly, and disagree politely.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "I'm afraid I disagree sounds polite but firm. I'm not so sure about that is softer.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I couldn't agree more / That's a good point",
+     "explain": "Agree strongly / partly."
+    },
+    {
+     "form": "I see what you mean, but …",
+     "explain": "Agree a little, then add your view."
+    },
+    {
+     "form": "I'm afraid I disagree / I'm not so sure",
+     "explain": "Disagree politely."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Emma",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Jake",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "For our trip, I think we should rent a car. It's more flexible.",
+      "meaning": "Her idea."
+     },
+     {
+      "who": "B",
+      "text": "That's a good point, but parking in the city is expensive.",
+      "meaning": "Partly agrees."
+     },
+     {
+      "who": "A",
+      "text": "You might be right. What about trains?",
+      "meaning": "She considers another option."
+     },
+     {
+      "who": "B",
+      "text": "I'd prefer the train. We can relax and look out the window.",
+      "meaning": "His preference."
+     },
+     {
+      "who": "A",
+      "text": "I see what you mean, but the train doesn't go to the lake.",
+      "meaning": "A problem."
+     },
+     {
+      "who": "B",
+      "text": "Could we look at it another way? Train to the city, then rent a car for one day.",
+      "meaning": "A middle way."
+     },
+     {
+      "who": "A",
+      "text": "I couldn't agree more. Let's do that.",
+      "meaning": "Agreement."
+     }
+    ],
+    "questions": [
+     {
+      "q": "What was Emma's first idea?",
+      "answer": "Rent a car",
+      "wrong": [
+       "Take the train",
+       "Fly",
+       "Take the bus"
+      ]
+     },
+     {
+      "q": "What was Jake's concern?",
+      "answer": "Parking in the city is expensive",
+      "wrong": [
+       "He doesn't drive",
+       "Car rentals are closed",
+       "Driving is too slow"
+      ]
+     },
+     {
+      "q": "What's the problem with the train?",
+      "answer": "It doesn't go to the lake",
+      "wrong": [
+       "It's too expensive",
+       "It's slow",
+       "It's sold out"
+      ]
+     },
+     {
+      "q": "What is the final plan?",
+      "answer": "Train to the city, then a car for one day",
+      "wrong": [
+       "Drive the whole way",
+       "Train only",
+       "Cancel the trip"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a friend",
+    "voice": "man",
+    "you": "You and a friend are planning a weekend. Agree with some ideas and disagree politely with others.",
+    "system": "You are playing a friend planning a weekend. Facts:\n- You want to spend the whole weekend camping.\n- If your friend disagrees, you can accept camping for one night only.\n- The weather forecast says rain on Sunday.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "I have the perfect plan for this weekend: two nights of camping in the mountains! What do you think?",
+     "meaning": "Your friend shares a plan."
+    },
+    "goals": [
+     {
+      "text": "Agree with something",
+      "hints": [
+       "good point",
+       "agree",
+       "right",
+       "sounds"
+      ]
+     },
+     {
+      "text": "Disagree politely",
+      "hints": [
+       "not so sure",
+       "afraid",
+       "but"
+      ]
+     },
+     {
+      "text": "Suggest an alternative",
+      "hints": [
+       "how about",
+       "what about",
+       "could we",
+       "why don't we"
+      ]
+     },
+     {
+      "text": "Give a reason",
+      "hints": [
+       "because",
+       "since"
+      ]
+     }
+    ],
+    "phrases": [
+     "That's a good point, but it might rain.",
+     "I'm not so sure about that.",
+     "How about just one night?",
+     "Because it might rain on Sunday."
+    ]
+   },
+   "items": [
+    {
+     "text": "I couldn't agree more.",
+     "meaning": "Strong agreement."
+    },
+    {
+     "text": "That's a good point.",
+     "meaning": "Agree with part of what someone said."
+    },
+    {
+     "text": "I see what you mean, but I'm not sure it will work.",
+     "meaning": "Agree a little, then disagree.",
+     "build": "I see what you mean but I'm not sure it will work"
+    },
+    {
+     "text": "I'm afraid I disagree.",
+     "meaning": "Polite but firm disagreement.",
+     "build": "I'm afraid I disagree"
+    },
+    {
+     "text": "I'm not so sure about that.",
+     "meaning": "Soft disagreement.",
+     "build": "I'm not so sure about that"
+    },
+    {
+     "text": "You might be right.",
+     "meaning": "Partly accept someone's view."
+    },
+    {
+     "text": "Let's agree to disagree.",
+     "meaning": "End an argument kindly."
+    },
+    {
+     "text": "Could we look at it another way?",
+     "meaning": "Suggest a different angle.",
+     "build": "could we look at it another way"
+    }
+   ]
+  },
+  {
+   "id": "en-l4-linkers",
+   "title": "Because, although, if, unless",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Join ideas with reasons, contrasts and conditions.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "Although and even though go with a full clause (although it was expensive). However starts a new sentence.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "because / so",
+     "explain": "Reason / result."
+    },
+    {
+     "form": "although / even though / however",
+     "explain": "Contrast."
+    },
+    {
+     "form": "if / unless / as long as",
+     "explain": "Conditions."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Grace",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Leo",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "I heard you're leaving the company. Is that true?",
+      "meaning": "She checks a rumour."
+     },
+     {
+      "who": "B",
+      "text": "Yes. Although I like the team, the commute is two hours a day.",
+      "meaning": "A contrast and a reason."
+     },
+     {
+      "who": "A",
+      "text": "That's a lot. So where are you going?",
+      "meaning": "She asks where."
+     },
+     {
+      "who": "B",
+      "text": "A startup near my home. The salary is a bit lower. However, I'll save time and money.",
+      "meaning": "Pros and cons."
+     },
+     {
+      "who": "A",
+      "text": "Makes sense. If you need a reference, just ask me.",
+      "meaning": "An offer."
+     },
+     {
+      "who": "B",
+      "text": "Thanks! As long as I can walk to work, I'll be happy.",
+      "meaning": "His condition for happiness."
+     },
+     {
+      "who": "A",
+      "text": "We'll miss you, even though you always take the last cookie.",
+      "meaning": "A joke."
+     },
+     {
+      "who": "B",
+      "text": "Ha! I'll bring cookies on my last day, I promise.",
+      "meaning": "A promise."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Why is Leo leaving?",
+      "answer": "His commute is two hours a day",
+      "wrong": [
+       "He doesn't like the team",
+       "The pay is too low",
+       "He's moving abroad"
+      ]
+     },
+     {
+      "q": "Where is he going?",
+      "answer": "A startup near his home",
+      "wrong": [
+       "A bank",
+       "A bigger company",
+       "His own business"
+      ]
+     },
+     {
+      "q": "How is the salary at the new job?",
+      "answer": "A bit lower",
+      "wrong": [
+       "Higher",
+       "The same",
+       "Double"
+      ]
+     },
+     {
+      "q": "What does Grace offer?",
+      "answer": "To give him a reference",
+      "wrong": [
+       "To lend him her car",
+       "To help him move",
+       "To find him another job"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a friend",
+    "voice": "woman",
+    "you": "Your friend asks about a big decision you made (a move, a job, a course). Explain with because, although, if and so.",
+    "system": "You are playing a supportive friend. Facts:\n- Ask why they made the decision, what the downsides were, and what would happen if it doesn't work out.\n- Be supportive.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "So I heard you made a big decision recently. Tell me about it!",
+     "meaning": "Your friend asks about your decision."
+    },
+    "goals": [
+     {
+      "text": "Use because",
+      "hints": [
+       "because"
+      ]
+     },
+     {
+      "text": "Use although or even though",
+      "hints": [
+       "although",
+       "even though"
+      ]
+     },
+     {
+      "text": "Use if or unless",
+      "hints": [
+       "if",
+       "unless"
+      ]
+     },
+     {
+      "text": "Use so",
+      "hints": [
+       "so"
+      ]
+     }
+    ],
+    "phrases": [
+     "I decided to move because I wanted a change.",
+     "Although it was hard, I'm glad I did it.",
+     "If it doesn't work out, I can go back.",
+     "So I'm really happy."
+    ]
+   },
+   "items": [
+    {
+     "text": "I stayed home because it was raining.",
+     "meaning": "Give a reason.",
+     "build": "I stayed home because it was raining",
+     "also": [
+      "because it was raining I stayed home"
+     ]
+    },
+    {
+     "text": "Although it was expensive, it was worth it.",
+     "meaning": "Contrast two ideas.",
+     "build": "although it was expensive it was worth it",
+     "also": [
+      "it was worth it although it was expensive"
+     ]
+    },
+    {
+     "text": "If it rains tomorrow, we'll stay inside.",
+     "meaning": "A real condition about the future.",
+     "build": "if it rains tomorrow we'll stay inside",
+     "also": [
+      "we'll stay inside if it rains tomorrow"
+     ]
+    },
+    {
+     "text": "Unless you hurry, you'll miss the bus.",
+     "meaning": "Unless means 'if not'.",
+     "build": "unless you hurry you'll miss the bus",
+     "also": [
+      "you'll miss the bus unless you hurry"
+     ]
+    },
+    {
+     "text": "I was tired, so I went to bed early.",
+     "meaning": "Give a result.",
+     "build": "I was tired so I went to bed early"
+    },
+    {
+     "text": "However, the second plan is cheaper.",
+     "meaning": "Contrast with what was just said (formal)."
+    },
+    {
+     "text": "Even though I studied, the test was hard.",
+     "meaning": "A strong contrast.",
+     "build": "even though I studied the test was hard",
+     "also": [
+      "the test was hard even though I studied"
+     ]
+    },
+    {
+     "text": "As long as you call me, it's fine.",
+     "meaning": "Give a condition.",
+     "build": "as long as you call me it's fine",
+     "also": [
+      "it's fine as long as you call me"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "en-l4-story",
+   "title": "Telling a story well",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Tell a story with a hook, a twist and an ending.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "Storytellers often use the present tense for drama (So there I am…) or the past continuous for the scene (I was waiting…).",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "You'll never guess … / So there I was …",
+     "explain": "Start a story."
+    },
+    {
+     "form": "All of a sudden / At first / It turned out",
+     "explain": "The twist."
+    },
+    {
+     "form": "In the end / Long story short",
+     "explain": "The ending."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Kate",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Sam",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "You'll never guess what happened to me yesterday.",
+      "meaning": "The hook."
+     },
+     {
+      "who": "B",
+      "text": "What? Tell me!",
+      "meaning": "He wants to hear it."
+     },
+     {
+      "who": "A",
+      "text": "So there I was, on the train to work, and all of a sudden it stopped in a tunnel.",
+      "meaning": "The scene and the twist."
+     },
+     {
+      "who": "B",
+      "text": "Oh no. For how long?",
+      "meaning": "He asks a detail."
+     },
+     {
+      "who": "A",
+      "text": "Almost an hour! At first, everyone was quiet. Then the man next to me started talking.",
+      "meaning": "What happened."
+     },
+     {
+      "who": "B",
+      "text": "What happened next?",
+      "meaning": "He asks her to go on."
+     },
+     {
+      "who": "A",
+      "text": "It turned out that he works at my company, on the floor above me.",
+      "meaning": "The surprise."
+     },
+     {
+      "who": "B",
+      "text": "No way! Small world.",
+      "meaning": "His reaction."
+     },
+     {
+      "who": "A",
+      "text": "In the end, we arrived late together and explained it to my boss.",
+      "meaning": "The ending."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where was Kate?",
+      "answer": "On a train stuck in a tunnel",
+      "wrong": [
+       "On a bus",
+       "In an elevator",
+       "At the airport"
+      ]
+     },
+     {
+      "q": "How long were they stuck?",
+      "answer": "Almost an hour",
+      "wrong": [
+       "Ten minutes",
+       "Two hours",
+       "All morning"
+      ]
+     },
+     {
+      "q": "Who was the man?",
+      "answer": "Someone who works at her company",
+      "wrong": [
+       "An old classmate",
+       "Her neighbour",
+       "Her boss"
+      ]
+     },
+     {
+      "q": "How did it end?",
+      "answer": "They arrived late together and explained to her boss",
+      "wrong": [
+       "She went home",
+       "She lost her job",
+       "The train never moved"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a friend",
+    "voice": "man",
+    "you": "Tell your friend a short story about something unexpected that happened to you.",
+    "system": "You are playing a friend who loves stories. Facts:\n- Listen with interest.\n- Ask 'What happened next?', 'Really?', and 'How did it end?'.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "You look like you have a story to tell. What happened?",
+     "meaning": "Your friend wants to hear a story."
+    },
+    "goals": [
+     {
+      "text": "Start the story",
+      "hints": [
+       "you'll never guess",
+       "so there i was",
+       "yesterday",
+       "last week"
+      ]
+     },
+     {
+      "text": "Use all of a sudden or suddenly",
+      "hints": [
+       "all of a sudden",
+       "suddenly"
+      ]
+     },
+     {
+      "text": "Use it turned out",
+      "hints": [
+       "turned out"
+      ]
+     },
+     {
+      "text": "Finish the story",
+      "hints": [
+       "in the end",
+       "finally",
+       "long story short"
+      ]
+     }
+    ],
+    "phrases": [
+     "You'll never guess what happened.",
+     "All of a sudden, someone called my name.",
+     "It turned out that it was my old teacher.",
+     "In the end, we had coffee together."
+    ]
+   },
+   "items": [
+    {
+     "text": "You'll never guess what happened.",
+     "meaning": "Start a story to get attention.",
+     "build": "you'll never guess what happened"
+    },
+    {
+     "text": "So there I was, waiting for the bus.",
+     "meaning": "Set the scene (casual)."
+    },
+    {
+     "text": "All of a sudden, the lights went out.",
+     "meaning": "Something unexpected happens.",
+     "build": "all of a sudden the lights went out"
+    },
+    {
+     "text": "At first, I didn't know what to do.",
+     "meaning": "Describe your first reaction.",
+     "build": "at first I didn't know what to do"
+    },
+    {
+     "text": "It turned out that he was my neighbor.",
+     "meaning": "Reveal a surprise.",
+     "build": "it turned out that he was my neighbor"
+    },
+    {
+     "text": "In the end, everything worked out.",
+     "meaning": "Finish the story.",
+     "build": "in the end everything worked out",
+     "also": [
+      "everything worked out in the end"
+     ]
+    },
+    {
+     "text": "Long story short, I missed the flight.",
+     "meaning": "Skip the details and give the result."
+    },
+    {
+     "text": "What happened next?",
+     "meaning": "Ask the storyteller to go on.",
+     "build": "what happened next"
+    }
+   ]
+  },
+  {
+   "id": "en-l4-idioms",
+   "title": "Everyday idioms",
+   "level": 4,
+   "detail": "8 idioms · 12 min",
+   "goal": "Understand and use eight idioms people use every day.",
+   "tips": [
+    "Idioms mean something different from their words. Learn each with its example.",
+    "Each idiom has an example underneath with its own Play buttons."
+   ],
+   "items": [
+    {
+     "text": "a piece of cake",
+     "meaning": "very easy",
+     "word": {
+      "text": "The test was a piece of cake.",
+      "meaning": "The test was very easy."
+     }
+    },
+    {
+     "text": "break the ice",
+     "meaning": "start a conversation when people feel awkward",
+     "word": {
+      "text": "He told a joke to break the ice.",
+      "meaning": "He made everyone relax with a joke."
+     }
+    },
+    {
+     "text": "under the weather",
+     "meaning": "feeling a little sick",
+     "word": {
+      "text": "I'm feeling a bit under the weather today.",
+      "meaning": "I feel slightly ill today."
+     }
+    },
+    {
+     "text": "on the same page",
+     "meaning": "agreeing and understanding the plan the same way",
+     "word": {
+      "text": "Let's make sure we're all on the same page.",
+      "meaning": "Let's check we all agree."
+     }
+    },
+    {
+     "text": "hit the road",
+     "meaning": "leave, start a journey",
+     "word": {
+      "text": "It's getting late. I should hit the road.",
+      "meaning": "It's late, so I should leave."
+     }
+    },
+    {
+     "text": "call it a day",
+     "meaning": "stop working for today",
+     "word": {
+      "text": "We've done enough. Let's call it a day.",
+      "meaning": "Let's stop for today."
+     }
+    },
+    {
+     "text": "once in a blue moon",
+     "meaning": "very rarely",
+     "word": {
+      "text": "I only eat fast food once in a blue moon.",
+      "meaning": "I almost never eat fast food."
+     }
+    },
+    {
+     "text": "cost an arm and a leg",
+     "meaning": "be very expensive",
+     "word": {
+      "text": "That new phone costs an arm and a leg.",
+      "meaning": "That phone is very expensive."
+     }
+    }
+   ]
+  },
+  {
+   "id": "en-l4-email",
+   "title": "Reading: an email from your manager",
+   "level": 4,
+   "detail": "Reading · 12 min",
+   "goal": "Read a work email and pick out the changes and deadlines.",
+   "tips": [
+    "Read it first without the audio. Then press Play and read along.",
+    "Work emails put the key facts in short sentences: day, time, and what you need to do."
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Diane (manager)",
+      "voice": "woman"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Hi team,",
+      "meaning": "The greeting."
+     },
+     {
+      "who": "A",
+      "text": "Quick update about next week.",
+      "meaning": "What the email is about."
+     },
+     {
+      "who": "A",
+      "text": "The office will be closed on Monday because of the holiday.",
+      "meaning": "Change one."
+     },
+     {
+      "who": "A",
+      "text": "Our client meeting has moved from Tuesday to Wednesday at two p.m.",
+      "meaning": "Change two."
+     },
+     {
+      "who": "A",
+      "text": "Please send me your slides by Tuesday at noon, so I have time to review them.",
+      "meaning": "A deadline."
+     },
+     {
+      "who": "A",
+      "text": "Also, the new coffee machine finally arrives on Thursday!",
+      "meaning": "Good news."
+     },
+     {
+      "who": "A",
+      "text": "Let me know if you have any questions.",
+      "meaning": "The ending."
+     },
+     {
+      "who": "A",
+      "text": "Thanks, Diane",
+      "meaning": "Sign-off."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Why is the office closed on Monday?",
+      "answer": "A holiday",
+      "wrong": [
+       "Repairs",
+       "The office is moving",
+       "Training"
+      ]
+     },
+     {
+      "q": "When is the client meeting now?",
+      "answer": "Wednesday at 2 p.m.",
+      "wrong": [
+       "Tuesday at 2 p.m.",
+       "Wednesday at noon",
+       "Thursday"
+      ]
+     },
+     {
+      "q": "When are the slides due?",
+      "answer": "Tuesday at noon",
+      "wrong": [
+       "Monday",
+       "Wednesday morning",
+       "Friday"
+      ]
+     },
+     {
+      "q": "What arrives on Thursday?",
+      "answer": "A new coffee machine",
+      "wrong": [
+       "A new team member",
+       "The client",
+       "New laptops"
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "text": "Quick update",
+     "meaning": "A short message with news."
+    },
+    {
+     "text": "because of the holiday",
+     "meaning": "The reason is a public holiday."
+    },
+    {
+     "text": "The meeting has moved to Wednesday.",
+     "meaning": "The meeting is now on a different day."
+    },
+    {
+     "text": "by Tuesday at noon",
+     "meaning": "No later than 12 p.m. on Tuesday: a deadline."
+    },
+    {
+     "text": "so I have time to review them",
+     "meaning": "So I can check them carefully."
+    },
+    {
+     "text": "Let me know if you have any questions.",
+     "meaning": "A friendly email ending."
+    }
+   ]
+  },
+  {
+   "id": "en-l4-notice",
+   "title": "Reading: a notice in your building",
+   "level": 4,
+   "detail": "Reading · 12 min",
+   "goal": "Read a building notice and pick out the dates, times and what to do.",
+   "tips": [
+    "Read it first without the audio. Then press Play and read along.",
+    "Official notices use formal words: in addition (also), contact (call or email), inconvenience (trouble)."
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Notice",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Attention all residents.",
+      "meaning": "The opening."
+     },
+     {
+      "who": "A",
+      "text": "The water will be shut off on Saturday from nine a.m. to three p.m.",
+      "meaning": "When the water is off."
+     },
+     {
+      "who": "A",
+      "text": "Please store some water in advance.",
+      "meaning": "What to do."
+     },
+     {
+      "who": "A",
+      "text": "In addition, the elevator will be under repair for three days, starting next Monday.",
+      "meaning": "Second piece of news."
+     },
+     {
+      "who": "A",
+      "text": "During this time, please use the stairs.",
+      "meaning": "What to do."
+     },
+     {
+      "who": "A",
+      "text": "We apologize for any inconvenience.",
+      "meaning": "An apology."
+     },
+     {
+      "who": "A",
+      "text": "If you have questions, please contact the building office.",
+      "meaning": "Who to ask."
+     },
+     {
+      "who": "A",
+      "text": "Sunrise Apartments Management",
+      "meaning": "Who wrote it."
+     }
+    ],
+    "questions": [
+     {
+      "q": "When is the water off?",
+      "answer": "Saturday, 9 a.m. to 3 p.m.",
+      "wrong": [
+       "Sunday, 9 a.m. to 3 p.m.",
+       "Saturday, 3 p.m. to 9 p.m.",
+       "Monday, all day"
+      ]
+     },
+     {
+      "q": "What is being repaired?",
+      "answer": "The elevator",
+      "wrong": [
+       "The water pipes",
+       "The front door",
+       "The parking garage"
+      ]
+     },
+     {
+      "q": "How long will the repair take?",
+      "answer": "Three days",
+      "wrong": [
+       "One day",
+       "A week",
+       "Two days"
+      ]
+     },
+     {
+      "q": "Who wrote the notice?",
+      "answer": "The building management",
+      "wrong": [
+       "A neighbour",
+       "The city",
+       "The police"
+      ]
+     }
+    ]
+   },
+   "items": [
+    {
+     "text": "Attention all residents.",
+     "meaning": "The opening of an official notice."
+    },
+    {
+     "text": "shut off",
+     "meaning": "turned off on purpose for a time"
+    },
+    {
+     "text": "in advance",
+     "meaning": "before something happens"
+    },
+    {
+     "text": "under repair",
+     "meaning": "being fixed"
+    },
+    {
+     "text": "We apologize for any inconvenience.",
+     "meaning": "A formal 'sorry for the trouble'."
+    },
+    {
+     "text": "contact the building office",
+     "meaning": "call or email the office"
+    }
+   ]
+  },
+  {
+   "id": "en-l4-discuss",
+   "title": "Discussion: city or small town?",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Weigh both sides of a question and say what you'd rather do.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "On the one hand … on the other hand … shows you've thought about both sides.",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "On the one hand … On the other hand …",
+     "explain": "Two sides."
+    },
+    {
+     "form": "I'd rather …",
+     "explain": "Say what you prefer: I'd rather live somewhere quiet."
+    },
+    {
+     "form": "The main advantage / biggest downside is …",
+     "explain": "Name the key point."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Nina",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Chris",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Chris, would you rather live in a big city or in the countryside?",
+      "meaning": "She asks his preference."
+     },
+     {
+      "who": "B",
+      "text": "Good question. On the one hand, cities have more jobs and better transport.",
+      "meaning": "One side."
+     },
+     {
+      "who": "A",
+      "text": "True. On the other hand, rent is crazy expensive.",
+      "meaning": "The other side."
+     },
+     {
+      "who": "B",
+      "text": "Exactly. That's why I'd rather live in a small town near a city.",
+      "meaning": "His choice."
+     },
+     {
+      "who": "A",
+      "text": "But wouldn't you get bored?",
+      "meaning": "Her doubt."
+     },
+     {
+      "who": "B",
+      "text": "Not really. I could take the train in on weekends.",
+      "meaning": "His answer."
+     },
+     {
+      "who": "A",
+      "text": "I guess it's a trade-off. There are pros and cons either way.",
+      "meaning": "Her conclusion."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Where would Chris rather live?",
+      "answer": "A small town near a city",
+      "wrong": [
+       "A big city",
+       "The countryside, far from cities",
+       "Abroad"
+      ]
+     },
+     {
+      "q": "What city advantages does he mention?",
+      "answer": "More jobs and better transport",
+      "wrong": [
+       "Cheaper rent",
+       "Cleaner air",
+       "Quieter streets"
+      ]
+     },
+     {
+      "q": "What does Nina worry about?",
+      "answer": "He might get bored",
+      "wrong": [
+       "There are no jobs",
+       "It's expensive",
+       "It's far from family"
+      ]
+     },
+     {
+      "q": "What does Nina conclude?",
+      "answer": "Both have pros and cons",
+      "wrong": [
+       "Cities are better",
+       "The countryside is better",
+       "Chris should never move"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a friend",
+    "voice": "woman",
+    "you": "Discuss: is it better to live in a big city or a small town? Give both sides.",
+    "system": "You are playing a friend debating where it's best to live. Facts:\n- You personally prefer big cities because of restaurants, jobs and public transport, but you agree they're expensive and noisy.\n- Ask their opinion and give counterpoints.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Okay, settle this for me: is it better to live in a big city or a small town?",
+     "meaning": "Your friend starts a debate."
+    },
+    "goals": [
+     {
+      "text": "Say what you'd rather do",
+      "hints": [
+       "i'd rather",
+       "prefer",
+       "i would rather"
+      ]
+     },
+     {
+      "text": "Give both sides",
+      "hints": [
+       "on the one hand",
+       "on the other hand"
+      ]
+     },
+     {
+      "text": "Name an advantage or downside",
+      "hints": [
+       "advantage",
+       "downside",
+       "pros",
+       "cons"
+      ]
+     },
+     {
+      "text": "React to their view",
+      "hints": [
+       "good point",
+       "true",
+       "i see"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'd rather live in a small town.",
+     "On the one hand, cities have more jobs.",
+     "On the other hand, rent is much higher.",
+     "The main advantage is the quiet."
+    ]
+   },
+   "items": [
+    {
+     "text": "On the one hand, cities have more jobs.",
+     "meaning": "Give one side.",
+     "build": "on the one hand cities have more jobs"
+    },
+    {
+     "text": "On the other hand, rent is much higher.",
+     "meaning": "Give the other side.",
+     "build": "on the other hand rent is much higher"
+    },
+    {
+     "text": "I'd rather live somewhere quiet.",
+     "meaning": "Say what you prefer.",
+     "build": "I'd rather live somewhere quiet"
+    },
+    {
+     "text": "There are pros and cons.",
+     "meaning": "There are good and bad points."
+    },
+    {
+     "text": "The main advantage is convenience.",
+     "meaning": "Name the biggest good point.",
+     "build": "the main advantage is convenience"
+    },
+    {
+     "text": "The biggest downside is the traffic.",
+     "meaning": "Name the biggest bad point.",
+     "build": "the biggest downside is the traffic"
+    },
+    {
+     "text": "It's a trade-off.",
+     "meaning": "You gain one thing and lose another."
+    },
+    {
+     "text": "Where would you rather live?",
+     "meaning": "Ask someone's preference.",
+     "build": "where would you rather live"
+    }
+   ]
+  },
+  {
+   "id": "en-l4-formal",
+   "title": "Formal English at work",
+   "level": 4,
+   "detail": "Conversation + role-play · 15 min",
+   "goal": "Use the formal phrases people expect in work calls and emails.",
+   "tips": [
+    "Play the conversation first without reading. At this level, try to follow it at normal speed.",
+    "May I …? and Would you be available …? are more formal than Can I …? and Are you free …?",
+    "At the end, the role-play lets you talk with the tutor, who plays the other person. Tick off the goals, then take the quiz."
+   ],
+   "patterns": [
+    {
+     "form": "I'm writing to … / I'm calling to …",
+     "explain": "Say why you're writing or calling."
+    },
+    {
+     "form": "Would you be available …?",
+     "explain": "Ask for a time formally."
+    },
+    {
+     "form": "I'd appreciate it if you could …",
+     "explain": "A polite request."
+    }
+   ],
+   "dialogue": {
+    "speakers": {
+     "A": {
+      "name": "Assistant",
+      "voice": "woman"
+     },
+     "B": {
+      "name": "Daniel Grant",
+      "voice": "man"
+     }
+    },
+    "lines": [
+     {
+      "who": "A",
+      "text": "Good afternoon, Harbor Consulting. How may I help you?",
+      "meaning": "She answers the phone."
+     },
+     {
+      "who": "B",
+      "text": "Good afternoon. I'd like to speak with Ms. Rivera, please.",
+      "meaning": "He asks for someone."
+     },
+     {
+      "who": "A",
+      "text": "May I ask who's calling?",
+      "meaning": "She asks his name."
+     },
+     {
+      "who": "B",
+      "text": "This is Daniel Grant from Blue Lake Foods. I'm calling to follow up on our proposal.",
+      "meaning": "Who he is and why he's calling."
+     },
+     {
+      "who": "A",
+      "text": "Thank you, Mr. Grant. I'm afraid Ms. Rivera is in a meeting at the moment.",
+      "meaning": "She's busy."
+     },
+     {
+      "who": "B",
+      "text": "I see. Would she be available for a call tomorrow morning?",
+      "meaning": "He asks for a time."
+     },
+     {
+      "who": "A",
+      "text": "She's free at ten. Shall I put you down for then?",
+      "meaning": "She offers a time."
+     },
+     {
+      "who": "B",
+      "text": "That would be great. I'd appreciate it if she could also check her email before the call.",
+      "meaning": "He agrees and asks a favour."
+     },
+     {
+      "who": "A",
+      "text": "Of course. I'll let her know.",
+      "meaning": "She'll pass it on."
+     }
+    ],
+    "questions": [
+     {
+      "q": "Who does Daniel want to speak to?",
+      "answer": "Ms. Rivera",
+      "wrong": [
+       "Mr. Harbor",
+       "The assistant",
+       "His own manager"
+      ]
+     },
+     {
+      "q": "Why is he calling?",
+      "answer": "To follow up on a proposal",
+      "wrong": [
+       "To complain",
+       "To cancel an order",
+       "To apply for a job"
+      ]
+     },
+     {
+      "q": "Why can't Ms. Rivera talk?",
+      "answer": "She's in a meeting",
+      "wrong": [
+       "She's on vacation",
+       "She's gone home",
+       "She's sick"
+      ]
+     },
+     {
+      "q": "What do they arrange?",
+      "answer": "A call tomorrow at 10",
+      "wrong": [
+       "A call today at 4",
+       "An email only",
+       "A visit next week"
+      ]
+     }
+    ]
+   },
+   "roleplay": {
+    "tutor": "a receptionist",
+    "voice": "woman",
+    "you": "Call a company and ask to speak with Mr. Lee about a project. He's busy, so arrange a call.",
+    "system": "You are playing a formal, polite receptionist. Facts:\n- This is Northbridge Design.\n- Mr. Lee is out of the office until 3 p.m. today.\n- He's free tomorrow at 9 a.m. or 4 p.m.\n- Ask for the caller's name and phone number.\nYour answers must match these facts. Speak simple, natural English, one or two short sentences each time. Ask a new question each time; never repeat a question you already asked. Stay in this role the whole time. Never say you are an AI.",
+    "opening": {
+     "text": "Good morning, Northbridge Design. How may I help you?",
+     "meaning": "The receptionist answers."
+    },
+    "goals": [
+     {
+      "text": "Ask for Mr. Lee",
+      "hints": [
+       "mr. lee",
+       "mr lee",
+       "speak with",
+       "speak to"
+      ]
+     },
+     {
+      "text": "Say who you are",
+      "hints": [
+       "this is",
+       "my name is"
+      ]
+     },
+     {
+      "text": "Arrange a time",
+      "hints": [
+       "available",
+       "tomorrow",
+       "call"
+      ]
+     },
+     {
+      "text": "Close politely",
+      "hints": [
+       "thank you",
+       "appreciate",
+       "look forward"
+      ]
+     }
+    ],
+    "phrases": [
+     "I'd like to speak with Mr. Lee, please.",
+     "This is Alex from Bright Media.",
+     "Would he be available tomorrow?",
+     "Thank you, I appreciate it."
+    ]
+   },
+   "items": [
+    {
+     "text": "I'm writing to follow up on our meeting.",
+     "meaning": "Open a follow-up email.",
+     "build": "I'm writing to follow up on our meeting"
+    },
+    {
+     "text": "Please find the report attached.",
+     "meaning": "Say a file is attached (formal).",
+     "build": "please find the report attached"
+    },
+    {
+     "text": "Would you be available for a call on Thursday?",
+     "meaning": "Ask for a meeting time formally.",
+     "build": "would you be available for a call on Thursday"
+    },
+    {
+     "text": "I'd appreciate it if you could reply by Friday.",
+     "meaning": "Ask for something politely, with a deadline.",
+     "build": "I'd appreciate it if you could reply by Friday"
+    },
+    {
+     "text": "I'm afraid I won't be able to attend.",
+     "meaning": "Decline formally."
+    },
+    {
+     "text": "Thank you for your patience.",
+     "meaning": "Thank someone for waiting."
+    },
+    {
+     "text": "Could you clarify what you mean?",
+     "meaning": "Ask for more detail.",
+     "build": "could you clarify what you mean"
+    },
+    {
+     "text": "I look forward to hearing from you.",
+     "meaning": "A standard formal email ending.",
+     "build": "I look forward to hearing from you"
+    }
+   ]
+  },
+  {
+   "id": "en-l4-test",
+   "title": "Level 4 test",
+   "level": 4,
+   "test": true,
+   "detail": "Level test · 15 questions",
+   "goal": "One quiz over everything in Level 4. Pass with 80% to finish Level 4.",
+   "tips": [
+    "Questions come from every lesson in this level, mixed together.",
+    "There are no hints. You see every answer at the end, with audio."
+   ],
+   "items": []
+  }
+ ],
+ "levels": {
+  "1": {
+   "title": "Survival phrases",
+   "about": "Fixed phrases for greeting, introducing yourself, asking for help, work, travel and prices, plus the sounds of English."
+  },
+  "2": {
+   "title": "Building sentences",
+   "about": "Past, future, questions and comparisons, so you can make your own sentences, and short conversations to listen to."
+  },
+  "3": {
+   "title": "Real conversations",
+   "about": "Real situations (the doctor, renting, returns, interviews, the bank), each with a conversation to follow and a role-play with the tutor."
+  },
+  "4": {
+   "title": "Fluent",
+   "about": "Opinions, agreeing and disagreeing, stories, idioms, reading real emails and notices, and formal English at work."
+  }
+ }
+}

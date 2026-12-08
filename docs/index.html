@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Learner as a Teacher helps you learn English, Mandarin, French, Hindi, Indonesian and Spanish through short daily lessons and practical conversation." />
+    <meta name="theme-color" content="#e8e7e3" />
+    <title>Learner as a Teacher — Learn enough to start talking</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#/" aria-label="Learner as a Teacher home">
+          <span>Learner as a Teacher</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#/" data-nav="home">Home</a>
+          <a href="#/learn" data-nav="learn">Learn</a>
+          <a href="#/practice" data-nav="practice">Practice</a>
+          <a href="#/progress" data-nav="progress">Progress</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="streak" id="streak-badge" href="#/goals" aria-label="Your goals and streak">
+            <span class="streak-dot"></span>
+            <span id="streak-text">Set a goal</span>
+          </a>
+          <a class="profile-button" href="#/progress" aria-label="Your progress and goals"><svg><use href="#icon-profile"></use></svg></a>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span><span></span>
+            <span class="sr-only">Menu</span>
+          </button>
+        </div>
+
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+          <a href="#/" data-nav="home">Home</a>
+          <a href="#/learn" data-nav="learn">Learn</a>
+          <a href="#/practice" data-nav="practice">Practice</a>
+          <a href="#/progress" data-nav="progress">Progress</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero" id="home" data-page="home">
+          <div class="hero-copy">
+            <p class="eyebrow">YOUR DAILY LANGUAGE PRACTICE</p>
+            <h1>Small lessons<br /><em>Real conversations</em></h1>
+            <p class="hero-description">Build a language habit that fits your life. Learn useful words, hear natural pronunciation, and practice a little every day.</p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#/learn" id="continue-button">Continue lesson <svg><use href="#icon-arrow"></use></svg></a>
+              <span id="hero-minutes">Start today’s practice</span>
+            </div>
+          </div>
+
+          <div class="word-card" id="word-card">
+            <div class="word-card-top">
+              <span id="word-card-label">Today’s phrase</span>
+              <div class="word-card-audio">
+                <button type="button" data-hero-speed="0.5" aria-label="Listen at half speed">0.5×</button>
+                <button type="button" data-hero-speed="0.75" aria-label="Listen at 0.75 times speed">0.75×</button>
+                <button id="speak-button" type="button"><svg><use href="#icon-sound"></use></svg></button>
+              </div>
+            </div>
+            <div class="word-content">
+              <span class="language-glyph" data-language-symbol>普</span>
+              <p class="native-word" data-language-greeting>早上好</p>
+              <p class="pronunciation" data-language-pronunciation>zǎo shàng hǎo</p>
+              <div class="word-rule"></div>
+              <p class="translation" data-language-translation>Good morning</p>
+            </div>
+            <div class="card-progress" id="card-progress" role="img" aria-label="Lessons passed"><span data-language-progress></span></div>
+          </div>
+        </section>
+
+        <section class="language-strip" data-page="home" aria-labelledby="language-heading">
+          <div>
+            <p class="section-kicker">CURRENT LANGUAGE</p>
+            <h2 id="language-heading">What are you learning?</h2>
+          </div>
+          <div class="language-options" id="language-options"></div>
+        </section>
+
+        <section class="roadmap-section" id="mandarin-roadmap" data-page="home" aria-labelledby="roadmap-heading">
+          <div class="roadmap-intro">
+            <p class="section-kicker">MANDARIN FOUNDATIONS</p>
+            <h2 id="roadmap-heading">A clear path from first tones to real conversations</h2>
+            <p>Begin with pronunciation, add high-frequency language, then build reading and listening skills in context.</p>
+            <div class="roadmap-line" aria-hidden="true"><span></span></div>
+          </div>
+
+          <div class="roadmap-list">
+            <details open>
+              <summary>
+                <span class="roadmap-number">01</span>
+                <span class="roadmap-title"><strong>Pronunciation: Pinyin &amp; Tones</strong><small>Build an accurate foundation before expanding your vocabulary</small></span>
+                <span class="roadmap-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="roadmap-content">
+                <div>
+                  <p>Mandarin has four main tones plus a neutral tone. Tone accuracy matters because a change in tone can change the meaning of a word.</p>
+                  <div class="tone-row" aria-label="Four Mandarin tones">
+                    <span><strong>mā</strong><small>high</small></span>
+                    <span><strong>má</strong><small>rising</small></span>
+                    <span><strong>mǎ</strong><small>falling-rising</small></span>
+                    <span><strong>mà</strong><small>falling</small></span>
+                  </div>
+                  <p>Pinyin is the romanization system that shows how characters are pronounced. Practice minimal pairs daily to train both your ear and your voice.</p>
+                </div>
+                <div class="source-list" aria-label="Sources">
+                  <span>Sources</span>
+                  <a href="https://wikihow.com" target="_blank" rel="noreferrer">wikihow.com</a>
+                  <a href="https://talkinmandarin.com" target="_blank" rel="noreferrer">talkinmandarin.com</a>
+                  <a href="https://coco-chinese.com" target="_blank" rel="noreferrer">coco-chinese.com</a>
+                </div>
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                <span class="roadmap-number">02</span>
+                <span class="roadmap-title"><strong>Essential Vocabulary &amp; Grammar</strong><small>Learn useful words and simple sentence patterns</small></span>
+                <span class="roadmap-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="roadmap-content">
+                <div>
+                  <p>Begin with greetings and high-frequency expressions such as <strong>你好 Nǐ hǎo</strong> and <strong>谢谢 Xièxiè</strong>.</p>
+                  <p>Start with subject–verb–object word order. Mandarin does not use verb conjugations in the same way as English or Spanish, making basic sentence building approachable.</p>
+                </div>
+                <div class="source-list" aria-label="Sources">
+                  <span>Sources</span>
+                  <a href="https://talkinmandarin.com" target="_blank" rel="noreferrer">talkinmandarin.com</a>
+                </div>
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                <span class="roadmap-number">03</span>
+                <span class="roadmap-title"><strong>Characters in Context</strong><small>Recognize characters inside real words and phrases</small></span>
+                <span class="roadmap-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="roadmap-content">
+                <div>
+                  <p>Learn 汉字 inside useful vocabulary rather than as isolated symbols. Connecting form, sound, and meaning makes each character easier to remember.</p>
+                  <p>Use graded readers to increase reading difficulty gradually while keeping most of the text understandable.</p>
+                </div>
+                <div class="source-list" aria-label="Sources">
+                  <span>Sources</span>
+                  <a href="https://coco-chinese.com" target="_blank" rel="noreferrer">coco-chinese.com</a>
+                </div>
+              </div>
+            </details>
+
+            <details>
+              <summary>
+                <span class="roadmap-number">04</span>
+                <span class="roadmap-title"><strong>Effective Learning Methods</strong><small>Mix understandable input with active practice</small></span>
+                <span class="roadmap-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="roadmap-content">
+                <div>
+                  <p>Use comprehensible input: listening and reading material you mostly understand. Combine podcasts or films with speaking practice and graded stories.</p>
+                  <p>Short daily exposure is more useful than occasional long sessions. Build Mandarin into routines you already have.</p>
+                </div>
+                <div class="source-list" aria-label="Sources">
+                  <span>Sources</span>
+                  <a href="https://coco-chinese.com" target="_blank" rel="noreferrer">coco-chinese.com</a>
+                  <a href="https://wikihow.com" target="_blank" rel="noreferrer">wikihow.com</a>
+                  <a href="https://digmandarin.com" target="_blank" rel="noreferrer">digmandarin.com</a>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <div class="roadmap-extras">
+            <article class="time-card">
+              <p class="section-kicker">TIME EXPECTATIONS</p>
+              <h3>Progress takes practice</h3>
+              <div>
+                <p><span>Survival Chinese</span><strong>50–100 hours</strong></p>
+                <p><span>HSK 1–2</span><strong>150–400 hours</strong></p>
+                <p><span>HSK 4</span><strong>1,000+ hours</strong></p>
+                <p><span>Professional proficiency</span><strong>~2,200 hours</strong></p>
+              </div>
+              <small>Estimates vary by learner, prior experience, and study consistency.</small>
+            </article>
+            <article class="resource-card">
+              <p class="section-kicker">BEGINNER TOOLKIT</p>
+              <h3>Keep your resources focused</h3>
+              <ul>
+                <li><span>01</span> A structured textbook or course</li>
+                <li><span>02</span> Graded readers and a tone trainer</li>
+                <li><span>03</span> Native-speaker conversation practice</li>
+                <li><span>04</span> Daily listening you mostly understand</li>
+              </ul>
+              <a href="#/learn">Start with pinyin &amp; tones <svg><use href="#icon-arrow"></use></svg></a>
+            </article>
+          </div>
+        </section>
+
+        <section class="learning-grid" id="lesson-path" data-page="learn">
+          <div class="lesson-path">
+            <div class="section-heading">
+              <div>
+                <p class="section-kicker">YOUR PATH</p>
+                <h2>Start with the essentials</h2>
+              </div>
+              <span id="lesson-path-count">Unit 1 of 6</span>
+            </div>
+            <div class="lesson-list" id="lesson-list"></div>
+          </div>
+
+          <aside class="weekly-card" id="this-week">
+            <p class="section-kicker">THIS WEEK</p>
+            <div class="weekly-header">
+              <div><strong id="week-streak">0</strong><span id="week-streak-label">day streak</span></div>
+              <div class="ring" id="week-ring" role="img" aria-label="Weekly goal progress"><span id="week-ring-text">0%</span></div>
+            </div>
+            <div class="week-days" id="week-days" aria-label="This week's practice, Monday to Sunday"></div>
+            <p class="weekly-note" id="week-note"></p>
+            <a class="weekly-link" href="#/goals">Your goals <svg><use href="#icon-arrow"></use></svg></a>
+          </aside>
+        </section>
+
+        <section class="lesson-view" id="lesson-view" data-page="lesson" aria-labelledby="lesson-view-title" hidden>
+          <div class="lesson-view-head">
+            <a class="back-link" href="#/learn"><svg><use href="#icon-arrow"></use></svg> All lessons</a>
+            <p class="section-kicker" id="lesson-view-kicker">LESSON</p>
+            <h2 id="lesson-view-title">Lesson</h2>
+            <p class="lesson-goal" id="lesson-view-goal"></p>
+            <ul class="lesson-tips" id="lesson-view-tips"></ul>
+            <p class="listen-hint">Press <strong>Play</strong> to hear it at normal speed, or <strong>0.75×</strong> and <strong>0.5×</strong> to hear it slower. Then say it out loud.</p>
+            <div class="voice-switch" role="group" aria-label="Voice">
+              <span>Voice</span>
+              <button type="button" data-voice="woman" aria-pressed="true">Woman</button>
+              <button type="button" data-voice="man" aria-pressed="false">Man</button>
+            </div>
+          </div>
+          <div class="lesson-main">
+          <div id="lesson-patterns"></div>
+          <div id="lesson-dialogue"></div>
+          <div id="lesson-test" hidden></div>
+          <h3 class="lesson-part-title" id="phrase-list-title" hidden>Key phrases</h3>
+          <ol class="phrase-list" id="phrase-list"></ol>
+          <div id="lesson-build"></div>
+          <div id="lesson-roleplay"></div>
+          </div>
+          <div class="lesson-view-actions">
+            <a class="lesson-step" id="lesson-prev" href="#/learn"><svg><use href="#icon-arrow"></use></svg> Previous</a>
+            <p class="lesson-quiz-score" id="lesson-quiz-score"></p>
+            <a class="primary-button" id="lesson-done" href="#/learn">Take the lesson quiz <svg><use href="#icon-arrow"></use></svg></a>
+          </div>
+        </section>
+
+        <section class="practice-section" id="practice" data-page="practice">
+          <div class="practice-copy">
+            <p class="section-kicker">REVIEW</p>
+            <h2>Make it stick</h2>
+            <p class="review-stats" id="review-stats"></p>
+            <p>Phrases from lessons you’ve passed come back here just before you’d forget them. Anything you missed in a quiz comes back first. Say it out loud, then check.</p>
+          </div>
+          <div class="practice-card" id="practice-card">
+            <div class="review-face">
+              <p class="review-ask"><span class="language-glyph" data-language-symbol>普</span><span id="review-ask"></span></p>
+              <p class="review-prompt" id="review-prompt"></p>
+              <small class="review-sub" id="review-sub"></small>
+              <div class="review-answer" id="review-answer" hidden></div>
+            </div>
+            <div class="practice-actions" id="review-actions">
+              <button id="practice-listen" type="button" class="listen-button"><svg><use href="#icon-sound"></use></svg> Listen</button>
+              <div class="practice-speeds" role="group" aria-label="Listen slower">
+                <button type="button" data-practice-speed="0.75" aria-label="Listen at 0.75 times speed">0.75×</button>
+                <button type="button" data-practice-speed="0.5" aria-label="Listen at half speed">0.5×</button>
+              </div>
+              <div class="voice-switch on-dark" role="group" aria-label="Voice">
+                <span>Voice</span>
+                <button type="button" data-voice="woman" aria-pressed="true">Woman</button>
+                <button type="button" data-voice="man" aria-pressed="false">Man</button>
+              </div>
+              <button id="reveal-button" type="button">Show the answer <svg><use href="#icon-arrow"></use></svg></button>
+              <div class="review-grade" id="review-grade" hidden>
+                <button type="button" data-grade="0">Didn’t know</button>
+                <button type="button" data-grade="1">Knew it</button>
+              </div>
+              <p class="review-count" id="review-count"></p>
+            </div>
+          </div>
+        </section>
+        <section class="quiz-page" id="quiz" data-page="quiz" aria-labelledby="quiz-title">
+          <div class="quiz-head">
+            <a class="back-link" id="quiz-back" href="#/learn"><svg><use href="#icon-arrow"></use></svg> Back to the lesson</a>
+            <p class="section-kicker" id="quiz-kicker">LESSON QUIZ</p>
+            <h2 id="quiz-title">Quiz</h2>
+            <p class="lesson-goal">Pass with 80% or more to unlock the next lesson. No hints: you see the answers at the end.</p>
+            <p class="quiz-record" id="quiz-record"></p>
+          </div>
+          <div class="quiz-body" id="quiz-body" aria-live="polite"></div>
+        </section>
+
+        <section class="goals-page" id="goals" data-page="goals" aria-labelledby="goals-title" hidden>
+          <div class="goals-head">
+            <a class="back-link" href="#/progress"><svg><use href="#icon-arrow"></use></svg> Progress</a>
+            <p class="section-kicker">YOUR GOALS</p>
+            <h2 id="goals-title">What are you aiming for?</h2>
+            <p class="lesson-goal">Pick how often you want to practise, and a level to reach by a date if you have one. The app works out the pace and tracks your week. Saved on this device.</p>
+            <div class="goals-week" id="goals-week"></div>
+          </div>
+          <form class="goals-form" id="goals-form">
+            <fieldset>
+              <legend>Why are you learning?</legend>
+              <div class="goal-chips" id="goal-why"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Days a week</legend>
+              <div class="goal-chips" id="goal-days"></div>
+            </fieldset>
+            <fieldset>
+              <legend>Minutes a day</legend>
+              <div class="goal-chips" id="goal-minutes"></div>
+            </fieldset>
+            <fieldset>
+              <legend>A level to reach <span id="goal-lang-name"></span> <small>(optional)</small></legend>
+              <div class="goal-target">
+                <label>Finish <select id="goal-level"></select></label>
+                <label>by <input type="date" id="goal-date"></label>
+              </div>
+              <p class="goal-plan" id="goal-plan" aria-live="polite"></p>
+            </fieldset>
+            <div class="goal-suggest" id="goal-suggest"></div>
+            <div class="goals-actions">
+              <button type="submit" class="primary-button">Save my goals <svg><use href="#icon-arrow"></use></svg></button>
+              <p class="goal-saved" id="goal-saved" aria-live="polite"></p>
+            </div>
+          </form>
+          <div class="goals-history">
+            <h3>Last four weeks</h3>
+            <div id="goals-history"></div>
+          </div>
+        </section>
+
+        <section class="about-page" id="about" data-page="about" aria-labelledby="about-title" hidden>
+          <div class="about-head">
+            <p class="section-kicker">ABOUT THIS PROJECT</p>
+            <h2 id="about-title">Why I’m building this</h2>
+            <p class="about-lead">I’m building a small AI teacher that trains even smaller AI tutors, so anyone can learn a language from a tutor that runs on their own computer.</p>
+            <p class="lesson-goal">Building it is also how I’m learning two things: how LLMs actually work, and how people learn languages.</p>
+          </div>
+          <div class="about-body">
+            <h3>How it works</h3>
+            <ol class="about-chain">
+              <li>
+                <span class="about-step">1</span>
+                <strong>The teacher</strong>
+                <p>A larger AI model (Qwen3-8B) writes the lessons, conversations and role-plays. Then it checks its own work: the right language, correct pinyin, and replies that stick to the facts of each scene.</p>
+              </li>
+              <li>
+                <span class="about-step">2</span>
+                <strong>The tutors</strong>
+                <p>Small models (1B), one per language, trained only on what passed the teacher’s checks. They are small enough to run on an ordinary laptop.</p>
+              </li>
+              <li>
+                <span class="about-step">3</span>
+                <strong>You</strong>
+                <p>Lessons, quizzes, review and role-play with a tutor on your own computer. Nothing goes to the cloud, and there is no cost per message.</p>
+              </li>
+            </ol>
+            <h3>What I’m learning</h3>
+            <div class="about-learn">
+              <div>
+                <strong>How LLMs learn</strong>
+                <p>What a model picks up from training data, how to check that data, and how to tell whether a new version is actually better.</p>
+              </div>
+              <div>
+                <strong>How people learn</strong>
+                <p>Common phrases first, then patterns, real conversations and review spaced over time, aimed at adults and the situations they meet.</p>
+              </div>
+            </div>
+            <p class="progress-note">English and Mandarin have trained tutors. French, Hindi and Indonesian have their first lessons, and each will get its own tutor. The code is on <a class="footer-about" href="https://github.com/isaac21st/learner-as-a-teacher">GitHub</a>, including how to run the tutor on your own computer.</p>
+          </div>
+        </section>
+
+        <section class="show-page" id="show" data-page="show" aria-labelledby="show-title" hidden>
+          <div class="show-head">
+            <a class="back-link" href="#/learn"><svg><use href="#icon-arrow"></use></svg> Lessons</a>
+            <p class="section-kicker">SHOW THIS</p>
+            <h2 id="show-title">When the words won’t come, show your screen</h2>
+            <p class="lesson-goal">Big Chinese text to hold up for a driver, a waiter or someone on the street. Tap a card to fill the screen; tap again to close.</p>
+          </div>
+          <div class="show-grid" id="show-grid"></div>
+          <form class="show-hotel" id="show-hotel">
+            <p class="show-hotel-title">Your hotel</p>
+            <label>Name in Chinese <input id="show-hotel-name" lang="zh-CN" autocomplete="off" placeholder="和平饭店"></label>
+            <label>Address in Chinese <textarea id="show-hotel-address" lang="zh-CN" rows="2" placeholder="南京东路20号"></textarea></label>
+            <p class="progress-note">Copy both from your booking, or ask the front desk to type them in. Saved on this device only.</p>
+            <div class="goals-actions">
+              <button type="submit" class="primary-button">Save my hotel</button>
+              <p class="goal-saved" id="show-hotel-saved" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+
+        <section class="progress-page" id="progress" data-page="progress" aria-labelledby="progress-title">
+          <div class="progress-head">
+            <p class="section-kicker">YOUR PROGRESS</p>
+            <h2 id="progress-title">How you’re doing</h2>
+            <p class="lesson-goal">Saved on this device. Every lesson quiz you take and every character you check in Free write shows up here.</p>
+          </div>
+          <div class="progress-body">
+            <div class="progress-block">
+              <h3>Goals</h3>
+              <div id="progress-goals"></div>
+            </div>
+            <div class="progress-block">
+              <h3>Lessons</h3>
+              <div id="progress-lessons"></div>
+            </div>
+            <div class="progress-block">
+              <h3>Quiz scores</h3>
+              <div id="progress-quizzes"></div>
+            </div>
+            <div class="progress-block" id="progress-writing-block">
+              <h3>Character writing</h3>
+              <div id="progress-writing"></div>
+              <button type="button" class="audio-button" id="progress-writing-pdf">Download all my writing (PDF)</button>
+            </div>
+            <div class="progress-block">
+              <h3>Listening</h3>
+              <p class="progress-note">Voice for every recording</p>
+              <div class="voice-switch" role="group" aria-label="Voice">
+                <span>Voice</span>
+                <button type="button" data-voice="woman" aria-pressed="true">Woman</button>
+                <button type="button" data-voice="man" aria-pressed="false">Man</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <a class="brand footer-brand" href="#/"><span>Learner as a Teacher</span></a>
+        <p>Learn enough to start talking. <a class="footer-about" href="#/about">Why I’m building this</a></p>
+        <span>English · 普通话 · Français · हिन्दी · Bahasa Indonesia · Español</span>
+      </footer>
+      <p class="sr-only" id="audio-status" aria-live="polite"></p>
+      <div class="show-full" id="show-full" role="dialog" aria-modal="true" aria-label="Phrase to show" hidden>
+        <button type="button" class="show-close">Close</button>
+        <p class="show-big" lang="zh-CN"></p>
+        <p class="show-sub" lang="zh-CN"></p>
+        <p class="show-en"></p>
+      </div>
+
+      <nav class="bottom-nav" aria-label="Mobile primary navigation">
+        <a href="#/" data-nav="home"><svg><use href="#icon-home"></use></svg><span>Home</span></a>
+        <a href="#/learn" data-nav="learn"><svg><use href="#icon-learn"></use></svg><span>Learn</span></a>
+        <a href="#/practice" data-nav="practice"><svg><use href="#icon-review"></use></svg><span>Review</span></a>
+        <a href="#/progress" data-nav="progress"><svg><use href="#icon-profile"></use></svg><span>Profile</span></a>
+      </nav>
+    </div>
+
+    <dialog class="write-dialog" id="write-dialog" aria-labelledby="write-title">
+      <div class="write-head">
+        <div>
+          <p class="section-kicker">WRITING PRACTICE</p>
+          <h2 id="write-title" lang="zh-CN">你</h2>
+          <p class="phrase-pinyin" id="write-pinyin"></p>
+        </div>
+        <button class="write-close" id="write-close" type="button" aria-label="Close writing practice">&times;</button>
+      </div>
+      <div class="write-chars" id="write-chars" role="tablist" aria-label="Characters to write"></div>
+      <div class="write-modes" role="group" aria-label="Practice mode">
+        <button type="button" data-mode-switch="guided" aria-pressed="true">Guided</button>
+        <button type="button" data-mode-switch="free" aria-pressed="false">Free write</button>
+      </div>
+      <section class="stroke-plan" aria-labelledby="stroke-plan-title">
+        <p class="stroke-plan-title" id="stroke-plan-title">Stroke plan</p>
+        <ol class="stroke-plan-list" id="stroke-plan"></ol>
+      </section>
+      <div class="write-pad">
+        <svg class="write-grid" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="0" y1="50" x2="100" y2="50" /><line x1="50" y1="0" x2="50" y2="100" />
+          <line x1="0" y1="0" x2="100" y2="100" /><line x1="100" y1="0" x2="0" y2="100" />
+        </svg>
+        <div id="write-target" aria-label="Writing area: draw the strokes here with your mouse or finger"></div>
+        <svg class="free-layer" id="free-layer" hidden aria-label="Free writing area: write the whole character, then press Check my writing"></svg>
+      </div>
+      <p class="write-step" id="write-step">Stroke 1 of 1</p>
+      <p class="write-direction" id="write-direction" aria-live="polite">Loading strokes…</p>
+      <div class="free-results" id="free-results" hidden></div>
+      <section class="write-history" id="write-history" aria-labelledby="write-history-title" hidden>
+        <p class="stroke-plan-title" id="write-history-title">Your record</p>
+        <p class="history-summary" id="history-summary"></p>
+        <div class="history-chart" id="history-chart" role="img"></div>
+        <div class="history-actions">
+          <button type="button" class="audio-button" id="save-png">Save this try (PNG)</button>
+          <button type="button" class="audio-button" id="save-char-pdf">All tries (PDF)</button>
+          <button type="button" class="audio-button" id="save-all-pdf">All my writing (PDF)</button>
+          <button type="button" class="text-button" id="clear-history">Clear record</button>
+        </div>
+      </section>
+      <div class="write-actions">
+        <button type="button" class="audio-button" id="write-watch" data-mode="guided">Watch the order</button>
+        <button type="button" class="audio-button" id="free-undo" data-mode="free">Undo stroke</button>
+        <button type="button" class="audio-button" id="write-outline" aria-pressed="true">Hide outline</button>
+        <button type="button" class="audio-button" id="write-restart">Start again</button>
+        <button type="button" class="primary-button" id="free-check" data-mode="free">Check my writing</button>
+        <button type="button" class="primary-button" id="write-next">Next character</button>
+      </div>
+      <details class="write-rules">
+        <summary>Stroke order rules</summary>
+        <ul>
+          <li>Top before bottom, left before right.</li>
+          <li>Horizontal (横) before a vertical (竖) that crosses it: 十.</li>
+          <li>Left-falling (撇) before right-falling (捺): 人.</li>
+          <li>Outside before inside, and close the box last: 回 (frame, inside, bottom line).</li>
+          <li>Middle before the two sides when they match: 小.</li>
+        </ul>
+      </details>
+      <p class="write-credit">Stroke order from <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi</a>, drawn with <a href="https://hanziwriter.org" target="_blank" rel="noreferrer">Hanzi Writer</a>.</p>
+    </dialog>
+
+    <svg class="icon-sprite" aria-hidden="true">
+      <symbol id="icon-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5M9 21v-7h6v7"/></g></symbol>
+      <symbol id="icon-learn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H12v18H7.5A3.5 3.5 0 0 0 4 23.5z"/><path d="M20 5.5A3.5 3.5 0 0 0 16.5 2H12v18h4.5a3.5 3.5 0 0 1 3.5 3.5z"/></g></symbol>
+      <symbol id="icon-review" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5"/><path d="M19 12a8 8 0 1 1-2.34-5.66L20 9.7"/></g></symbol>
+      <symbol id="icon-profile" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 22a7.5 7.5 0 0 1 15 0"/></g></symbol>
+      <symbol id="icon-sound" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10v4h3l5 4V6l-5 4z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11"/></g></symbol>
+      <symbol id="icon-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M14 7l5 5-5 5"/></g></symbol>
+      <symbol id="icon-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 0 0-3-3l-10 10z"/><path d="M14 7l3 3"/></g></symbol>
+      <symbol id="icon-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></g></symbol>
+    </svg>
+  </body>
+</html>
