@@ -48,6 +48,18 @@ Each tutor's adapter is in `models/`, with a model card and its scores.
 - Teacher (used as it is, not changed): [mlx-community/Qwen3-8B-4bit](https://huggingface.co/mlx-community/Qwen3-8B-4bit)
 - French, Hindi and Indonesian have lessons but no tutor yet.
 
+**On any computer (Windows, Linux, Mac):** each tutor is also on the
+[Releases page](https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v1) as one 1.3 GB file that
+Ollama, LM Studio or llama.cpp can run, even without a graphics card. Each tutor's folder has a `Modelfile`:
+
+```bash
+ollama create llama-3.2-1b-tutor-mandarin -f models/Llama-3.2-1B-Tutor-Mandarin/Modelfile
+ollama run llama-3.2-1b-tutor-mandarin
+```
+
+(Download the `.gguf` into that folder first.) The app's role-play still needs the Mac server below; on other
+computers the tutor is a chat partner on its own.
+
 **Built with Llama.** The tutors are derived from Llama 3.2 and are under the Llama 3.2 Community License
 (`models/LICENSE`, `models/NOTICE`).
 

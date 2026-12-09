@@ -23,3 +23,15 @@ mlx_lm.generate --model mlx-community/Llama-3.2-1B-Instruct-4bit --adapter-path 
 ```
 
 Built with Llama. Llama 3.2 is licensed under the Llama 3.2 Community License (`models/LICENSE`).
+
+## Run it on any computer (Windows, Linux, Mac)
+
+Download [`Llama-3.2-1B-Tutor-English-Q8_0.gguf`](https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v1) (1.3 GB: this
+tutor merged into its base model, 8-bit), put it in this folder, then with [Ollama](https://ollama.com):
+
+```bash
+ollama create llama-3.2-1b-tutor-english -f Modelfile
+ollama run llama-3.2-1b-tutor-english
+```
+
+LM Studio and llama.cpp open the same file directly. No graphics card needed.
