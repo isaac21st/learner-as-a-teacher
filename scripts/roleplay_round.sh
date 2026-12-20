@@ -18,6 +18,9 @@ for job in "$@"; do
   if [ $NEED -gt 0 ]; then
     $PY scripts/teach_roleplay.py write --lang $L --n $NEED --seed $(( 5 + HAVE )) 2>&1 | grep -v Warning | tail -1
   fi
+  if [ -n "$RESUME" ] && [ -f $D/data/train_rp_$L/train.jsonl ]; then
+    echo "== $L: role-plays, checks, score and training data already done: straight to training"
+  else
   echo "== $L: check"; $PY scripts/teach_roleplay.py check --lang $L 2>&1 | grep -v Warning | tail -1
   echo "== $L: split"; $PY scripts/teach_roleplay.py split --lang $L 2>&1 | grep -v Warning | tail -1
   echo "== $L: role-play score, live student $LIVE"
@@ -55,8 +58,9 @@ for n, extra in (("train.jsonl", rp[nv:]), ("valid.jsonl", rp[:nv])):
     (out / n).write_text("\n".join(rows) + "\n", encoding="utf-8")
     print(n, len(rows), "rows (", len(extra), "role-play )")
 PYEOF
+  fi
   N=$(( ($(wc -l < $D/data/train_rp_$L/train.jsonl) * 2 + 7) / 8 ))
-  sed -E -e "s/^iters: [0-9]+/iters: $N/" -e "s/\[3.0e-5, [0-9]+, 1.0e-6\]/[3.0e-5, $N, 1.0e-6]/" -e "s/^max_seq_length: [0-9]+/max_seq_length: 1024/" \
+  sed -E -e "s/^iters: [0-9]+/iters: $N/" -e "s/\[3.0e-5, [0-9]+, 1.0e-6\]/[3.0e-5, $N, 1.0e-6]/" -e "s/^max_seq_length: [0-9]+/max_seq_length: 1024/" -e "s/^grad_checkpoint: false/grad_checkpoint: true/" \
       $D/configs/basics_${L}_r2.yaml > $D/configs/candidate_${L}_rp.yaml
   echo "== $L: train candidate_${L}_rp ($N steps)"
   rm -rf $D/adapters/candidate_${L}_rp

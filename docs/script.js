@@ -181,10 +181,34 @@ function setVoice(gender) {
 }
 const speedName = (speed) => (speed === 'normal' ? '' : ` at ${speed}× speed`)
 
-function browserSpeech(text, speechCode, speed = 'normal') {
+// Languages whose recordings have only a woman's voice so far (the Mac has no man's voice for them): the Man choice
+// uses the device's own voice instead, a man's voice if the device has one (Windows does: Andika).
+const ONE_VOICE = ['id']
+// The browser does not say which of its voices are women and which are men, so this goes by the voices' names.
+const VOICE_NAMES = {
+  woman: /female|woman|samantha|victoria|karen|moira|tessa|fiona|zira|aria|jenny|hazel|susan|libby|sonia|natasha|amélie|amelie|audrey|aurélie|marie|julie|hortense|denise|eloise|vivienne|lekha|kalpana|swara|heera|damayanti|gadis|tingting|ting-ting|meijia|mei-jia|lili|xiaoxiao|xiaoyi|huihui|yaoyao|flo|sandy|shelley|grandma|catherine|sinji|yu-shu/i,
+  man: /\bmale|\bman\b|daniel|alex\b|fred|aaron|arthur|rishi|david|mark|guy|ryan|george|thomas|jacques|paul|henri|claude|remy|hemant|madhur|prabhat|andika|ardi|kangkang|yunxi|yunyang|yunjian|eddy|rocko|reed|grandpa|ralph|bruce|li-mu/i,
+}
+const voiceGenderOf = (v) => VOICE_NAMES.woman.test(v.name) ? 'woman' : VOICE_NAMES.man.test(v.name) ? 'man' : null
+function deviceVoice(speechCode, gender) {
+  const all = window.speechSynthesis.getVoices()
+  const norm = (l) => l.replace('_', '-').toLowerCase()
+  const lang = speechCode.toLowerCase()
+  const mine = all.filter((v) => norm(v.lang) === lang).concat(all.filter((v) => norm(v.lang).split('-')[0] === lang.split('-')[0] && norm(v.lang) !== lang))
+  return mine.find((v) => voiceGenderOf(v) === gender) || null
+}
+if ('speechSynthesis' in window) {
+  window.speechSynthesis.getVoices() // the list loads in the background; asking early means it is ready at the first Play
+  window.speechSynthesis.addEventListener?.('voiceschanged', () => window.speechSynthesis.getVoices())
+}
+
+function browserSpeech(text, speechCode, speed = 'normal', gender = voiceGender) {
   if (!('speechSynthesis' in window)) return
   const utterance = new SpeechSynthesisUtterance(text)
   utterance.lang = speechCode
+  const voice = deviceVoice(speechCode, gender)
+  if (voice) utterance.voice = voice
+  else if (gender === 'man') utterance.pitch = 0.75 // no man's voice on this device for this language: a lower voice
   utterance.rate = 0.95 * (SPEED_FACTOR[speed] || 1)
   utterance.onend = stopAudio
   window.speechSynthesis.speak(utterance)
@@ -201,7 +225,8 @@ function play({ url, text, speed = 'normal', button, voice = voiceGender }) {
   audioStatus.textContent = `Playing${speedName(speed)}: ${text}`
   // the lesson recording first; if it is missing (say the lessons were rebuilt since this page loaded), the app
   // server records it on the spot in the same voice and speed. The browser's own voice is only a last resort.
-  const sources = [url, API !== null && VOICED.includes(language.code)
+  const oneVoice = voice === 'man' && ONE_VOICE.includes(language.code) // its recordings are all a woman's voice
+  const sources = oneVoice ? [] : [url, API !== null && VOICED.includes(language.code)
     ? `${API}/api/speak?lang=${language.code}&speed=${speed}&voice=${voice}&text=${encodeURIComponent(text)}`
     : null].filter(Boolean)
   let attempt = 0
@@ -211,8 +236,11 @@ function play({ url, text, speed = 'normal', button, voice = voiceGender }) {
     attempt += 1
     const source = sources.shift()
     if (!source) {
-      audioStatus.textContent = `The app server is not running, so this uses your browser's basic voice: ${text}`
-      return browserSpeech(text, language.speechCode, speed)
+      audioStatus.textContent = oneVoice
+        ? `There is no man's recording in this language yet, so this uses your device's voice: ${text}`
+        : API === null ? `Playing with your device's voice: ${text}`
+        : `The app server is not running, so this uses your browser's basic voice: ${text}`
+      return browserSpeech(text, language.speechCode, speed, voice)
     }
     const mine = attempt
     player.src = source
@@ -362,7 +390,11 @@ function renderLessons() {
 }
 
 function writeButton(x) {
-  if (languages[currentLanguage].code !== 'zh' || !HAN.test(x.text)) return ''
+  const code = languages[currentLanguage].code
+  if (code === 'hi' && DEVA.test(x.text)) {
+    return `<button type="button" class="audio-button write-button" data-script="deva" data-write="${esc(x.text)}" data-pinyin="${esc(x.pinyin || '')}" aria-label="Practice writing ${esc(x.text)}">${icon('pen')} Write</button>`
+  }
+  if (code !== 'zh' || !HAN.test(x.text)) return ''
   return `<button type="button" class="audio-button write-button" data-write="${esc(x.text)}" data-pinyin="${esc(x.pinyin || '')}" aria-label="Practice writing ${esc(x.text)}">${icon('pen')} Write</button>`
 }
 
@@ -414,6 +446,7 @@ function openLesson(index) {
       </div>
     </li>
   `).join('')
+  document.querySelector('#letters-button').hidden = code !== 'hi'
   const tries = quizScores()[unit.id] || []
   lessonDone.href = `#/quiz/${index + 1}`
   const quizName = unit.test ? `the ${lvName(unit.level)} test` : 'the lesson quiz'
@@ -966,6 +999,238 @@ writeOutline.addEventListener('click', () => {
 document.querySelector('#write-close').addEventListener('click', () => writeDialog.close())
 writeDialog.addEventListener('close', () => { writer?.cancelQuiz() })
 
+// ---------------------------------------------------------------- writing practice (Hindi, Devanagari)
+// There is no free stroke data for Devanagari like Make Me a Hanzi for Chinese, so the learner writes each akshara
+// (a letter with its vowel sign) over the letter drawn in a Devanagari font, or from memory. The check compares
+// pixels: how much of the letter the ink covers, and how much of the ink stays on the letter.
+const DEVA = /[ऀ-ॿ]/
+const DCONS = '[क-हक़-य़]़?'
+const AKSHARA = new RegExp(`(?:${DCONS}्)*${DCONS}(?:्|[ऺ-ौॎॏॕ-ॗॢॣ])?[ऀ-ः]?|[ऄ-औॠॡॲ-ॷ][ऀ-ः]?`, 'g')
+// romanization in the lessons' own style: ā ī ū for long vowels, ṭ ḍ ṇ for the curled-back sounds
+const D_VOWEL = { 'अ': 'a', 'आ': 'ā', 'इ': 'i', 'ई': 'ī', 'उ': 'u', 'ऊ': 'ū', 'ऋ': 'ṛi', 'ए': 'e', 'ऐ': 'ai', 'ओ': 'o', 'औ': 'au', 'ऑ': 'ŏ', 'ऍ': 'e' }
+const D_SIGN = { 'ा': 'ā', 'ि': 'i', 'ी': 'ī', 'ु': 'u', 'ू': 'ū', 'ृ': 'ṛi', 'े': 'e', 'ै': 'ai', 'ो': 'o', 'ौ': 'au', 'ॉ': 'ŏ', 'ॅ': 'e' }
+const D_CONS = {
+  'क': 'k', 'ख': 'kh', 'ग': 'g', 'घ': 'gh', 'ङ': 'ṅ', 'च': 'ch', 'छ': 'chh', 'ज': 'j', 'झ': 'jh', 'ञ': 'ñ',
+  'ट': 'ṭ', 'ठ': 'ṭh', 'ड': 'ḍ', 'ढ': 'ḍh', 'ण': 'ṇ', 'त': 't', 'थ': 'th', 'द': 'd', 'ध': 'dh', 'न': 'n',
+  'प': 'p', 'फ': 'ph', 'ब': 'b', 'भ': 'bh', 'म': 'm', 'य': 'y', 'र': 'r', 'ल': 'l', 'व': 'v',
+  'श': 'sh', 'ष': 'ṣh', 'स': 's', 'ह': 'h',
+  'क़': 'q', 'ख़': 'kh', 'ग़': 'ġ', 'ज़': 'z', 'ड़': 'ṛ', 'ढ़': 'ṛh', 'फ़': 'f', 'य़': 'y',
+}
+function romanAkshara(ak) {
+  const c = [...ak.normalize('NFC')] // NFC splits क़ into क + nukta
+  let out = ''
+  for (let i = 0; i < c.length;) {
+    const nukta = c[i + 1] === '़' ? D_CONS[c[i] + '़'] : undefined
+    if (nukta !== undefined || D_CONS[c[i]]) {
+      out += nukta ?? D_CONS[c[i]]
+      i += nukta !== undefined ? 2 : 1
+      if (c[i] === '्') i += 1 // virama: no vowel, joins the next letter
+      else if (D_SIGN[c[i]]) out += D_SIGN[c[i++]]
+      else out += 'a'
+    } else {
+      if (D_VOWEL[c[i]]) out += D_VOWEL[c[i]]
+      else if (c[i] === 'ं' || c[i] === 'ँ') out += 'n'
+      else if (c[i] === 'ः') out += 'h'
+      i += 1
+    }
+  }
+  return out
+}
+const DEVANAGARI_SETS = [
+  { name: 'Vowels', letters: 'अ आ इ ई उ ऊ ए ऐ ओ औ' },
+  { name: 'Consonants', letters: 'क ख ग घ च छ ज झ ट ठ ड ढ ण त थ द ध न प फ ब भ म य र ल व श ष स ह' },
+  { name: 'Vowel signs', letters: 'क का कि की कु कू के कै को कौ कं' },
+]
+const DEVA_FONT = '"Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Devanagari Sangam MN", sans-serif'
+const traceDialog = document.querySelector('#trace-dialog')
+const traceGuide = document.querySelector('#trace-guide')
+const traceInk = document.querySelector('#trace-ink')
+const traceChars = document.querySelector('#trace-chars')
+const traceDirection = document.querySelector('#trace-direction')
+let tracing = { items: [], index: 0, mode: 'trace', strokes: [], done: new Set(), checked: false }
+
+function padSize() { return traceInk.getBoundingClientRect().width || 300 }
+function fitCanvas(canvas) {
+  const size = padSize(), r = window.devicePixelRatio || 1
+  canvas.width = canvas.height = Math.round(size * r)
+  const ctx = canvas.getContext('2d')
+  ctx.setTransform(r, 0, 0, r, 0, 0)
+  return ctx
+}
+// the font size and position that put the letter in the middle of the pad, filling most of it
+function glyphLayout(ctx, ak, size) {
+  const measure = (fs) => { ctx.font = `${fs}px ${DEVA_FONT}`; return ctx.measureText(ak) }
+  let fs = size * 0.62
+  let m = measure(fs)
+  const w0 = m.actualBoundingBoxLeft + m.actualBoundingBoxRight, h0 = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+  fs *= Math.min(1.25, (size * 0.74) / Math.max(w0, 1), (size * 0.7) / Math.max(h0, 1))
+  m = measure(fs)
+  const w = m.actualBoundingBoxLeft + m.actualBoundingBoxRight, h = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+  return { font: `${fs}px ${DEVA_FONT}`, x: (size - w) / 2 + m.actualBoundingBoxLeft, y: (size - h) / 2 + m.actualBoundingBoxAscent }
+}
+const inkWidth = (size) => size * 0.045
+function drawStrokes(ctx, strokes, width, color = '#242321') {
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.lineWidth = width; ctx.strokeStyle = color; ctx.fillStyle = color
+  for (const pts of strokes) {
+    if (pts.length === 1) { ctx.beginPath(); ctx.arc(pts[0][0], pts[0][1], width / 2, 0, Math.PI * 2); ctx.fill(); continue }
+    ctx.beginPath(); ctx.moveTo(...pts[0]); pts.slice(1).forEach((p) => ctx.lineTo(...p)); ctx.stroke()
+  }
+}
+
+function drawGuide(missed = null) {
+  const ak = tracing.items[tracing.index].ak
+  const size = padSize(), ctx = fitCanvas(traceGuide)
+  const lay = glyphLayout(ctx, ak, size)
+  if (tracing.mode === 'trace' || tracing.checked) {
+    ctx.font = lay.font; ctx.fillStyle = '#dcd9d3'; ctx.fillText(ak, lay.x, lay.y)
+  }
+  if (missed) ctx.drawImage(missed, 0, 0, size, size) // the parts of the letter the ink did not reach, in red
+}
+function drawInk() {
+  const ctx = fitCanvas(traceInk)
+  drawStrokes(ctx, tracing.strokes, inkWidth(padSize()))
+}
+
+function renderTraceChars() {
+  traceChars.innerHTML = tracing.items.map((x, i) => `
+    <button type="button" role="tab" lang="hi" data-index="${i}" aria-selected="${i === tracing.index}" class="${tracing.done.has(i) ? 'done' : ''}">${esc(x.ak)}<span class="trace-chars-roman">${esc(x.roman)}</span></button>`).join('')
+}
+function showTraceChar(index) {
+  tracing.index = index
+  tracing.strokes = []
+  tracing.checked = false
+  const x = tracing.items[index]
+  renderTraceChars()
+  document.querySelector('#trace-sound').innerHTML = `<strong lang="hi">${esc(x.ak)}</strong> sounds like <strong>${esc(x.roman)}</strong>`
+  document.querySelector('#trace-step').textContent = `Letter ${index + 1} of ${tracing.items.length}`
+  document.querySelector('#trace-next').hidden = true
+  traceDirection.className = 'write-direction'
+  traceDirection.textContent = tracing.mode === 'trace'
+    ? 'Write over the grey letter: the body first, the line along the top last. Then press Check my writing.'
+    : 'Write the letter from memory, the line along the top last. Then press Check my writing.'
+  drawGuide(); drawInk()
+}
+
+function setTraceMode(mode) {
+  tracing.mode = mode
+  document.querySelectorAll('[data-trace-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.traceMode === mode)))
+  if (tracing.items.length) showTraceChar(tracing.index)
+}
+
+function useTraceItems(text) {
+  tracing.items = (text.match(AKSHARA) || []).map((ak) => ({ ak, roman: romanAkshara(ak) }))
+  tracing.done = new Set()
+  tracing.index = 0
+}
+
+// text: a phrase from a lesson, or null for the letter groups
+function openTracer(text, roman) {
+  stopAudio()
+  const sets = document.querySelector('#trace-sets')
+  sets.hidden = text !== null
+  if (text === null) {
+    sets.innerHTML = DEVANAGARI_SETS.map((g, i) => `<button type="button" data-trace-set="${i}" aria-pressed="${i === 0}">${esc(g.name)}</button>`).join('')
+    document.querySelector('#trace-title').textContent = 'देवनागरी'
+    document.querySelector('#trace-roman').textContent = 'devanāgarī · the Hindi alphabet'
+    useTraceItems(DEVANAGARI_SETS[0].letters)
+  } else {
+    document.querySelector('#trace-title').textContent = text.replace(/[।?!.,]+$/, '')
+    document.querySelector('#trace-roman').textContent = roman
+    useTraceItems(text)
+  }
+  traceDialog.showModal()
+  setTraceMode(tracing.mode)
+}
+
+document.querySelector('#trace-sets').addEventListener('click', (event) => {
+  const b = event.target.closest('[data-trace-set]')
+  if (!b) return
+  document.querySelectorAll('[data-trace-set]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
+  useTraceItems(DEVANAGARI_SETS[Number(b.dataset.traceSet)].letters)
+  showTraceChar(0)
+})
+traceChars.addEventListener('click', (event) => {
+  const b = event.target.closest('[data-index]')
+  if (b) showTraceChar(Number(b.dataset.index))
+})
+document.querySelectorAll('[data-trace-mode]').forEach((b) => b.addEventListener('click', () => setTraceMode(b.dataset.traceMode)))
+document.querySelector('#trace-clear').addEventListener('click', () => showTraceChar(tracing.index))
+document.querySelector('#trace-undo').addEventListener('click', () => {
+  tracing.strokes.pop()
+  if (tracing.checked) { tracing.checked = false; drawGuide() }
+  drawInk()
+})
+document.querySelector('#trace-next').addEventListener('click', () => showTraceChar((tracing.index + 1) % tracing.items.length))
+document.querySelector('#trace-play').addEventListener('click', (event) => play({ text: tracing.items[tracing.index].ak, button: event.currentTarget }))
+document.querySelector('#trace-close').addEventListener('click', () => traceDialog.close())
+document.querySelector('#letters-button').addEventListener('click', () => openTracer(null, ''))
+
+let tracePointer = null
+const tracePoint = (event) => { const r = traceInk.getBoundingClientRect(); return [event.clientX - r.left, event.clientY - r.top] }
+traceInk.addEventListener('pointerdown', (event) => {
+  event.preventDefault()
+  try { traceInk.setPointerCapture(event.pointerId) } catch { /* keep drawing without capture */ }
+  tracePointer = event.pointerId
+  if (tracing.checked) { tracing.checked = false; drawGuide() }
+  tracing.strokes.push([tracePoint(event)])
+  drawInk()
+})
+traceInk.addEventListener('pointermove', (event) => {
+  if (event.pointerId !== tracePointer) return
+  tracing.strokes.at(-1).push(tracePoint(event))
+  drawInk()
+})
+const endTrace = (event) => { if (event.pointerId === tracePointer) tracePointer = null }
+traceInk.addEventListener('pointerup', endTrace)
+traceInk.addEventListener('pointercancel', endTrace)
+
+document.querySelector('#trace-check').addEventListener('click', () => {
+  if (!tracing.strokes.length) {
+    traceDirection.className = 'write-direction miss'
+    traceDirection.textContent = 'Write the letter first, then check it.'
+    return
+  }
+  const ak = tracing.items[tracing.index].ak
+  const N = 160, size = padSize(), k = N / size
+  const layer = (draw) => {
+    const c = document.createElement('canvas'); c.width = c.height = N
+    const ctx = c.getContext('2d'); ctx.scale(k, k); draw(ctx)
+    return ctx.getImageData(0, 0, N, N).data
+  }
+  const lay = glyphLayout(document.createElement('canvas').getContext('2d'), ak, size)
+  const glyph = layer((ctx) => { ctx.font = lay.font; ctx.fillText(ak, lay.x, lay.y) })
+  const zone = layer((ctx) => { ctx.font = lay.font; ctx.lineWidth = size * 0.08; ctx.lineJoin = 'round'; ctx.strokeText(ak, lay.x, lay.y); ctx.fillText(ak, lay.x, lay.y) })
+  const reach = layer((ctx) => drawStrokes(ctx, tracing.strokes, size * 0.11))
+  const ink = layer((ctx) => drawStrokes(ctx, tracing.strokes, inkWidth(size)))
+  const missed = document.createElement('canvas'); missed.width = missed.height = N
+  const mctx = missed.getContext('2d'), img = mctx.createImageData(N, N)
+  let letter = 0, covered = 0, inked = 0, onLetter = 0
+  for (let p = 3; p < glyph.length; p += 4) {
+    if (glyph[p] > 110) {
+      letter += 1
+      if (reach[p] > 0) covered += 1
+      else { img.data[p - 3] = 177; img.data[p - 2] = 83; img.data[p - 1] = 66; img.data[p] = 230 }
+    }
+    if (ink[p] > 110) { inked += 1; if (zone[p] > 0) onLetter += 1 }
+  }
+  mctx.putImageData(img, 0, 0)
+  const cover = covered / Math.max(letter, 1), on = onLetter / Math.max(inked, 1)
+  const pct = (x) => `${Math.round(x * 100)}%`
+  tracing.checked = true
+  drawGuide(missed)
+  const numbers = `Your ink covers ${pct(cover)} of the letter, and ${pct(on)} of it is on the letter.`
+  if (cover >= 0.75 && on >= 0.75) {
+    tracing.done.add(tracing.index)
+    renderTraceChars()
+    traceDirection.className = 'write-direction good'
+    traceDirection.textContent = `Well written. ${numbers}`
+    document.querySelector('#trace-next').hidden = false
+  } else {
+    traceDirection.className = cover >= 0.5 && on >= 0.6 ? 'write-direction' : 'write-direction miss'
+    traceDirection.textContent = `${cover >= 0.5 && on >= 0.6 ? 'Close.' : 'Not yet.'} ${numbers} The red parts are what you missed. Press Start again to try once more.`
+  }
+})
+
 // ---------------------------------------------------------------- free writing: write it all, then compare
 // The learner's strokes are kept in the same 1024-unit space as the stroke data, then each one is compared with the
 // stroke it should be: how far it runs from the model's centre line (shape and position), whether it goes the right
@@ -1485,7 +1750,7 @@ lessonList.addEventListener('click', (event) => {
 
 phraseList.addEventListener('click', (event) => {
   const write = event.target.closest('.write-button')
-  if (write) return openWriter(write.dataset.write, write.dataset.pinyin)
+  if (write) return write.dataset.script === 'deva' ? openTracer(write.dataset.write, write.dataset.pinyin) : openWriter(write.dataset.write, write.dataset.pinyin)
   const button = event.target.closest('.audio-button')
   if (!button) return
   playPhrase(button.dataset.text, button, button.dataset.speed || 'normal')

@@ -1,9 +1,9 @@
 """Kokoro speech worker. Runs in its own environment (~/project_teacher_data/tts_venv: PyTorch + kokoro), apart
 from the MLX one, and keeps the voice models loaded between requests.
 
-Reads one JSON request per line on stdin: {"text", "voice", "lang": "en"|"zh", "speed": 1.0, "out": "/path.wav"}
+Reads one JSON request per line on stdin: {"text", "voice", "lang": "en"|"zh"|"hi", "speed": 1.0, "out": "/path.wav"}
 and answers one JSON line: {"ok": true} or {"ok": false, "error": "..."}.
-Kokoro (hexgrad/Kokoro-82M, Apache-2.0). English uses the v1.0 model, Mandarin the v1.1-zh model.
+Kokoro (hexgrad/Kokoro-82M, Apache-2.0). English and Hindi use the v1.0 model, Mandarin the v1.1-zh model.
 """
 import json
 import os
@@ -17,7 +17,7 @@ import numpy as np  # noqa: E402
 import soundfile as sf  # noqa: E402
 from kokoro import KPipeline  # noqa: E402
 
-REPOS = {"en": ("a", "hexgrad/Kokoro-82M"), "zh": ("z", "hexgrad/Kokoro-82M-v1.1-zh")}
+REPOS = {"en": ("a", "hexgrad/Kokoro-82M"), "zh": ("z", "hexgrad/Kokoro-82M-v1.1-zh"), "hi": ("h", "hexgrad/Kokoro-82M")}
 _pipes = {}
 
 

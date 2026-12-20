@@ -89,3 +89,7 @@ them the lessons still work; only the tutor needs the model.
 
 Voices: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache-2.0). Lines recorded with the Mac's own
 voices are not published; the browser's voice reads them instead.
+
+Flags: [Twemoji](https://github.com/twitter/twemoji) graphics (CC-BY 4.0) in the
+[country-flag-emoji-polyfill](https://github.com/talkjs/country-flag-emoji-polyfill) font (MIT), so they show on Windows
+(`docs/fonts/LICENSE.txt`).

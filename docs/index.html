@@ -232,6 +232,7 @@
             <h2 id="lesson-view-title">Lesson</h2>
             <p class="lesson-goal" id="lesson-view-goal"></p>
             <ul class="lesson-tips" id="lesson-view-tips"></ul>
+            <button type="button" class="audio-button letters-button" id="letters-button" hidden>Practice Devanagari letters</button>
             <p class="listen-hint">Press <strong>Play</strong> to hear it at normal speed, or <strong>0.75×</strong> and <strong>0.5×</strong> to hear it slower. Then say it out loud.</p>
             <div class="voice-switch" role="group" aria-label="Voice">
               <span>Voice</span>
@@ -519,6 +520,47 @@
         </ul>
       </details>
       <p class="write-credit">Stroke order from <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noreferrer">Make Me a Hanzi</a>, drawn with <a href="https://hanziwriter.org" target="_blank" rel="noreferrer">Hanzi Writer</a>.</p>
+    </dialog>
+
+    <dialog class="write-dialog trace-dialog" id="trace-dialog" aria-labelledby="trace-title">
+      <div class="write-head">
+        <div>
+          <p class="section-kicker">WRITING PRACTICE · DEVANAGARI</p>
+          <h2 id="trace-title" lang="hi">नमस्ते</h2>
+          <p class="phrase-pinyin" id="trace-roman"></p>
+        </div>
+        <button class="write-close" id="trace-close" type="button" aria-label="Close writing practice">&times;</button>
+      </div>
+      <div class="write-modes trace-sets" id="trace-sets" role="group" aria-label="Letter group" hidden></div>
+      <div class="write-chars" id="trace-chars" role="tablist" aria-label="Letters to write"></div>
+      <div class="write-modes" role="group" aria-label="Practice mode">
+        <button type="button" data-trace-mode="trace" aria-pressed="true">Trace</button>
+        <button type="button" data-trace-mode="memory" aria-pressed="false">From memory</button>
+      </div>
+      <p class="trace-sound" id="trace-sound" aria-live="polite"></p>
+      <div class="write-pad trace-pad">
+        <canvas id="trace-guide" aria-hidden="true"></canvas>
+        <canvas id="trace-ink" aria-label="Writing area: write the letter here with your mouse or finger"></canvas>
+      </div>
+      <p class="write-step" id="trace-step"></p>
+      <p class="write-direction" id="trace-direction" aria-live="polite"></p>
+      <div class="write-actions">
+        <button type="button" class="audio-button" id="trace-play">Play</button>
+        <button type="button" class="audio-button" id="trace-undo">Undo stroke</button>
+        <button type="button" class="audio-button" id="trace-clear">Start again</button>
+        <button type="button" class="primary-button" id="trace-check">Check my writing</button>
+        <button type="button" class="primary-button" id="trace-next" hidden>Next letter</button>
+      </div>
+      <details class="write-rules">
+        <summary>How Devanagari is written</summary>
+        <ul>
+          <li>Left to right, like English.</li>
+          <li>Write the body of each letter first, top to bottom, then draw the line along the top (the shirorekha) last.</li>
+          <li>In a word, that top line runs across all the letters and joins them.</li>
+          <li>Vowel signs attach to a letter. ि sits before the letter but is said after it: कि is "ki".</li>
+          <li>The romanization is Hindi's version of pinyin: Hindi sounds in English letters. A line over a vowel (ā, ī, ū) makes it long, and a dot under t or d (ṭ, ḍ) means the tongue curls back.</li>
+        </ul>
+      </details>
     </dialog>
 
     <svg class="icon-sprite" aria-hidden="true">

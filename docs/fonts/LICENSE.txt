@@ -1,0 +1,7 @@
+TwemojiCountryFlags.woff2
+
+Flag graphics from Twemoji, copyright Twitter, Inc. and other contributors,
+licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Font built by the country-flag-emoji-polyfill project
+(https://github.com/talkjs/country-flag-emoji-polyfill), MIT licence.
+Used unchanged so flags show on Windows, which has no flag emoji.

@@ -28,9 +28,9 @@ STRETCH = DATA / "bin" / "stretch"  # built from tools/stretch.swift
 VOICES = {
     "en": {"woman": ("kokoro", "af_heart"), "man": ("kokoro", "am_michael")},
     "zh": {"woman": ("kokoro", "zf_001"), "man": ("kokoro", "zm_009")},
-    # the Mac's own voices until Kokoro voices are added: Hindi and Indonesian have only a woman's voice on the Mac
+    "hi": {"woman": ("kokoro", "hf_alpha"), "man": ("kokoro", "hm_omega")},  # added 2026-12-18 for a man's voice
+    # the Mac's own voices: Indonesian has only a woman's voice on the Mac
     "fr": {"woman": ("say", "Amélie"), "man": ("say", "Thomas")},
-    "hi": {"woman": ("say", "Lekha"), "man": ("say", "Lekha")},
     "id": {"woman": ("say", "Damayanti"), "man": ("say", "Damayanti")},
 }
 DRILL_VOICES = {"woman": ("say", "Flo (Chinese (China mainland))"), "man": ("say", "Eddy (Chinese (China mainland))")}

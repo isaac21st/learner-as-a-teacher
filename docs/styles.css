@@ -1,5 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap');
 
+/* Windows has no flag emoji: this font draws only the flag characters. */
+@font-face {
+  font-family: 'Twemoji Country Flags';
+  src: url('fonts/TwemojiCountryFlags.woff2') format('woff2');
+  unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E0063, U+E0065, U+E0067, U+E006C, U+E006E, U+E0073-E0074, U+E0077, U+E007F;
+  font-display: swap;
+}
+
 :root {
   font-family: 'DM Sans', sans-serif;
   color: #242321;
@@ -346,6 +354,7 @@ main { overflow: hidden; }
   border: 1px solid #cfccc6;
   border-radius: 50%;
   background: #eeece8;
+  font-family: 'Twemoji Country Flags', 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
   font-size: 13px;
   line-height: 1;
   filter: saturate(.82);
@@ -1271,3 +1280,15 @@ body.show-lock { overflow: hidden; }
 }
 .show-hint { grid-column: 1 / -1; margin: 0; }
 @media (min-width: 901px) { .show-page { grid-template-rows: auto 1fr; } .show-hotel { align-self: start; } }
+
+/* Hindi writing practice: the letter is drawn in a font and the learner writes over it */
+.trace-pad canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#trace-ink { touch-action: none; cursor: crosshair; }
+.trace-chars-roman { display: block; font-size: 11px; line-height: 1.2; opacity: .8; }
+#trace-chars button { min-height: 52px; font-size: 20px; line-height: 1.1; }
+.trace-sets { margin: 14px 0 0; }
+.trace-sets[hidden] { display: none; }
+.trace-sound { margin: 10px 0 0; font-size: 14px; color: #4f4d49; }
+.trace-sound strong { color: #242321; font-size: 16px; }
+.letters-button { margin: 4px 0 12px; }
+.letters-button[hidden] { display: none; }
