@@ -41,15 +41,15 @@ Each tutor's adapter is in `models/`, with a model card and its scores.
 
 | Language | Tutor | Version |
 | --- | --- | --- |
-| Mandarin Chinese (simplified) | `models/Llama-3.2-1B-Tutor-Mandarin` | `basics_zh_r2` |
-| English | `models/Llama-3.2-1B-Tutor-English` | `basics_en_r4` |
+| Mandarin Chinese (simplified) | `models/Llama-3.2-1B-Tutor-Mandarin` | `basics_zh_r4` |
+| English | `models/Llama-3.2-1B-Tutor-English` | `basics_en_r5` |
 
 - Base model (shared by every tutor): [mlx-community/Llama-3.2-1B-Instruct-4bit](https://huggingface.co/mlx-community/Llama-3.2-1B-Instruct-4bit)
 - Teacher (used as it is, not changed): [mlx-community/Qwen3-8B-4bit](https://huggingface.co/mlx-community/Qwen3-8B-4bit)
 - French, Hindi and Indonesian have lessons but no tutor yet.
 
 **On any computer (Windows, Linux, Mac):** each tutor is also on the
-[Releases page](https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v1) as one 1.3 GB file that
+[Releases page](https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v2) as one 1.3 GB file that
 Ollama, LM Studio or llama.cpp can run, even without a graphics card. Each tutor's folder has a `Modelfile`:
 
 ```bash

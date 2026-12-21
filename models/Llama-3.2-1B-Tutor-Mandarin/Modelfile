@@ -1,5 +1,5 @@
 # Run this tutor on any computer with Ollama (https://ollama.com):
-#   1. download Llama-3.2-1B-Tutor-Mandarin-Q8_0.gguf from https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v1
+#   1. download Llama-3.2-1B-Tutor-Mandarin-Q8_0.gguf from https://github.com/isaac21st/learner-as-a-teacher/releases/tag/tutors-v2
 #   2. put it next to this file, then:  ollama create llama-3.2-1b-tutor-mandarin -f Modelfile  &&  ollama run llama-3.2-1b-tutor-mandarin
 # Built with Llama. Llama 3.2 is licensed under the Llama 3.2 Community License.
 FROM ./Llama-3.2-1B-Tutor-Mandarin-Q8_0.gguf

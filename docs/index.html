@@ -471,9 +471,19 @@
         <button class="write-close" id="write-close" type="button" aria-label="Close writing practice">&times;</button>
       </div>
       <div class="write-chars" id="write-chars" role="tablist" aria-label="Characters to write"></div>
-      <div class="write-modes" role="group" aria-label="Practice mode">
-        <button type="button" data-mode-switch="guided" aria-pressed="true">Guided</button>
-        <button type="button" data-mode-switch="free" aria-pressed="false">Free write</button>
+      <div class="write-options">
+        <div class="write-modes" role="group" aria-label="Practice mode">
+          <button type="button" data-mode-switch="guided" aria-pressed="true">Guided</button>
+          <button type="button" data-mode-switch="free" aria-pressed="false">Free write</button>
+        </div>
+        <div class="write-reps" role="group" aria-label="How many times to write each character">
+          <span class="write-reps-label">Write each</span>
+          <span class="write-modes">
+            <button type="button" data-reps="3" aria-label="3 times" aria-pressed="true">3&times;</button>
+            <button type="button" data-reps="5" aria-label="5 times" aria-pressed="false">5&times;</button>
+            <button type="button" data-reps="10" aria-label="10 times" aria-pressed="false">10&times;</button>
+          </span>
+        </div>
       </div>
       <section class="stroke-plan" aria-labelledby="stroke-plan-title">
         <p class="stroke-plan-title" id="stroke-plan-title">Stroke plan</p>
@@ -487,6 +497,7 @@
         <div id="write-target" aria-label="Writing area: draw the strokes here with your mouse or finger"></div>
         <svg class="free-layer" id="free-layer" hidden aria-label="Free writing area: write the whole character, then press Check my writing"></svg>
       </div>
+      <p class="rep-progress" id="write-rep-progress"></p>
       <p class="write-step" id="write-step">Stroke 1 of 1</p>
       <p class="write-direction" id="write-direction" aria-live="polite">Loading strokes…</p>
       <div class="free-results" id="free-results" hidden></div>
@@ -507,6 +518,7 @@
         <button type="button" class="audio-button" id="write-outline" aria-pressed="true">Hide outline</button>
         <button type="button" class="audio-button" id="write-restart">Start again</button>
         <button type="button" class="primary-button" id="free-check" data-mode="free">Check my writing</button>
+        <button type="button" class="primary-button" id="write-again" hidden>Write it again</button>
         <button type="button" class="primary-button" id="write-next">Next character</button>
       </div>
       <details class="write-rules">
@@ -533,15 +545,26 @@
       </div>
       <div class="write-modes trace-sets" id="trace-sets" role="group" aria-label="Letter group" hidden></div>
       <div class="write-chars" id="trace-chars" role="tablist" aria-label="Letters to write"></div>
-      <div class="write-modes" role="group" aria-label="Practice mode">
-        <button type="button" data-trace-mode="trace" aria-pressed="true">Trace</button>
-        <button type="button" data-trace-mode="memory" aria-pressed="false">From memory</button>
+      <div class="write-options">
+        <div class="write-modes" role="group" aria-label="Practice mode">
+          <button type="button" data-trace-mode="trace" aria-pressed="true">Trace</button>
+          <button type="button" data-trace-mode="memory" aria-pressed="false">From memory</button>
+        </div>
+        <div class="write-reps" role="group" aria-label="How many times to write each letter">
+          <span class="write-reps-label">Write each</span>
+          <span class="write-modes">
+            <button type="button" data-reps="3" aria-label="3 times" aria-pressed="true">3&times;</button>
+            <button type="button" data-reps="5" aria-label="5 times" aria-pressed="false">5&times;</button>
+            <button type="button" data-reps="10" aria-label="10 times" aria-pressed="false">10&times;</button>
+          </span>
+        </div>
       </div>
       <p class="trace-sound" id="trace-sound" aria-live="polite"></p>
       <div class="write-pad trace-pad">
         <canvas id="trace-guide" aria-hidden="true"></canvas>
         <canvas id="trace-ink" aria-label="Writing area: write the letter here with your mouse or finger"></canvas>
       </div>
+      <p class="rep-progress" id="trace-rep-progress"></p>
       <p class="write-step" id="trace-step"></p>
       <p class="write-direction" id="trace-direction" aria-live="polite"></p>
       <div class="write-actions">
@@ -549,6 +572,7 @@
         <button type="button" class="audio-button" id="trace-undo">Undo stroke</button>
         <button type="button" class="audio-button" id="trace-clear">Start again</button>
         <button type="button" class="primary-button" id="trace-check">Check my writing</button>
+        <button type="button" class="primary-button" id="trace-again" hidden>Write it again</button>
         <button type="button" class="primary-button" id="trace-next" hidden>Next letter</button>
       </div>
       <details class="write-rules">

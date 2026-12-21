@@ -59,10 +59,10 @@ for n, extra in (("train.jsonl", rp[nv:]), ("valid.jsonl", rp[:nv])):
     print(n, len(rows), "rows (", len(extra), "role-play )")
 PYEOF
   fi
-  N=$(( ($(wc -l < $D/data/train_rp_$L/train.jsonl) * 2 + 7) / 8 ))
-  sed -E -e "s/^iters: [0-9]+/iters: $N/" -e "s/\[3.0e-5, [0-9]+, 1.0e-6\]/[3.0e-5, $N, 1.0e-6]/" -e "s/^max_seq_length: [0-9]+/max_seq_length: 1024/" -e "s/^grad_checkpoint: false/grad_checkpoint: true/" \
+  STEPS=$(( ($(wc -l < $D/data/train_rp_$L/train.jsonl) * 2 + 7) / 8 ))
+  sed -E -e "s/^iters: [0-9]+/iters: $STEPS/" -e "s/\[3.0e-5, [0-9]+, 1.0e-6\]/[3.0e-5, $STEPS, 1.0e-6]/" -e "s/^max_seq_length: [0-9]+/max_seq_length: 1024/" -e "s/^grad_checkpoint: false/grad_checkpoint: true/" \
       $D/configs/basics_${L}_r2.yaml > $D/configs/candidate_${L}_rp.yaml
-  echo "== $L: train candidate_${L}_rp ($N steps)"
+  echo "== $L: train candidate_${L}_rp ($STEPS steps)"
   rm -rf $D/adapters/candidate_${L}_rp
   (cd $D && $PY -m mlx_lm lora -c configs/candidate_${L}_rp.yaml --data data/train_rp_$L \
       --adapter-path adapters/candidate_${L}_rp > logs_train_${L}_rp.log 2>&1)

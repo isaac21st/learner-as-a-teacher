@@ -1292,3 +1292,16 @@ body.show-lock { overflow: hidden; }
 .trace-sound strong { color: #242321; font-size: 16px; }
 .letters-button { margin: 4px 0 12px; }
 .letters-button[hidden] { display: none; }
+
+/* how many times to write each character (3, 5 or 10), and the dots that count them */
+.write-options { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 12px 0 0; }
+.write-options .write-modes { margin: 0; }
+.write-reps { display: inline-flex; align-items: center; gap: 8px; }
+.write-reps-label { color: #5f5d58; font-size: 12px; font-weight: 600; }
+.write-reps .write-modes button { min-width: 44px; padding: 0 12px; }
+.rep-progress { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 12px 0 0; color: #4f4d49; font-size: 13px; }
+.rep-progress:empty { display: none; }
+.rep-dots { display: inline-flex; gap: 5px; }
+.rep-dots i { width: 11px; height: 11px; border: 1.5px solid #8a8781; border-radius: 50%; }
+.rep-dots i.on { border-color: #3f6b45; background: #3f6b45; }
+.write-chars button.started:not([aria-selected="true"]) { border-style: dashed; border-color: #8a8781; }

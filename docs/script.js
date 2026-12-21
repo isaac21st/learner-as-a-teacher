@@ -769,9 +769,61 @@ const writeDirection = document.querySelector('#write-direction')
 const writeChars = document.querySelector('#write-chars')
 const writeOutline = document.querySelector('#write-outline')
 const writeNext = document.querySelector('#write-next')
+const writeAgain = document.querySelector('#write-again')
+const writeRepProgress = document.querySelector('#write-rep-progress')
 let writer = null
-let writing = { chars: [], index: 0, strokes: [], outline: true, done: new Set() }
+let writing = { chars: [], index: 0, strokes: [], outline: true, reps: [] }
 let writerScript = null
+
+// ---- how many times to write each character before it counts as done: 3, 5 or 10, the learner's choice. The choice
+// is kept on this device and shared by every script (Chinese characters, Devanagari letters). A try counts when it
+// passes: a finished guided write, a free write at 70% or more, a Devanagari letter that passes the check.
+const REPS_KEY = 'tandem-write-reps'
+const REP_CHOICES = [3, 5, 10]
+let repsTarget = REP_CHOICES.includes(Number(localStorage.getItem(REPS_KEY))) ? Number(localStorage.getItem(REPS_KEY)) : 3
+let repTimer = null // the short pause before a guided write starts over
+const repsDone = (count) => (count || 0) >= repsTarget
+const repClass = (count) => repsDone(count) ? 'done' : count ? 'started' : ''
+
+function renderRepProgress(el, count = 0) {
+  const n = Math.min(count, repsTarget)
+  const dots = Array.from({ length: repsTarget }, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')
+  const words = n >= repsTarget ? `Written ${repsTarget} times` : `${n} of ${repsTarget} written`
+  el.innerHTML = `<span class="rep-dots" aria-hidden="true">${dots}</span><span>${words}</span>`
+}
+function markRepButtons() {
+  document.querySelectorAll('[data-reps]').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.reps) === repsTarget)))
+}
+markRepButtons()
+document.querySelectorAll('[data-reps]').forEach((b) => b.addEventListener('click', () => {
+  repsTarget = Number(b.dataset.reps)
+  localStorage.setItem(REPS_KEY, String(repsTarget))
+  markRepButtons()
+  if (writeDialog.open) { refreshWriteReps(); continueWriteReps() }
+  if (traceDialog.open) { refreshTraceReps(); continueTraceReps() }
+}))
+
+// a higher setting after a character was finished: carry straight on with the next write instead of stopping at Done
+function continueWriteReps() {
+  const count = writing.reps[writing.index] || 0
+  if (!count || repsDone(count) || !writer) return
+  if (writing.mode === 'guided' && writing.finished) { writer.hideCharacter(); startQuiz(`Time ${count + 1} of ${repsTarget}: `) }
+  else if (writing.mode === 'free' && writing.checked && writing.passed) {
+    writing.again = true
+    writeAgain.hidden = false
+    writeDirection.className = 'write-direction good'
+    writeDirection.textContent = `${count} of ${repsTarget} so far. Write it again (just start writing).`
+  }
+}
+
+// the dots, the tabs and which button comes next, after a try or a change of setting
+function refreshWriteReps() {
+  const count = writing.reps[writing.index] || 0
+  renderRepProgress(writeRepProgress, count)
+  renderWriteChars()
+  if (repsDone(count)) writeAgain.hidden = true
+  writeNext.hidden = !repsDone(count) || writing.index >= writing.chars.length - 1
+}
 
 function loadHanziWriter() {
   if (window.HanziWriter) return Promise.resolve()
@@ -901,7 +953,9 @@ function showStrokeHelp(n, prefix = '', tone = '') {
   markPlan(n)
 }
 
-function startQuiz() {
+function startQuiz(prefix = '') {
+  clearTimeout(repTimer)
+  writing.finished = false
   writer.quiz({
     showHintAfterMisses: 2,
     leniency: 1.2,
@@ -909,34 +963,54 @@ function startQuiz() {
     onMistake: (d) => showStrokeHelp(d.strokeNum,
       d.mistakesOnStroke >= 2 ? 'Follow the highlighted stroke. ' : 'Not quite. ', 'miss'),
     onComplete: (summary) => {
-      const char = writing.chars[writing.index]
-      writing.done.add(writing.index)
+      const index = writing.index
+      const char = writing.chars[index]
+      const count = (writing.reps[index] || 0) + 1
+      writing.reps[index] = count
       markPlan(writing.strokes.length)
-      renderWriteChars()
-      writeStep.textContent = 'Done'
+      refreshWriteReps()
+      const slips = summary.totalMistakes
+        ? `with ${summary.totalMistakes} slip${summary.totalMistakes > 1 ? 's' : ''}` : 'with no mistakes'
       writeDirection.className = 'write-direction good'
-      writeDirection.textContent = summary.totalMistakes
-        ? `You wrote ${char} with ${summary.totalMistakes} slip${summary.totalMistakes > 1 ? 's' : ''}. Press Start again to practise once more.`
-        : `You wrote ${char} with no mistakes.`
-      writeNext.hidden = writing.index >= writing.chars.length - 1
+      if (count < repsTarget) {
+        // not there yet: a short pause to see it, then the same character again
+        writeStep.textContent = `${count} of ${repsTarget} done`
+        writeDirection.textContent = `You wrote ${char} ${slips}. Once more: ${repsTarget - count} to go.`
+        repTimer = setTimeout(() => {
+          if (writeDialog.open && writing.index === index && writing.mode === 'guided') {
+            writer.hideCharacter()
+            startQuiz(`Time ${count + 1} of ${repsTarget}: `)
+          }
+        }, 1400)
+        return
+      }
+      writing.finished = true
+      writeStep.textContent = 'Done'
+      const last = index >= writing.chars.length - 1
+      const allDone = writing.chars.every((_, i) => repsDone(writing.reps[i]))
+      writeDirection.textContent = count === repsTarget
+        ? `You wrote ${char} ${repsTarget} times. The last one ${slips}.${last && allDone ? ' Every character here is done.' : ''}`
+        : `You wrote ${char} ${slips}. That makes ${count} times.`
     },
   })
-  showStrokeHelp(0)
+  showStrokeHelp(0, prefix)
 }
 
 function renderWriteChars() {
   writeChars.innerHTML = writing.chars.length < 2 ? '' : writing.chars.map((c, i) => `
-    <button type="button" role="tab" lang="zh-CN" data-index="${i}" aria-selected="${i === writing.index}" class="${writing.done.has(i) ? 'done' : ''}">${c}</button>
+    <button type="button" role="tab" lang="zh-CN" data-index="${i}" aria-selected="${i === writing.index}" class="${repClass(writing.reps[i])}" title="${Math.min(writing.reps[i] || 0, repsTarget)} of ${repsTarget} written">${c}</button>
   `).join('')
 }
 
 async function showWriteChar(index) {
   writing.index = index
   const char = writing.chars[index]
-  writeNext.hidden = true
+  clearTimeout(repTimer)
+  writing.again = false
+  writeAgain.hidden = true
   strokePlan.innerHTML = ''
-  planTitle.textContent = 'Stroke plan' 
-  renderWriteChars()
+  planTitle.textContent = 'Stroke plan'
+  refreshWriteReps()
   writer?.cancelQuiz()
   writeTarget.innerHTML = ''
   freeLayer.innerHTML = ''
@@ -968,8 +1042,8 @@ async function showWriteChar(index) {
 
 function openWriter(text, pinyin) {
   stopAudio()
-  writing = { chars: [...text].filter((c) => HAN.test(c)), index: 0, strokes: [], outline: writing.outline, done: new Set(),
-    mode: writing.mode || 'guided', user: [], checked: false, data: null }
+  writing = { chars: [...text].filter((c) => HAN.test(c)), index: 0, strokes: [], outline: writing.outline, reps: [],
+    mode: writing.mode || 'guided', user: [], checked: false, again: false, data: null }
   document.querySelector('#write-title').textContent = text.replace(/[。！？，]$/, '')
   document.querySelector('#write-pinyin').textContent = pinyin
   writeDialog.showModal()
@@ -982,9 +1056,11 @@ writeChars.addEventListener('click', (event) => {
   if (b) showWriteChar(Number(b.dataset.index))
 })
 writeNext.addEventListener('click', () => showWriteChar(writing.index + 1))
+writeAgain.addEventListener('click', () => { if (writer) startFree() })
 document.querySelector('#write-restart').addEventListener('click', () => showWriteChar(writing.index))
 document.querySelector('#write-watch').addEventListener('click', () => {
   if (!writer) return
+  clearTimeout(repTimer)
   writer.cancelQuiz()
   writeDirection.className = 'write-direction'
   writeDirection.textContent = 'Watch the order, then write it yourself.'
@@ -997,7 +1073,7 @@ writeOutline.addEventListener('click', () => {
   writing.outline ? writer?.showOutline() : writer?.hideOutline()
 })
 document.querySelector('#write-close').addEventListener('click', () => writeDialog.close())
-writeDialog.addEventListener('close', () => { writer?.cancelQuiz() })
+writeDialog.addEventListener('close', () => { clearTimeout(repTimer); writer?.cancelQuiz() })
 
 // ---------------------------------------------------------------- writing practice (Hindi, Devanagari)
 // There is no free stroke data for Devanagari like Make Me a Hanzi for Chinese, so the learner writes each akshara
@@ -1047,7 +1123,27 @@ const traceGuide = document.querySelector('#trace-guide')
 const traceInk = document.querySelector('#trace-ink')
 const traceChars = document.querySelector('#trace-chars')
 const traceDirection = document.querySelector('#trace-direction')
-let tracing = { items: [], index: 0, mode: 'trace', strokes: [], done: new Set(), checked: false }
+const traceNext = document.querySelector('#trace-next')
+const traceAgain = document.querySelector('#trace-again')
+const traceRepProgress = document.querySelector('#trace-rep-progress')
+let tracing = { items: [], index: 0, mode: 'trace', strokes: [], reps: [], checked: false, again: false }
+
+function refreshTraceReps() {
+  const count = tracing.reps[tracing.index] || 0
+  renderRepProgress(traceRepProgress, count)
+  renderTraceChars()
+  if (repsDone(count)) { tracing.again = false; traceAgain.hidden = true }
+  traceNext.hidden = !repsDone(count)
+}
+function continueTraceReps() {
+  const count = tracing.reps[tracing.index] || 0
+  if (count && !repsDone(count) && tracing.checked && tracing.passed) {
+    tracing.again = true
+    traceAgain.hidden = false
+    traceDirection.className = 'write-direction good'
+    traceDirection.textContent = `${count} of ${repsTarget} so far. Write it again (just start writing).`
+  }
+}
 
 function padSize() { return traceInk.getBoundingClientRect().width || 300 }
 function fitCanvas(canvas) {
@@ -1093,21 +1189,24 @@ function drawInk() {
 
 function renderTraceChars() {
   traceChars.innerHTML = tracing.items.map((x, i) => `
-    <button type="button" role="tab" lang="hi" data-index="${i}" aria-selected="${i === tracing.index}" class="${tracing.done.has(i) ? 'done' : ''}">${esc(x.ak)}<span class="trace-chars-roman">${esc(x.roman)}</span></button>`).join('')
+    <button type="button" role="tab" lang="hi" data-index="${i}" aria-selected="${i === tracing.index}" class="${repClass(tracing.reps[i])}" title="${Math.min(tracing.reps[i] || 0, repsTarget)} of ${repsTarget} written">${esc(x.ak)}<span class="trace-chars-roman">${esc(x.roman)}</span></button>`).join('')
 }
 function showTraceChar(index) {
   tracing.index = index
   tracing.strokes = []
   tracing.checked = false
+  tracing.again = false
+  tracing.passed = false
+  traceAgain.hidden = true
   const x = tracing.items[index]
-  renderTraceChars()
+  refreshTraceReps()
   document.querySelector('#trace-sound').innerHTML = `<strong lang="hi">${esc(x.ak)}</strong> sounds like <strong>${esc(x.roman)}</strong>`
   document.querySelector('#trace-step').textContent = `Letter ${index + 1} of ${tracing.items.length}`
-  document.querySelector('#trace-next').hidden = true
+  const count = tracing.reps[index] || 0
   traceDirection.className = 'write-direction'
-  traceDirection.textContent = tracing.mode === 'trace'
+  traceDirection.textContent = (count && count < repsTarget ? `Time ${count + 1} of ${repsTarget}. ` : '') + (tracing.mode === 'trace'
     ? 'Write over the grey letter: the body first, the line along the top last. Then press Check my writing.'
-    : 'Write the letter from memory, the line along the top last. Then press Check my writing.'
+    : 'Write the letter from memory, the line along the top last. Then press Check my writing.')
   drawGuide(); drawInk()
 }
 
@@ -1119,7 +1218,7 @@ function setTraceMode(mode) {
 
 function useTraceItems(text) {
   tracing.items = (text.match(AKSHARA) || []).map((ak) => ({ ak, roman: romanAkshara(ak) }))
-  tracing.done = new Set()
+  tracing.reps = []
   tracing.index = 0
 }
 
@@ -1160,7 +1259,8 @@ document.querySelector('#trace-undo').addEventListener('click', () => {
   if (tracing.checked) { tracing.checked = false; drawGuide() }
   drawInk()
 })
-document.querySelector('#trace-next').addEventListener('click', () => showTraceChar((tracing.index + 1) % tracing.items.length))
+traceNext.addEventListener('click', () => showTraceChar((tracing.index + 1) % tracing.items.length))
+traceAgain.addEventListener('click', () => showTraceChar(tracing.index))
 document.querySelector('#trace-play').addEventListener('click', (event) => play({ text: tracing.items[tracing.index].ak, button: event.currentTarget }))
 document.querySelector('#trace-close').addEventListener('click', () => traceDialog.close())
 document.querySelector('#letters-button').addEventListener('click', () => openTracer(null, ''))
@@ -1171,6 +1271,7 @@ traceInk.addEventListener('pointerdown', (event) => {
   event.preventDefault()
   try { traceInk.setPointerCapture(event.pointerId) } catch { /* keep drawing without capture */ }
   tracePointer = event.pointerId
+  if (tracing.checked && tracing.again) showTraceChar(tracing.index) // after a try that counted, a fresh pad
   if (tracing.checked) { tracing.checked = false; drawGuide() }
   tracing.strokes.push([tracePoint(event)])
   drawInk()
@@ -1219,15 +1320,20 @@ document.querySelector('#trace-check').addEventListener('click', () => {
   tracing.checked = true
   drawGuide(missed)
   const numbers = `Your ink covers ${pct(cover)} of the letter, and ${pct(on)} of it is on the letter.`
+  tracing.passed = cover >= 0.75 && on >= 0.75
   if (cover >= 0.75 && on >= 0.75) {
-    tracing.done.add(tracing.index)
-    renderTraceChars()
+    const count = (tracing.reps[tracing.index] || 0) + 1
+    tracing.reps[tracing.index] = count
+    tracing.again = count < repsTarget
+    refreshTraceReps()
+    traceAgain.hidden = !tracing.again
     traceDirection.className = 'write-direction good'
-    traceDirection.textContent = `Well written. ${numbers}`
-    document.querySelector('#trace-next').hidden = false
+    traceDirection.textContent = tracing.again
+      ? `Well written: that counts, ${count} of ${repsTarget}. ${numbers} Now write it again (just start writing).`
+      : `Well written. ${count === repsTarget ? `That's ${repsTarget} times.` : `That makes ${count} times.`} ${numbers}`
   } else {
     traceDirection.className = cover >= 0.5 && on >= 0.6 ? 'write-direction' : 'write-direction miss'
-    traceDirection.textContent = `${cover >= 0.5 && on >= 0.6 ? 'Close.' : 'Not yet.'} ${numbers} The red parts are what you missed. Press Start again to try once more.`
+    traceDirection.textContent = `${cover >= 0.5 && on >= 0.6 ? 'Close.' : 'Not yet.'} ${numbers} The red parts are what you missed. This try doesn't count yet. Press Start again to try once more.`
   }
 })
 
@@ -1242,21 +1348,37 @@ let drawingNow = null
 
 function setMode(mode) {
   writing.mode = mode
+  clearTimeout(repTimer)
+  writing.again = false
+  writeAgain.hidden = true
   document.querySelectorAll('[data-mode-switch]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.modeSwitch === mode)))
   document.querySelectorAll('.write-actions [data-mode]').forEach((b) => { b.hidden = b.dataset.mode !== mode })
   if (!writer) return
   if (mode === 'free') startFree()
-  else { freeLayer.setAttribute('hidden', ''); freeResults.hidden = true; writeHistory.hidden = true; document.querySelector('.stroke-plan').hidden = false; writing.outline ? writer.showOutline() : writer.hideOutline(); startQuiz() }
+  else { freeLayer.setAttribute('hidden', ''); freeResults.hidden = true; writeHistory.hidden = true; showPlan(); writing.outline ? writer.showOutline() : writer.hideOutline(); startQuiz() }
 }
 
-function startFree() {
+function showPlan() {
+  const plan = document.querySelector('.stroke-plan')
+  plan.hidden = false
+  plan.style.visibility = ''
+}
+
+function startFree(keepPlace = false) {
   writer.cancelQuiz()
   writer.hideCharacter()
   writing.outline ? writer.showOutline() : writer.hideOutline()
   writing.user = []
   writing.checked = false
+  writing.again = false
+  writing.passed = false
+  writeAgain.hidden = true
   freeResults.hidden = true
-  document.querySelector('.stroke-plan').hidden = true // from memory: the plan comes back after checking
+  // from memory: the plan comes back after checking. Started by touching the pad, the plan keeps its space so the
+  // pad does not jump under the finger
+  const plan = document.querySelector('.stroke-plan')
+  plan.hidden = !keepPlace
+  plan.style.visibility = keepPlace ? 'hidden' : ''
   const size = writeTarget.getBoundingClientRect().width || 300
   const pad = 14 / ((size - 28) / 1024) // Hanzi Writer's 14px padding, in stroke-data units
   freeLayer.setAttribute('viewBox', `${-pad} ${-124 - pad} ${1024 + 2 * pad} ${1024 + 2 * pad}`)
@@ -1265,7 +1387,8 @@ function startFree() {
   const n = writing.data.strokes.length
   writeStep.textContent = `Free write · ${n} stroke${n > 1 ? 's' : ''}`
   writeDirection.className = 'write-direction'
-  writeDirection.textContent = 'Write the whole character from memory, in order. Then press Check my writing.'
+  const count = writing.reps[writing.index] || 0
+  writeDirection.textContent = `${count && count < repsTarget ? `Time ${count + 1} of ${repsTarget}. ` : ''}Write the whole character from memory, in order. Then press Check my writing.`
   document.querySelector('#free-check').disabled = false
   renderHistory(false)
 }
@@ -1279,9 +1402,10 @@ function toStrokeSpace(event) {
 }
 
 freeLayer.addEventListener('pointerdown', (event) => {
+  if (writing.checked && writing.again) startFree(true) // after a try that counted, writing again clears the pad by itself
   if (writing.checked) return
   event.preventDefault()
-  freeLayer.setPointerCapture(event.pointerId)
+  try { freeLayer.setPointerCapture(event.pointerId) } catch { /* keep drawing without capture */ }
   const line = document.createElementNS(SVG_NS, 'polyline')
   line.setAttribute('class', 'mine drawing')
   freeLayer.querySelector('.user').append(line)
@@ -1411,10 +1535,21 @@ function checkFree() {
   freeResults.hidden = false
   writeStep.textContent = 'Your writing vs the model'
   writeDirection.className = `write-direction ${result.accuracy >= 70 ? 'good' : 'miss'}`
-  writeDirection.textContent = `${verdict}. Compare your strokes with the grey character, then press Start again to try once more.`
-  document.querySelector('.stroke-plan').hidden = false
+  showPlan()
   markPlan(-1)
-  if (result.accuracy >= 70) { writing.done.add(writing.index); renderWriteChars(); writeNext.hidden = writing.index >= writing.chars.length - 1 }
+  writing.passed = result.accuracy >= 70
+  if (result.accuracy >= 70) {
+    const count = (writing.reps[writing.index] || 0) + 1
+    writing.reps[writing.index] = count
+    writing.again = count < repsTarget
+    refreshWriteReps()
+    writeAgain.hidden = !writing.again
+    writeDirection.textContent = writing.again
+      ? `${verdict}: that counts, ${count} of ${repsTarget}. Compare your strokes with the grey character, then write it again (just start writing).`
+      : `${verdict}. You have written it ${count === repsTarget ? `${repsTarget} times` : `${count} times`}. Compare your strokes with the grey character.`
+  } else {
+    writeDirection.textContent = `${verdict}. This try doesn't count yet (it needs 70%). Compare your strokes with the grey character, then press Start again.`
+  }
   const plain = (html) => html.replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, ' ')
   saveAttempt(writing.chars[writing.index], {
     t: Date.now(), acc: result.accuracy, order: result.order, dir: result.direction, total: result.total, tones,
